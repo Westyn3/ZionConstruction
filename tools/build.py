@@ -93,7 +93,7 @@ def page(path, title, desc, body, crumbs=(), ld=None, index=True, share='share.j
 <div><a class="logo" href="@/"><img src="@/img/logo-white.png" width="800" height="229" alt="Zion Construction LLC" loading="lazy"></a><p>Commercial and residential contractors. NASCLA Unlimited General Contractor, licensed and insured.</p>
 <p><a href="tel:+17706162503">770-616-2503</a><br>Dawsonville, GA 30534<br>Monday to Friday, 8:30 to 5:00</p></div>
 <div><h2>Services</h2><ul>{li(S,'services')}</ul></div>
-<div><h2>Service areas</h2><ul>{li(A,'service-areas')}</ul></div>
+<div><h2>Service areas</h2><ul class="two">{li(A,'service-areas')}</ul></div>
 <div><h2>Company</h2><ul><li><a href="@/projects/">Projects</a></li><li><a href="@/about/">About</a></li><li><a href="@/trusted-vendors/">Trusted vendors</a></li><li><a href="@/contact/">Contact</a></li><li><a href="https://www.facebook.com/ziontotalhome">Facebook</a></li><li><a href="https://www.google.com/maps?cid=2834582649257987165">Google</a></li></ul></div>
 </div><p class="fine"><span>© 2026 Zion Construction LLC</span><span>Website by <a href="https://knoxlinesystems.com">Knoxline Systems</a></span></p></footer>
 <script src="@/site.js"></script>
@@ -188,8 +188,8 @@ for i, p in enumerate(P.values()):
     [('projects/','Projects'),(u,p['name'])])
 
 # Service areas
-page('service-areas/', 'Service Areas in North Georgia | Zion Construction LLC', 'Zion Construction builds in Dawsonville, Gainesville, Dahlonega, Jasper, Cumming, Canton, Blue Ridge, Buford, Woodstock and Roswell, Georgia.', f'''
-<section class="ph"><div>{crumb(('', 'Service areas'))}<h1>Service areas</h1></div><p class="lead">We work from Dawsonville across North Georgia. Every town reviews plans a little differently, so each page covers what to expect there.</p></section>
+page('service-areas/', 'Service Areas in North Georgia | Zion Construction LLC', 'Zion Construction builds across North Georgia, from Woodstock and Buford up to Blue Ridge, Blairsville and Hiawassee. See local building notes for 16 towns.', f'''
+<section class="ph"><div>{crumb(('', 'Service areas'))}<h1>Service areas</h1></div><p class="lead">We work from Dawsonville across North Georgia, from the Lake Lanier suburbs to the Tennessee and North Carolina lines. Every town reviews plans a little differently, so each page covers what to expect there.</p></section>
 <section class="sec"><ul class="arealist">{''.join(f'<li><a href="@/service-areas/{a["slug"]}/"><h2>{a["name"]}</h2><span>{a["county"]}</span><p>{html.escape(a["intro"])}</p></a></li>' for a in A.values())}</ul><p class="lead" style="margin-top:36px">Building somewhere else in Georgia? <a href="@/contact/">Ask us about it.</a></p></section>{band()}''', [('service-areas/','Service areas')])
 for a in A.values():
     u = f'service-areas/{a["slug"]}/'

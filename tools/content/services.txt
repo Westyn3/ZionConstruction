@@ -66,7 +66,7 @@ intro: Warehouses, shops, distribution space and pre-engineered steel buildings,
 img: steel
 projects: steel-building-frame, steel-building-woods, secure-warehouse-storage
 services: commercial-construction, land-development, tenant-buildout
-areas: gainesville-ga, buford-ga, jasper-ga, dawsonville-ga
+areas: gainesville-ga, buford-ga, ball-ground-ga, jasper-ga
 ---
 An industrial building is a tool. The right one makes a crew faster every day for thirty years. The wrong one has a column where the forklift needs to turn.
 
@@ -122,7 +122,7 @@ intro: Custom homes, major additions, kitchens and outdoor living spaces, design
 img: house
 projects: blue-gray-home, custom-kitchen, pool-pavilion, mountain-icf-home
 services: historical-restoration, land-development, bridge-construction
-areas: dahlonega-ga, blue-ridge-ga, dawsonville-ga, roswell-ga
+areas: blairsville-ga, blue-ridge-ga, dahlonega-ga, dawsonville-ga, roswell-ga
 ---
 A custom home asks you to make several hundred decisions, many of them about things you have never thought about before. How deep should a kitchen counter be? Which way does the pantry door swing? Where does the wet dog go?
 
@@ -173,7 +173,7 @@ intro: Ground-up hotels and renovations for owners and franchisees, with experie
 img: hotel
 projects: holiday-inn-express, commercial-wood-framing
 services: commercial-construction, tenant-buildout, historical-restoration
-areas: dahlonega-ga, gainesville-ga, blue-ridge-ga, buford-ga
+areas: dahlonega-ga, helen-ga, gainesville-ga, hiawassee-ga, buford-ga
 ---
 A hotel is dozens of small apartments stacked on top of a restaurant, a laundry, a lobby and sometimes a pool or a parking deck. Every room has a bathroom, every wall between rooms has to be quiet, and every day the doors stay closed is a day of revenue gone.
 
@@ -283,7 +283,7 @@ intro: Sanctuaries, fellowship halls, classrooms and additions, planned around h
 img: pav-after
 projects: timber-frame-pavilion, metal-building-elevated-entry, accessible-entry-railings
 services: private-school-construction, historical-restoration, commercial-construction
-areas: dawsonville-ga, jasper-ga, canton-ga, dahlonega-ga
+areas: dawsonville-ga, cleveland-ga, jasper-ga, blairsville-ga
 ---
 Church buildings are paid for by people who already gave to something else that week. That deserves care. It means a budget nobody has to apologize for, and a building that serves on Tuesday as well as Sunday.
 
@@ -401,7 +401,7 @@ intro: Repair and renewal for older buildings, keeping what gives them character
 img: ramp
 projects: accessible-entry-railings, holiday-inn-express, timber-frame-pavilion
 services: luxury-residential, church-construction, commercial-construction
-areas: dahlonega-ga, roswell-ga, canton-ga, jasper-ga
+areas: dahlonega-ga, ellijay-ga, canton-ga, roswell-ga
 ---
 Old buildings were often made with better wood and worse foundations than anything built today. Restoring one is a matter of finding out which parts are worth trusting.
 
@@ -459,7 +459,7 @@ intro: Steel and timber bridges for driveways, trails, parks and private roads, 
 img: bridge-steel
 projects: steel-timber-bridge
 services: land-development, luxury-residential, commercial-construction
-areas: blue-ridge-ga, dahlonega-ga, jasper-ga, dawsonville-ga
+areas: blue-ridge-ga, ellijay-ga, dahlonega-ga, hiawassee-ga
 ---
 In the North Georgia mountains, the best part of a property is often on the other side of a creek. A bridge can turn land you look at into land you use.
 

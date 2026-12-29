@@ -80,7 +80,7 @@ county: Lumpkin County
 img: hotel
 services: historical-restoration, hotel-construction, luxury-residential, bridge-construction
 projects: holiday-inn-express, covered-timber-porch, steel-timber-bridge
-near: dawsonville-ga, blue-ridge-ga, gainesville-ga
+near: dawsonville-ga, cleveland-ga, gainesville-ga
 ---
 Dahlonega had a gold rush twenty years before California did, and the square still looks like a town with something to protect. Visitors come for the wineries, the trails and the storefronts. Anyone who builds near the square is adding to a place people drive hours to see.
 
@@ -118,7 +118,7 @@ county: Pickens County
 img: ramp
 services: commercial-construction, church-construction, historical-restoration, industrial-construction
 projects: accessible-entry-railings, timber-frame-pavilion, metal-building-elevated-entry
-near: canton-ga, blue-ridge-ga, dawsonville-ga
+near: ellijay-ga, ball-ground-ga, dawsonville-ga
 ---
 Jasper calls itself the First Mountain City, and it sits in marble country. Stone quarried nearby at Tate and Marble Hill went into courthouses, monuments and banks all over the country. It also shows up closer to home, in walls, steps and curbs that would be a luxury anywhere else.
 
@@ -198,7 +198,7 @@ county: Cherokee County
 img: woods-wall
 services: commercial-construction, church-construction, private-school-construction, historical-restoration
 projects: steel-building-woods, metal-building-elevated-entry, accessible-entry-railings
-near: woodstock-ga, jasper-ga, roswell-ga
+near: ball-ground-ga, woodstock-ga, jasper-ga
 ---
 Canton was a cotton mill town known for its denim. The mills closed, the interstate arrived, and the city has been finding new uses for its hills, its riverfront and its brick buildings ever since. Cherokee County's own motto describes the location well: "Where Metro Meets the Mountains."
 
@@ -231,12 +231,12 @@ Flat commercial land near I-575 is mostly taken, so newer sites tend to have a s
 === blue-ridge-ga | Blue Ridge
 title: Blue Ridge, GA Builder: Homes, Lodges, Bridges | Zion
 desc: Mountain homes, lodging, porches and private bridges in Blue Ridge and Fannin County, GA. Steep lots, trout streams and two-step permits explained.
-intro: Mountain homes, lodges, porches and private bridges in Blue Ridge and Fannin County.
+intro: Mountain homes, lodges, porches and private bridges in Blue Ridge, McCaysville and Fannin County.
 county: Fannin County
 img: porch
 services: luxury-residential, bridge-construction, hotel-construction, land-development
 projects: covered-timber-porch, mountain-icf-home, steel-timber-bridge
-near: jasper-ga, dahlonega-ga, dawsonville-ga
+near: ellijay-ga, blairsville-ga, jasper-ga
 ---
 People come to Blue Ridge for the train, the trout and a porch with a view. Many of them decide to stay, or at least to buy a place. That demand keeps pushing construction onto steeper and more remote land.
 
@@ -264,6 +264,9 @@ A rental gets ten years of wear in three. If you plan to rent, choose materials 
 
 ## Lodging and downtown
 Small hotels, inns and shops near the depot have to fit narrow lots and heavy weekend traffic. Deliveries, crane days and concrete pours are better on a Tuesday than on a Friday in October.
+
+## McCaysville and the state line
+McCaysville shares its main street with Copperhill, Tennessee, and the state line runs right through town. Georgia permits, codes and licenses stop at that line. If your parcel touches it, have the surveyor mark it clearly before anyone designs a foundation.
 
 ## Houses for real winters
 At this elevation, insulation and air sealing pay back quickly. Insulated concrete walls, deep overhangs and covered entries are worth the money. So is a generator hookup, since a downed limb can take out the power for days.
@@ -387,3 +390,227 @@ Large lots near the river, golf communities and older neighborhoods close to Can
 
 ## Schools and churches
 North Fulton has a strong private school and church community, often on campuses that are already full. Adding a floor, enclosing a courtyard or reworking an old wing may be the only way to grow. That sort of work happens in summer, close to neighbors, with no room for a late start.
+
+=== ellijay-ga | Ellijay
+title: Ellijay, GA General Contractor | Zion Construction
+desc: Commercial buildings, cabins, venues and restoration in Ellijay, East Ellijay and Gilmer County, GA, with notes on the two-step county permit.
+intro: Shops, venues, cabins and restoration work in Ellijay, East Ellijay and Gilmer County.
+county: Gilmer County
+img: woods-frame
+services: commercial-construction, luxury-residential, historical-restoration, bridge-construction
+projects: steel-building-woods, timber-frame-pavilion, steel-timber-bridge
+near: jasper-ga, blue-ridge-ga, dahlonega-ga
+---
+Ellijay is apple country. Every fall, Highway 52 fills with people headed for orchards, cider and the festival, and for the rest of the year the same roads carry mountain bikers, river guides and cabin owners. Buildings here often have to serve a quiet Tuesday and a packed October Saturday equally well.
+
+## Three permit offices in one small area
+Ellijay, East Ellijay and Gilmer County each handle work inside their own lines, and the two cities sit right against each other. A store on one side of the river may answer to a different desk than the store across from it.
+
+Outside the cities, the county works in two steps. You apply for a **site location permit** first and the building permit second. The first step settles where the building sits, so have the driveway, septic area and setbacks worked out before you go in. The county also has protected mountain districts, where clearing land calls for a more detailed site plan.
+
+## Around the square
+Downtown Ellijay has a designated historic district with published guidelines and a preservation commission. The guidelines apply to commercial, residential and industrial buildings within the mapped area. Storefront repairs, awnings, paint schemes and upstairs conversions are common projects, and most go better when the original parts of the front are found and reused.
+
+@img woods-wall
+
+## Farm buildings that welcome the public
+An orchard barn, a packing shed and a tasting room can look alike and be treated very differently by the code. The change comes when customers walk in. At that point the building needs proper exits, accessible restrooms, parking and usually fire review.
+
+- Keep public areas and working areas separate from the beginning
+- Plan for lines of people, not just seats
+- Use covered outdoor space for the busy months instead of heating a larger room all year
+- Leave a truck route that does not cross the crowd
+
+## Rivers and floodplains
+The Ellijay and Cartecay rivers join in town to form the Coosawattee. Riverfront lots are beautiful, and some of them flood. Check the flood map before anything else, because the required floor height can change the whole design. Private drives with a creek crossing are also common, which is where our [bridge work](services/bridge-construction/) comes in.
+
+## Cabins and workshops
+Many owners want a house and a serious shop on the same land. Building both at once saves on mobilizing crews twice and lets one power service and one driveway feed the pair.
+
+=== blairsville-ga | Blairsville
+title: Blairsville, GA Contractor: Homes & Commercial | Zion
+desc: Homes, shops, churches and commercial buildings in Blairsville and Union County, GA. Who issues permits, plus tips for building at elevation.
+intro: Homes, churches, shops and commercial buildings in Blairsville and Union County.
+county: Union County
+img: rebar
+services: luxury-residential, church-construction, commercial-construction, industrial-construction
+projects: residential-foundation, mountain-icf-home, metal-building-elevated-entry
+near: hiawassee-ga, blue-ridge-ga, dahlonega-ga
+---
+Blairsville sits in a broad valley with Brasstown Bald, the highest point in Georgia, a short drive away. Lake Nottely is on one side of town and national forest is on the other. Retirees, second-home owners and families who have farmed here for generations all share the same few highways.
+
+## One office for permits
+This part is refreshingly simple. The City of Blairsville sends building permit questions to the Union County Building Department, so one office covers most projects in and out of town. The county requires permits for full-time and part-time homes, for accessory buildings over 150 square feet and for work that changes the footprint of a structure.
+
+The second-home rule is worth repeating. A weekend cabin gets the same permit and inspections as a primary house.
+
+## Fewer land use rules, more homework
+Union County has been cautious about zoning, and its comprehensive plan has leaned away from telling owners how land should be used. That freedom runs both ways. The empty field next to you may stay a field, or it may become a storage yard. Read the deed restrictions, ask the neighbors about their plans and place your house with the least friendly possibility in mind.
+
+@img rebar
+
+## Building at elevation
+Union County is cooler than Atlanta by several degrees on most days, with real frost and occasional snow.
+
+- Footings have to go below the local frost depth
+- Concrete poured in January needs blankets and a careful mix
+- Steep metal roofs shed snow, so entries and gas meters need protection from what slides off
+- Heat pumps should be sized for the cold nights here, not for a chart made in Atlanta
+
+## Lake Nottely property
+The Tennessee Valley Authority owns and manages the reservoir. Docks, shoreline work and anything built close to the water may need its approval in addition to the county's. Find the TVA boundary on your survey before you plan a boathouse or a patio.
+
+## What we can build for you
+A lower level that opens to the view is the most requested feature on sloped land, and it begins with a good [foundation](projects/residential-foundation/). Local businesses ask for simple, sturdy buildings that open to the highway and leave room for trailers. Churches in the area often need a fellowship hall more than a larger sanctuary.
+
+=== hiawassee-ga | Hiawassee
+title: Hiawassee, GA Lake & Mountain Contractor | Zion
+desc: Lake homes, lodging and commercial work in Hiawassee, Young Harris and Towns County, GA, with notes on Lake Chatuge setbacks and height limits.
+intro: Lake homes, lodging and small commercial projects around Lake Chatuge, Hiawassee and Young Harris.
+county: Towns County
+img: kitchen-wide
+services: luxury-residential, hotel-construction, commercial-construction, bridge-construction
+projects: covered-timber-porch, custom-kitchen, mountain-icf-home
+near: blairsville-ga, helen-ga, blue-ridge-ga
+---
+Hiawassee is nearly surrounded by water. Lake Chatuge wraps the town, the mountains stand directly behind it, and the North Carolina line is minutes away. There is not much flat land left to build on, so every site takes some thought.
+
+## Know these numbers early
+The city's own permit forms point to several limits that shape a design from the start:
+
+- **35 feet** is the maximum building height. On a slope, how height is measured matters a great deal.
+- **50 feet** is the buffer from the bank of state waters, and the city's checklist includes Lake Chatuge in that.
+- **2,200 feet** of elevation is where the mountain protection questions begin.
+- Lake lots are also checked against a historic contour line that marks the reservoir's edge.
+
+Put those on the survey first. The space that is left is your real building site, and it is often smaller than the lot looks.
+
+## Working beside Lake Chatuge
+Lake Chatuge is a Tennessee Valley Authority reservoir, and its water level drops in winter. A dock or seawall that looks right in July may stand over mud in January. TVA has its own approval process for the shoreline, separate from the city or county.
+
+A lake house also has two fronts. Guests arrive on the road side, and life happens on the water side. Put storage, laundry and parking toward the road, and save the windows for the lake.
+
+@img kitchen-wide
+
+## Homes for a long stay
+Many people move here to retire. A few choices during design make a house comfortable for decades:
+
+- A main floor with a bedroom, full bath and laundry
+- At least one entrance without steps
+- Wider halls and doors, which cost almost nothing when framed new
+- Blocking in the bathroom walls for grab bars you may want later
+- A closet stack on each floor that could become an elevator
+
+## Lodging and events
+The Georgia Mountain Fairgrounds fill rooms for concerts and festivals, and Young Harris College brings visitors through the school year. Small inns and motels from an earlier era can be good candidates for renovation, especially those with lake views that would be hard to permit today. Our [hotel page](services/hotel-construction/) covers working in phases while some rooms stay open.
+
+## Getting materials here
+Suppliers are farther away, and mountain roads add time to every delivery. We group orders, keep spare parts on site and avoid designs that depend on a specialist driving up three times.
+
+=== helen-ga | Helen
+title: Helen, GA Contractor for Bavarian-Style Buildings | Zion
+desc: Hotels, shops and restaurants in Helen, GA. How the Bavarian design guidelines, design review board and river setting affect construction.
+intro: Hotels, restaurants and shops in Georgia's Alpine village, where the style of the building is part of the business.
+county: White County
+img: pav-before
+services: hotel-construction, commercial-construction, tenant-buildout, luxury-residential
+projects: timber-frame-pavilion, holiday-inn-express, covered-timber-porch
+near: cleveland-ga, dahlonega-ga, hiawassee-ga
+---
+In the late 1960s, a fading lumber town on the Chattahoochee repainted itself as a Bavarian village. It worked. Helen now draws crowds all year, with Oktoberfest at the top of the list, and the look of the town is its most valuable asset.
+
+## The style is a requirement
+Helen's design guidelines ask all new commercial construction to contribute to the Bavarian character. A Planning and Design Review Board looks at projects, and the city's permit forms ask whether that approval is needed and when it was given. Get it settled before you order anything visible from the street.
+
+### What makes it convincing
+- Steep roofs with deep overhangs and decorated rafter ends
+- Heavy exposed timber that looks as if it holds something up, because it does
+- Stucco panels between beams, with stone at the base
+- Small-paned windows, shutters, flower boxes and balconies
+- Towers, arches and painted details, used with some restraint
+
+The weak version is flat trim screwed onto a plain box. It fools nobody and rots at the screw holes. We prefer to frame the depth into the wall, so shadows fall the way they should. Our [timber-frame pavilion](projects/timber-frame-pavilion/) shows the kind of honest joinery that suits the town.
+
+@img pav-after
+
+## Building on the river
+The Chattahoochee runs through the center of Helen, and tubers float past the back doors. Riverside property comes with flood elevations, stream buffers and very little space for staging. Decks and patios over or near the water need careful review. Lower floors should be built to get wet and recover: concrete, tile, raised outlets and equipment upstairs.
+
+## A calendar built around visitors
+Few towns this small have crowds this large. Closing a lane in October is close to impossible, and some businesses earn most of their year in ten weeks. January through early spring is the window for heavy work, renovations and anything noisy. Orders have to be placed in the fall to hit it.
+
+## Hotels, shops and restaurants
+Older motels are being updated, and restaurants want bigger kitchens in the same footprint. Exposed beams, stucco and steep roofs also add details that need upkeep, so we choose finishes that can be touched up without scaffolding every spring. If you are leasing a space, look at our [tenant buildout](services/tenant-buildout/) page before signing.
+
+=== cleveland-ga | Cleveland
+title: Cleveland, GA Commercial Contractor | Zion Construction
+desc: Commercial, church, school and farm-venue construction in Cleveland and White County, GA, with local notes on plan steps and hillside protection.
+intro: Commercial buildings, churches, venues and homes in Cleveland and White County.
+county: White County
+img: ramp-tall
+services: commercial-construction, church-construction, land-development, private-school-construction
+projects: metal-building-elevated-entry, accessible-entry-railings, pool-pavilion
+near: helen-ga, dahlonega-ga, gainesville-ga
+---
+Cleveland is where the foothills turn into mountains. Travelers pass through on the way to Helen, Unicoi State Park and the wineries, students head to Truett McConnell University, and the courthouse square still does the daily business of White County.
+
+It is a practical place to build. Land costs less than it does around Lake Lanier, and the highways are good in several directions.
+
+## The order of approvals
+### In the city
+Cleveland asks for a preliminary development plan before the building plans on commercial, industrial and multifamily projects, and on residential subdivisions of two or more lots. Think of it as an early conversation on paper about access, utilities and layout. It costs little to change your mind at that point.
+
+### In White County
+The county wants a meeting with planning staff before a land use application is filed. Its planning office also handles commercial site development, rental cabin projects and tree cutting in protected areas.
+
+### On hillsides
+White County protects mountains and hillsides with slopes of 25 percent or more, including the ridges above them. Building or clearing in a mapped area calls for a meeting with the planning department and a mountain protection plan. This surprises buyers who assume the rule only applies to tall peaks.
+
+@img ramp
+
+## Good fits for the area
+- **Roadside commercial.** Highway 129 and Highway 115 traffic supports food, fuel, hardware and services. Easy turns in and out are worth more than a bigger sign.
+- **Venues and vineyards.** Couples want the mountain in the photo. Put the ceremony, the pavilion and the parking in that order of importance, then hide the catering entrance.
+- **Churches and schools.** Phased buildings suit congregations and academies that grow a little each year.
+- **Medical and professional offices.** Residents would rather not drive to Gainesville for every appointment.
+
+## Rental cabin developments
+Several cabins on one property is a small subdivision in the eyes of reviewers. Roads, fire access, water supply and septic capacity all scale up with the number of units. Designing two or three cabin plans and repeating them keeps costs predictable, and turning each one slightly keeps them from looking like a row of storage units.
+
+## Water, sewer and septic
+Service depends on exactly where the land is. The city, the county water authority or a private well may each be the answer. We confirm it in writing at the start, since a long utility extension can cost more than the parking lot.
+
+=== ball-ground-ga | Ball Ground
+title: Ball Ground, GA General Contractor | Zion Construction
+desc: Shops, workshops, homes and downtown infill in Ball Ground, GA. City downtown guidelines, impact fees, septic rules and local permit tips.
+intro: Downtown shops, workshops, homes and small commercial buildings in Ball Ground and northern Cherokee County.
+county: Cherokee County
+img: steps
+services: commercial-construction, industrial-construction, tenant-buildout, luxury-residential
+projects: steel-building-woods, blue-gray-home, accessible-entry-railings
+near: canton-ga, jasper-ga, woodstock-ga
+---
+Ball Ground takes its name from the stickball games played here by the Cherokee. Later it was a railroad and marble-finishing town. Today it is a small downtown with good restaurants, a train that still comes through and a lot of new neighbors who moved north from Canton and Woodstock.
+
+## Rules for downtown
+The city adopted design guidelines for its historic central business district. They cover new buildings and changes to existing ones, apart from detached single-family houses. A basic principle runs through them: line up with the buildings next door, at the sidewalk, the way the old ones do.
+
+That has practical effects. Parking goes behind. The front wall is built right up to the walk, with real windows at eye level. A recessed door solves the problem of a door swinging into people walking by, and it looks correct too.
+
+## Permit notes
+- Applications go in by email with a complete checklist. The city says it rejects packages that do not follow it.
+- Water and sewer capacity fees have to be paid before a permit is released.
+- If sewer is more than 300 feet from the property line, a septic permit from the county health department comes first.
+- The city began charging impact fees on permits submitted from October 11, 2024. Put them in the budget.
+- Rezoning cases go through a Cherokee County planning commission hearing before the city makes its decision.
+
+@img steps
+
+## Small buildings done well
+Not every project needs to be large. Ball Ground suits buildings of two or three thousand square feet: a bakery with an apartment above, a two-bay workshop with an office, a studio behind a storefront. On a small building, fixed costs such as design, permits and utility taps are spread over fewer square feet, so a simple shape and standard sizes protect the budget.
+
+## Workshops and trades
+Northern Cherokee County has many contractors, fabricators and hobbyists who have outgrown a garage. A metal building with insulation, a tall door and a decent bathroom covers most of what they need. Dark siding and a few trees keep the peace with the neighbors, as on our [steel building in the woods](projects/steel-building-woods/).
+
+## Homes on larger lots
+Beyond the city center, lots open up and the Etowah River valley begins. Homes here often include a barn, a pool or a guest suite. We like to draw the full plan at the start, even if the barn waits five years, so that nothing has to be moved later.
