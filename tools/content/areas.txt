@@ -1,0 +1,389 @@
+=== dawsonville-ga | Dawsonville
+title: General Contractor in Dawsonville, GA | Zion Construction
+desc: Design/build general contractor based in Dawsonville, GA. Commercial, church and custom home construction, with notes on city and county permits.
+intro: Our home base. Zion is based in Dawsonville and builds commercial, church and residential projects across Dawson County.
+county: Dawson County
+img: dusk
+services: commercial-construction, church-construction, luxury-residential, land-development
+projects: metal-building-elevated-entry, pool-pavilion, steel-building-frame
+near: dahlonega-ga, cumming-ga, gainesville-ga
+---
+Dawsonville is two towns in one. There is the old courthouse square and its racing history, where Highway 9 and Highway 53 meet. Then there is the Georgia 400 corridor a few miles east, with its outlet mall, national stores and steady traffic from metro Atlanta. Each asks for a different kind of building.
+
+## City or county?
+The first thing to sort out is who issues your permit. Inside the city limits, you work with the City of Dawsonville's planning and zoning department. Outside them, including much of the 400 corridor, you work with Dawson County Planning and Development. The mailing address says Dawsonville either way, so check the parcel and not the envelope.
+
+## Permit notes
+- The city's commercial permit checklist asks for an approved civil site plan and a recorded plat along with the building plans.
+- Dawson County says staff review of commercial plans typically takes at least 14 working days, with several agencies looking at the same set.
+- Projects on a state route need a driveway permit from the Georgia Department of Transportation.
+- The Dawson County Fire Marshal has the final word on moving in. The county is clear that a certificate of occupancy alone does not let you occupy a building without the fire marshal's approval.
+
+The practical lesson is to send a complete set the first time. A missing plat can cost more days than a design question.
+
+@img pool
+
+## What people build here
+### Along Georgia 400
+Retail, restaurants, medical offices and service businesses. Buildings here are seen at highway speed, so signs, lighting and entrances matter, and so does the turn lane.
+
+### Near the square
+Smaller lots, older buildings and short walks. Renovations and modest infill suit it better than anything with a sea of parking.
+
+### Out in the county
+Homes on acreage, barns, shops and churches. Land rolls toward the Etowah River and Amicalola Falls, and wells and septic systems are common. A walkout lower level is often the natural way to build.
+
+## Local advantages
+Being based here means short drives to the site, local knowledge and a name we have to live with at the grocery store.
+
+=== gainesville-ga | Gainesville
+title: Gainesville, GA Commercial Contractor | Zion Construction
+desc: Commercial, industrial and hotel construction in Gainesville and Hall County, GA, from a design/build firm. The City of Gainesville is a past customer.
+intro: Commercial, industrial, medical and school projects in Gainesville and Hall County. The City of Gainesville is one of our past customers.
+county: Hall County
+img: deck
+services: industrial-construction, commercial-construction, private-school-construction, hotel-construction
+projects: commercial-wood-framing, secure-warehouse-storage, steel-building-frame
+near: buford-ga, dawsonville-ga, dahlonega-ga
+---
+Gainesville is the working capital of Northeast Georgia. Food processing built the modern city, health care keeps it growing and Lake Lanier brings visitors all summer. For a builder, that means plants, clinics, schools, hotels and downtown projects inside a few square miles.
+
+## Industrial and food-related buildings
+Food plants and the companies that supply them have needs of their own. Floors take water, chemicals and heavy wheels every day. Walls have to be washed. Drains need the right slope and the right grate. Cold rooms need insulated floors so the ground beneath them does not freeze and heave.
+
+Even a simple warehouse near these businesses may be asked to meet a customer's food safety rules. It is worth asking for those rules before choosing a wall panel. Our [industrial construction](services/industrial-construction/) page covers slabs, doors and clear height in more depth.
+
+## Medical and professional space
+Northeast Georgia Medical Center anchors a large group of clinics and specialist offices. Medical buildouts need more plumbing, more power and wider doors than standard offices, and they often open in stages as equipment arrives.
+
+@img cage
+
+## Downtown and the older neighborhoods
+Gainesville has historic neighborhoods, former mill villages and a downtown that has seen new hotels, apartments and restaurants. Exterior work in a designated historic area may need local approval before a permit. Ask about the status of a building before you make an offer on it.
+
+## Permit notes
+- Inside the city, permits run through Gainesville's building inspection staff. Outside it, Hall County handles them.
+- Commercial jobs may need civil plans and building plans reviewed before the permit application itself moves.
+- Property close to Lake Lanier can involve the U.S. Army Corps of Engineers, which manages the shoreline.
+
+## Building near the lake
+Lakeside land is steep in places, often has red clay with rock beneath, and drains toward water that everyone cares about. Drives, decks and foundations need to be planned around the shoreline line, the septic field and the view, usually in that order. For homes, start with our page on [luxury residential](services/luxury-residential/) work.
+
+## Schools and campuses
+With colleges and private schools in and around the city, summer construction windows fill quickly. If you need work done between May and August, trades should be booked in winter.
+
+=== dahlonega-ga | Dahlonega
+title: Dahlonega, GA Contractor: Hotels, Homes, Historic | Zion
+desc: Construction in Dahlonega and Lumpkin County, GA. How the Historic Preservation Commission works, plus homes, hotels and bridges in the mountains.
+intro: Hotels, historic buildings, mountain homes and bridges in Dahlonega and Lumpkin County. The City of Dahlonega is a past customer.
+county: Lumpkin County
+img: hotel
+services: historical-restoration, hotel-construction, luxury-residential, bridge-construction
+projects: holiday-inn-express, covered-timber-porch, steel-timber-bridge
+near: dawsonville-ga, blue-ridge-ga, gainesville-ga
+---
+Dahlonega had a gold rush twenty years before California did, and the square still looks like a town with something to protect. Visitors come for the wineries, the trails and the storefronts. Anyone who builds near the square is adding to a place people drive hours to see.
+
+## Building in the historic district
+Exterior changes, additions, demolition and new construction in the district go to the city's Historic Preservation Commission. You need its **certificate of appropriateness** before a building permit can be issued.
+
+Things that help to know:
+
+- The commission has seven members and normally meets on the fourth Monday of the month.
+- Recent cases have covered roofing materials, windows, siding, decks, signs and paint, so do not assume a change is too small to count.
+- The city's application notes that a required building permit cannot be issued sooner than 15 days after the commission's determination.
+- Published design guidelines explain what the commission looks for. We design from them instead of guessing.
+
+Put together, one missed meeting can move a project by a month. We plan the drawings around the submission date.
+
+@img hotel-walk
+
+## Hotels and places to stay
+Tourism fills rooms here on fall weekends and during festivals. A hotel or inn near downtown has to handle tight streets, limited parking and a design review, and still meet its brand's standards. Brick, well-shaped windows and a base that meets the sidewalk go a long way. Our [hotel construction](services/hotel-construction/) page explains how the brand, code and fire reviews fit together.
+
+## Wineries and event venues
+A tasting room or wedding barn sounds simple and is not. Once a crowd gathers, the building needs exits, restrooms, fire protection, accessible routes and parking to match. Converting an actual old barn is possible, though it usually needs new structure inside the old skin. Covered pavilions are a good way to add capacity without the cost of a conditioned building.
+
+## Homes in the hills
+Lots outside town are wooded, sloped and often reached by a private road or a creek crossing. Before we talk about floor plans we look at the drive, the well, the septic area and where a crane could stand. A covered porch facing the ridge will get more use than a formal dining room. See our [covered timber porch](projects/covered-timber-porch/).
+
+## A college town as well
+The University of North Georgia brings students, staff and rental demand. Small apartment buildings, renovated houses and shops close to campus are steady work, and many sit close enough to the district that design review is worth checking first.
+
+=== jasper-ga | Jasper
+title: Jasper & Talking Rock, GA General Contractor | Zion
+desc: Commercial, church and restoration work in Jasper, Talking Rock and Pickens County, GA. Both towns are past customers. Permit and marble-town notes.
+intro: Public, commercial and residential work across Pickens County. Jasper and Talking Rock are both past customers.
+county: Pickens County
+img: ramp
+services: commercial-construction, church-construction, historical-restoration, industrial-construction
+projects: accessible-entry-railings, timber-frame-pavilion, metal-building-elevated-entry
+near: canton-ga, blue-ridge-ga, dawsonville-ga
+---
+Jasper calls itself the First Mountain City, and it sits in marble country. Stone quarried nearby at Tate and Marble Hill went into courthouses, monuments and banks all over the country. It also shows up closer to home, in walls, steps and curbs that would be a luxury anywhere else.
+
+## Working with local stone
+If your building has Georgia marble, treat it as an asset. It can be cleaned gently, reset and patched, but acid cleaners and sandblasting will ruin the surface. New stone makes sense in small amounts where hands and eyes go: a threshold, a counter, a sign base, a hearth.
+
+## Two towns, two offices
+### In Jasper
+The city's building department publishes separate checklists for new commercial construction and for commercial renovations. The renovation list calls for paper and digital plans carrying an architect's or engineer's stamp. Have those sealed drawings ready before you apply, even for work that seems modest.
+
+### In Talking Rock
+Talking Rock is a very small town with its own zoning and its own building permit process, including an online account for plan submission. Lots without sewer need a septic permit from Pickens County first. The town's old depot, shops and schoolhouse give it a character worth matching.
+
+### Everywhere else
+Outside the city limits, Pickens County Planning and Development is the place to begin.
+
+@img steps
+
+## What fits here
+- **Public buildings and parks.** Entrances, ramps, pavilions and renovations for facilities people use every week.
+- **Main Street buildings.** Upper floors turned into offices or apartments, and storefronts brought back.
+- **Shops and light industrial.** Highway 515 gives companies a fast route to metro Atlanta with less expensive land.
+- **Churches.** Many are adding classrooms, kitchens or a covered outdoor space.
+- **Mountain homes.** Communities such as Big Canoe and Bent Tree have design committees of their own, with rules on color, roofing and tree removal.
+
+## Making older buildings accessible
+A lot of public and commercial space in Pickens County predates modern accessibility rules. A ramp done badly looks like an apology. Done well, it looks as though it was always meant to be there. Our [accessible entry project](projects/accessible-entry-railings/) used brick, concrete and slim steel rails to keep the building's own look in charge.
+
+## Slope and weather
+Elevation changes quickly between town and the ridges. Winter ice, wind exposure and steep drives affect roofing choices, concrete schedules and delivery days. We build the calendar with that in mind and try to have a roof on before the worst of January.
+
+=== cumming-ga | Cumming
+title: Cumming & Forsyth County, GA Contractor | Zion Construction
+desc: Tenant buildouts, offices, schools and commercial construction in Cumming and Forsyth County, GA, with notes on city and county plan review.
+intro: Offices, retail, medical space and tenant buildouts in Cumming and across Forsyth County.
+county: Forsyth County
+img: office
+services: tenant-buildout, commercial-construction, private-school-construction, luxury-residential
+projects: glass-office-buildout, commercial-wood-framing, custom-kitchen
+near: dawsonville-ga, buford-ga, roswell-ga
+---
+Forsyth County has spent the past few decades turning from farmland into one of the most sought-after places to live in Georgia. Families came for the schools and the lake. Dentists, gyms, restaurants, preschools and offices followed them, and are still following.
+
+Most commercial work here is about speed. Good space is leased quickly, and the business that opens first gets the customers.
+
+## Knowing which review you are in
+The City of Cumming covers a small area at the center of the county. Most addresses that say Cumming are in unincorporated Forsyth County, with a different office, different forms and different fees.
+
+### Inside the city
+Cumming takes civil and architectural plans electronically through an outside plan service. From there, the plans are routed to the Forsyth County Fire Marshal, and restaurant plans also go to the county health department. The plan service has its own fee on top of the review fees.
+
+### In the county
+Forsyth County strongly recommends an online meeting before you submit plans for a new commercial building. Take them up on it. Twenty minutes with the reviewer can prevent a round of comments. The county also lets the site permit and the building review run at the same time, and asks for as-built drawings of the finished site before it will issue the certificate that lets you open. That last item needs a surveyor, so book one early.
+
+@img office
+
+## Design standards by corridor
+Some parts of the county have overlay districts with extra rules on materials, landscaping, signs and buffers. South Forsyth and Coal Mountain are two examples. A building that was approved on one highway may need a different exterior on another. Tree protection and landscape plans are reviewed too, and can change where a building sits.
+
+## Common projects
+- Dental, medical and therapy offices
+- Restaurants and coffee shops, including second-generation space
+- Fitness studios with sound and vibration to control
+- Preschools, tutoring centers and private schools
+- Professional offices with glass fronts and private meeting rooms
+
+If your space is a shell, our [tenant buildout](services/tenant-buildout/) page explains what to check in the lease.
+
+## Homes and renovations
+Many of the county's big houses are now old enough to need new kitchens, windows and porches. Others need a lower level finished for parents or grown children. Neighborhood associations usually review exterior changes, so we get their form at the same time as the building permit.
+
+=== canton-ga | Canton
+title: Canton, GA General Contractor | Zion Construction
+desc: Commercial, church and historic district construction in Canton and Cherokee County, GA. How Canton reviews building exteriors and downtown changes.
+intro: Commercial buildings, churches, schools and downtown renovations in Canton and Cherokee County.
+county: Cherokee County
+img: woods-wall
+services: commercial-construction, church-construction, private-school-construction, historical-restoration
+projects: steel-building-woods, metal-building-elevated-entry, accessible-entry-railings
+near: woodstock-ga, jasper-ga, roswell-ga
+---
+Canton was a cotton mill town known for its denim. The mills closed, the interstate arrived, and the city has been finding new uses for its hills, its riverfront and its brick buildings ever since. Cherokee County's own motto describes the location well: "Where Metro Meets the Mountains."
+
+## Canton looks at every commercial exterior
+This is the detail that surprises people. In Canton, the outside of any new commercial building is reviewed for design, not only buildings downtown. So are exterior changes to existing ones.
+
+- **In the downtown historic district,** the Historic Preservation Commission decides, and you need a certificate of appropriateness.
+- **Everywhere else in the city,** a separate oversight committee does the review.
+
+That makes elevations, materials and colors part of the first submission. A plain metal building will need a better face than the catalog shows. Brick, stone or wood at the entry, some depth in the walls and a roofline with a little shape usually make the difference.
+
+@img woods-frame
+
+## Downtown Canton
+The commercial blocks near the old courthouse are on the National Register of Historic Places. Many of these buildings are narrow and deep with party walls, high ceilings and a basement door on the lower street. They make good restaurants, offices and apartments once exits, sprinklers and restrooms have been worked out. The city publishes design guidelines, and reading them first saves a redesign.
+
+## Permits in the city and the county
+The city requires permits for new construction, remodeling and interior commercial finish work. Outside the city, Cherokee County's development service center is also located in Canton, which leads to a fair amount of confusion. Check your parcel. County projects along the Highway 92 corridor have an additional set of overlay rules.
+
+## Working on hills
+Flat commercial land near I-575 is mostly taken, so newer sites tend to have a slope. Retaining walls, split-level entries and parking on two grades are common. The building can help by stepping down with the land, which gives you a lower floor with its own front door.
+
+## Where we can help
+- Shops, warehouses and service buildings near the interstate
+- Church additions and multipurpose buildings
+- Private school classrooms and gyms
+- Restaurant and office conversions downtown
+- Accessible entrances for older buildings
+
+=== blue-ridge-ga | Blue Ridge
+title: Blue Ridge, GA Builder: Homes, Lodges, Bridges | Zion
+desc: Mountain homes, lodging, porches and private bridges in Blue Ridge and Fannin County, GA. Steep lots, trout streams and two-step permits explained.
+intro: Mountain homes, lodges, porches and private bridges in Blue Ridge and Fannin County.
+county: Fannin County
+img: porch
+services: luxury-residential, bridge-construction, hotel-construction, land-development
+projects: covered-timber-porch, mountain-icf-home, steel-timber-bridge
+near: jasper-ga, dahlonega-ga, dawsonville-ga
+---
+People come to Blue Ridge for the train, the trout and a porch with a view. Many of them decide to stay, or at least to buy a place. That demand keeps pushing construction onto steeper and more remote land.
+
+## Building on steep ground
+A mountain lot rewards patience at the start.
+
+- **Get the road right.** A driveway that a pickup can climb may stop a concrete truck. Grade, curves and a turnaround come first.
+- **Step the foundation.** A house that follows the slope needs less wall and less digging.
+- **Move the water.** Rain comes off the hill above you. It needs a path around the house, not under it.
+- **Protect the trees you want.** Roots die when trucks park on them, and the tree falls two years later.
+- **Plan for wind and ice.** Exposed ridges are hard on shingles, screens and tall glass.
+
+Georgia also sets standards for what it calls protected mountains: land at 2,200 feet or higher with a slope of 25 percent or more across at least 500 feet. Local rules for those areas can limit clearing, building height and density. If your lot is high and steep, ask before you buy.
+
+@img mountain
+
+## Two offices, in order
+For property inside Blue Ridge city limits, you need the city's approval before the Fannin County Building Department will handle the building permit. Outside the city, you begin with the county, whose checklist starts with the deed or lease. Septic approval should be in hand early, since it can decide how many bedrooms the lot will carry.
+
+## Creeks, trout and bridges
+Many of the county's streams are trout waters, which carry a wider protected buffer than other Georgia streams. A crossing has to respect that and still let a fire engine reach the house. Our [bridge construction](services/bridge-construction/) page explains loads, abutments and stream rules.
+
+## Rental cabins that last
+A rental gets ten years of wear in three. If you plan to rent, choose materials for it: solid decking, composite or metal where boards stay wet, tile in every bath, a lockable owner's closet and mechanical equipment a stranger cannot adjust. Check the current short-term rental rules, which are separate from building permits.
+
+## Lodging and downtown
+Small hotels, inns and shops near the depot have to fit narrow lots and heavy weekend traffic. Deliveries, crane days and concrete pours are better on a Tuesday than on a Friday in October.
+
+## Houses for real winters
+At this elevation, insulation and air sealing pay back quickly. Insulated concrete walls, deep overhangs and covered entries are worth the money. So is a generator hookup, since a downed limb can take out the power for days.
+
+=== buford-ga | Buford
+title: Buford, GA Commercial & Industrial Contractor | Zion
+desc: Warehouse, retail, hotel and tenant buildout construction in Buford, GA. How a city in two counties handles permits, walls and interior finish work.
+intro: Warehouses, retail, hotels and tenant buildouts in Buford, where Gwinnett and Hall counties meet.
+county: Gwinnett and Hall counties
+img: cage
+services: industrial-construction, tenant-buildout, hotel-construction, commercial-construction
+projects: secure-warehouse-storage, glass-office-buildout, steel-building-frame
+near: gainesville-ga, cumming-ga, roswell-ga
+---
+Buford has two interstates, a mall that draws from half of North Georgia, a lake at its back door and an old leather town at its heart. The mix keeps contractors busy, with distribution space near I-985, retail around the Mall of Georgia and brick storefronts on Main Street.
+
+## One city, two counties
+Buford's city limits reach into both Gwinnett and Hall counties. The city runs its own permits and inspections for property inside those limits. Outside them, the county you happen to be in takes over, and many Buford mailing addresses are really in unincorporated Gwinnett. The first page of any plan set should make the jurisdiction clear.
+
+## Permit notes
+- The city lists separate permits for clearing, grading, development, building and interior finish. A tenant buildout normally falls under the last one.
+- Retaining walls must be submitted and approved separately from the site plan, which can catch people by surprise on sloped lots.
+- Each sign needs its own permit as well.
+- Zoning conditions attached to a property carry over to new owners. Ask for them in writing before you design.
+
+@img cage
+
+## Warehouse and distribution space
+Companies come here for quick access to I-85 and I-985. Many lease space in an existing building and need it changed to suit: more dock doors, offices for a dispatcher, cages for high-value goods, better lighting or a coated floor. Controlled storage is a specialty in itself. Our [secure warehouse storage](projects/secure-warehouse-storage/) page shows floor-to-ceiling partitions built inside a larger building.
+
+### Before you lease a warehouse
+Check the sprinkler rating against how high you plan to stack. Check the slab for old anchor bolts and repairs. Count the truck positions at the busiest hour, not on a quiet afternoon.
+
+## Retail near the mall
+National tenants arrive with their own drawings and strict dates. Landlords have rules about work hours, roof access and approved fire alarm vendors. The job is mostly coordination, and the winning move is to order storefront, doors and rooftop units as early as the lease allows.
+
+## Hotels
+Interstate travelers, lake visitors and events all fill rooms in this area. Many of the hotels are at the age when a brand asks for a full renovation. We cover phasing and brand reviews on our [hotel construction](services/hotel-construction/) page.
+
+## Main Street
+Historic downtown Buford grew around the tanning and leather trade. Its brick buildings now hold studios, restaurants and shops. Old industrial buildings can have wonderful bones and unknown floors, so testing comes before plans.
+
+=== woodstock-ga | Woodstock
+title: Woodstock, GA Contractor for Shops & Offices | Zion
+desc: Restaurant, retail and office construction in Woodstock, GA. Downtown District standards, overlay corridors, fire review and building beside neighbors.
+intro: Restaurants, shops, offices and mixed-use projects in Woodstock and southern Cherokee County.
+county: Cherokee County
+img: posts
+services: tenant-buildout, commercial-construction, luxury-residential, historical-restoration
+projects: glass-office-buildout, commercial-wood-framing, custom-kitchen
+near: canton-ga, roswell-ga, cumming-ga
+---
+Woodstock is what a lot of small cities are trying to become. It built a walkable downtown around its old railroad main street, linked it to trails, and filled it with restaurants, homes and an amphitheater. People park once and stay for the evening.
+
+That success shapes the construction. Space is scarce, sidewalks are full and the building next door is always occupied.
+
+## Rules that change by street
+Woodstock uses districts and overlays, so the same building may be judged differently in different places.
+
+- **The Downtown District** has standards meant to protect the historic center and its role as the heart of the city. Larger projects go through a master plan review.
+- **The Parkway Overlay** covers the Highway 92 corridor.
+- **The Ridgewalk Overlay** applies near the outlet shops and the interchange at Ridgewalk Parkway.
+
+Each can affect building height, materials, landscaping, signs and where parking goes. We check the map before we sketch.
+
+## What the city wants to see
+The building department takes only complete submittals. For commercial projects, the package includes the fire department's own review application along with building plans, site plans and a detailed scope of work. The scope matters more than people think. A clear page describing exactly what will change makes the reviewer's job easy.
+
+@img posts
+
+## Building in a busy downtown
+### Logistics
+Deliveries need a time and a place to stop. Dumpsters may need permission. Cranes and concrete pumps are best booked for early mornings on weekdays that have no event.
+
+### Shared walls
+Many downtown spaces touch a neighbor. Sound, vibration, dust and smell all travel. Fire-rated walls have to be kept intact, and every pipe through them has to be sealed and inspected.
+
+### Restaurants
+Hood exhaust, grease, trash and rooftop equipment are the hard parts when there are apartments upstairs. Solving them on paper is much cheaper than moving a duct after the ceiling is up.
+
+## Mixed-use buildings
+Shops below and homes or offices above work well here. The structure usually changes at the second floor: steel columns and wide openings at the street, then wood framing above. That transfer level needs careful engineering, because walls upstairs rarely line up with columns below. Our [commercial framing](projects/commercial-wood-framing/) project shows steel columns and wood floor trusses working together.
+
+## Homes near town
+Older houses close to downtown are being expanded or replaced. Small lots, setbacks and mature trees limit what fits, so additions often go up instead of out. Our [luxury residential](services/luxury-residential/) page talks about making an addition look as if it belongs.
+
+=== roswell-ga | Roswell
+title: Roswell, GA Contractor: Historic & Commercial | Zion
+desc: Commercial buildouts, historic district work and custom homes in Roswell, GA. How the HPC and Design Review Board fit into your construction schedule.
+intro: Commercial buildouts, historic district projects and custom homes in Roswell and North Fulton.
+county: Fulton County
+img: house
+services: historical-restoration, tenant-buildout, luxury-residential, private-school-construction
+projects: blue-gray-home, glass-office-buildout, accessible-entry-railings
+near: woodstock-ga, cumming-ga, canton-ga
+---
+Roswell was a mill town before the Civil War, and it still has antebellum houses, mill ruins and one of the liveliest main streets in the state along Canton Street. It also has business parks, shopping centers and large neighborhoods along Georgia 400. Two very different sets of expectations live inside one city limit.
+
+## Which board will see your project?
+### In the historic district
+Roswell's historic district covers about 640 acres. Design review there belongs to the Historic Preservation Commission, which issues certificates of appropriateness. The city's application form asks you to certify that you have already met with staff about the project, so that meeting is the true starting line.
+
+### Elsewhere in the city
+Commercial projects outside the district may go to the Design Review Board, which compares plans with the city's comprehensive plan and design guidelines. Its cases include additions as well as new buildings.
+
+Neither board replaces the building permit. Think of them as a step before it, with a public meeting and a calendar of its own.
+
+@img house
+
+## Tips for a smoother review
+- Bring material samples and photos of the neighboring buildings, not just drawings.
+- Show how the new part meets the old part. That joint is where most questions land.
+- Settle windows early. Size, spacing and the depth of the frame carry more weight than color.
+- Hide equipment on the first submission: meters, vents, rooftop units and dumpsters.
+
+## Offices that need a second life
+Many of the office parks along 400 date from the eighties and nineties. The buildings are sound, but the layouts are dark and chopped up. Opening the center, moving private offices behind glass, replacing ceilings and lights and updating the restrooms can make one feel new for a fraction of the cost of building. See the [glass office buildout](projects/glass-office-buildout/).
+
+## Homes
+Large lots near the river, golf communities and older neighborhoods close to Canton Street all produce renovation work. Tree rules, stream buffers near the Chattahoochee and neighborhood covenants can each limit an addition. We look at all three before drawing. Kitchens, porches and rear additions with a wall of windows are popular requests, like the one on our [blue-gray home](projects/blue-gray-home/).
+
+## Schools and churches
+North Fulton has a strong private school and church community, often on campuses that are already full. Adding a floor, enclosing a courtyard or reworking an old wing may be the only way to grow. That sort of work happens in summer, close to neighbors, with no room for a late start.

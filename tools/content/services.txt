@@ -1,0 +1,580 @@
+=== commercial-construction | Commercial construction
+title: Commercial Construction in North Georgia | Zion Construction
+desc: Ground-up commercial buildings, additions and renovations from a design/build general contractor in Dawsonville, GA. What drives cost, permits and schedule.
+intro: New buildings, additions and renovations for businesses, investors and local governments across North Georgia.
+img: dusk
+projects: metal-building-elevated-entry, commercial-wood-framing, accessible-entry-railings
+services: tenant-buildout, industrial-construction, hotel-construction
+areas: dawsonville-ga, gainesville-ga, cumming-ga, canton-ga
+---
+A commercial building has to earn its keep. It needs to open on time, pass every inspection, hold up to daily traffic and leave enough in the budget to run the business inside it. Those goals pull against each other, and most of the tension gets settled long before anyone pours concrete.
+
+Zion is a design/build firm, so the people pricing the building are in the room while it is being drawn. If a wall of glass costs more than the rest of the storefront combined, you hear about it while it is still a line on paper.
+
+## What we build
+- Offices, retail and mixed commercial buildings
+- Municipal and public buildings
+- Additions that tie into an existing structure
+- Renovations and changes of use
+- Entries, ramps, stairs and railings that bring older buildings up to date
+
+## How a commercial project moves
+### 1. Feasibility
+Before design starts, a few plain questions need answers. Does the zoning allow the use? Is there sewer, or will the site need septic? How many parking spaces does the code require, and do they fit? Is the power at the street enough? A no on any of these can end a project cheaply. Finding out after the drawings are finished is the expensive way.
+
+### 2. Design and pricing together
+The floor plan, structure and systems get worked out alongside a running cost estimate. This is the stage to trade one thing for another: a simpler roof for better finishes, or a few less feet of width so standard trusses will span it.
+
+### 3. Permits and plan review
+Commercial plans normally go through both the building department and the fire marshal, and restaurants add the health department. Georgia moved to the 2024 editions of the International Building Code and its companion codes on January 1, 2026, with state amendments. A set of drawings that was approved a few years ago may need updating before it can be permitted today.
+
+### 4. Construction
+Foundation, structure, roof, exterior, then the rough-in for plumbing, electrical, mechanical and fire protection. Each of those is inspected before the walls close. Finishes come last, and so does the long list of small things that make a building feel done.
+
+### 5. Closeout
+You need a certificate of occupancy before you can open, and in many places the fire marshal signs off separately. We plan for that at the start, because the items that hold up a certificate are usually ordered months earlier.
+
+@img ramp
+
+## What drives the cost
+Square footage gets the attention, but two buildings of the same size can be far apart in price. The biggest swings usually come from these:
+
+- **Structure and span.** Wide open rooms cost more to roof than rooms with interior columns.
+- **Occupancy.** A restaurant or assembly space needs more exits, plumbing, ventilation and fire protection than an office.
+- **Exterior skin.** Metal panel, block, brick and glass each sit at a different price and carry different upkeep.
+- **Mechanical load.** Kitchens, server rooms and crowded rooms need far more cooling.
+- **The site itself.** Slope, soil, utilities and required road improvements can rival the building.
+
+## Wood, steel or masonry?
+Light wood framing is fast and familiar, and it suits low-rise buildings with regular rooms. Steel handles long spans and tall walls, and it will not burn, though it still needs protection from fire in some uses. Masonry is durable and quiet, and it resists damage better than anything else at ground level. Plenty of good buildings use all three: block at the elevator and stair shafts, steel where the span is wide, wood everywhere else. Our [commercial framing project](projects/commercial-wood-framing/) is that kind of mix.
+
+## Renovating an existing building
+Reusing a building can save time, but it carries unknowns. Older structures hide things: undersized beams, wiring from three owners ago, a slab with no vapor barrier. A change of use, such as turning a shop into a restaurant, can also trigger upgrades to exits, restrooms and accessibility. We would rather open a few walls early than guess. If the building is old enough to have real character, read our page on [historical restoration](services/historical-restoration/) too.
+
+## Questions owners ask
+? How early should I call a contractor?
+Before you buy the land, if you can. A short look at a site can turn up a problem that no listing mentions.
+? Do I need an architect first?
+Not with a design/build firm. The design is part of what you are hiring. If you already have drawings, bring them and we will work from there.
+? Can you build while my business stays open?
+Often, yes. It takes phasing, temporary walls and some night or weekend work, and it needs to be planned into the price from the start.
+
+=== industrial-construction | Industrial construction
+title: Industrial & Steel Building Construction | Zion Construction
+desc: Warehouses, shops and pre-engineered steel buildings in North Georgia. How to size the slab, doors, clear height and power before you order steel.
+intro: Warehouses, shops, distribution space and pre-engineered steel buildings, planned around the work that happens inside.
+img: steel
+projects: steel-building-frame, steel-building-woods, secure-warehouse-storage
+services: commercial-construction, land-development, tenant-buildout
+areas: gainesville-ga, buford-ga, jasper-ga, dawsonville-ga
+---
+An industrial building is a tool. The right one makes a crew faster every day for thirty years. The wrong one has a column where the forklift needs to turn.
+
+That is why we start with the operation and work outward. What comes in, on what kind of truck? How high do you stack? What is the heaviest thing that will ever sit on the floor? The answers set the size and shape of the building more than any brochure does.
+
+## The numbers to settle first
+- **Clear height.** Measured to the lowest obstruction, which is often a light, heater or sprinkler pipe and not the steel itself.
+- **Bay spacing.** Wider bays give you freedom inside and cost more in steel. Rack layouts usually decide the best number.
+- **Door sizes and locations.** Dock-high doors, drive-in doors and people doors all fight for the same walls.
+- **Floor load.** Pallet racks put big loads on small footplates. Machinery adds vibration.
+- **Power.** Three-phase service, transformer size and lead time from the utility.
+- **Future growth.** Which wall comes down when you expand?
+
+@img steel
+
+## Pre-engineered metal buildings
+Most of the shops and warehouses going up in North Georgia are pre-engineered steel. The manufacturer designs the frames for your loads, cuts and drills everything at the plant, and ships it ready to bolt together. The main frames go up first, then the roof purlins and wall girts that tie them together, then insulation and panels.
+
+It is an efficient system with one catch: the building is made to order. A door that moves after the steel has been released is no longer a small change. We push hard to lock the layout before the order goes in.
+
+### Red iron and light-gauge kits
+You will see cheap steel building kits online. Many use light-gauge tubing and are fine for covering a boat. A working building with overhead doors, a crane, a mezzanine or a sprinkler system needs heavier rigid frames, engineered for local wind and snow loads and drawn by an engineer who will stamp them. Building departments ask for that stamp.
+
+## The slab matters as much as the steel
+Anchor bolts have to land exactly where the frames expect them. A slab that is out of level by a little becomes a rack that leans at the top. Things worth deciding before the pour:
+
+- Slab thickness and reinforcing under racks and equipment
+- Joint layout, so cracks form where you want them and forklifts do not pound the edges
+- Floor drains, trenches and conduit, since cutting a finished slab is slow and loud
+- Surface hardener or coating for abrasion, oil or washdown
+
+## Insulation and condensation
+Bare metal panels sweat. Warm, damp air meets a cold roof and drips onto whatever you are storing. In a Georgia climate that is a real problem for much of the year. A proper insulation and vapor barrier system stops it, and it is much easier to install while the panels are going on than afterward. Our [steel building in the woods](projects/steel-building-woods/) shows the insulated walls before the interior was closed in.
+
+## Offices inside the shop
+Most industrial buildings need a clean corner: an office, a break room, restrooms that meet accessibility rules, maybe a showroom. Building these inside the shell is cheaper than building them beside it. They do need their own heating and cooling, sound control and sometimes a rated wall between them and the shop floor.
+
+## Fire protection
+Storage height and what you store both affect the sprinkler design. Stacked plastic goods burn very differently from stacked pipe. If you expect to change what you keep in the building, say so early, because upgrading a sprinkler system later means a new water supply calculation and often new pipe.
+
+## Questions owners ask
+? What takes the longest?
+Often the steel order and the electrical gear, not the building work. Both should be ordered as soon as the design is firm.
+? Can a metal building look good?
+Yes. Brick or stone at the base, a real entry canopy, good lighting and a considered color go a long way. See the [metal building with an elevated entry](projects/metal-building-elevated-entry/).
+? Can you add onto a steel building I already own?
+Usually. The end wall frame decides how easy it is. If it was built as an expandable frame, the addition is simple. If not, we add a new frame beside it.
+
+=== luxury-residential | Luxury residential
+title: Luxury Home Builder & Additions in North Georgia | Zion
+desc: Custom homes, major additions, kitchens, timber porches and pool pavilions in North Georgia, designed and built by one firm based in Dawsonville.
+intro: Custom homes, major additions, kitchens and outdoor living spaces, designed and built by one team.
+img: house
+projects: blue-gray-home, custom-kitchen, pool-pavilion, mountain-icf-home
+services: historical-restoration, land-development, bridge-construction
+areas: dahlonega-ga, blue-ridge-ga, dawsonville-ga, roswell-ga
+---
+A custom home asks you to make several hundred decisions, many of them about things you have never thought about before. How deep should a kitchen counter be? Which way does the pantry door swing? Where does the wet dog go?
+
+The best houses are the ones where someone thought those through in order, with the land and the budget in view the whole time. That is what we mean by design/build at home.
+
+## What we take on
+- New custom homes
+- Second stories, wings and large additions
+- Kitchens, primary suites and whole-house renovations
+- Finished lower levels on sloped lots
+- Covered porches, pavilions and outdoor fireplaces
+
+## Start with the land
+North Georgia lots are rarely flat. A slope is a gift if you use it: a walkout lower level, long views from the main floor, a garage tucked underneath. Fight the slope and you pay for tall foundation walls that nobody sees. Before the first sketch we want to know where the sun sets, where the water runs in a storm, where the septic field can go and how a concrete truck gets up the drive.
+
+@img mountain
+
+## Building on a mountain
+Exposed ridges get wind, ice and long winters by Georgia standards. One answer is insulated concrete forms, or ICF: hollow foam blocks that stack like masonry and get filled with reinforced concrete. The result is a solid concrete wall with insulation on both faces. It is quiet, tight and very strong. It also takes planning, because every outlet, pipe and window opening is easier to place before the pour. You can see one going up on our [mountain ICF home page](projects/mountain-icf-home/).
+
+## Kitchens that work
+A pretty kitchen that fights you every evening is a failure. We look at the walking path between sink, range and refrigerator, how many people cook at once, and where groceries land when they come in the door. Then come the parts you see: cabinet style, stone, tile, lighting. Our [custom kitchen project](projects/custom-kitchen/) has a long working wall, a large island with seating and open shelving where it is useful.
+
+### Where to spend
+Put money into things that are hard to change later: windows, structure, insulation, plumbing locations and flooring. Paint, hardware and light fixtures can be upgraded any Saturday.
+
+## Living outside
+You can use a covered porch in this part of Georgia for most of the year, and it often becomes the favorite room of the house. A good one needs a roof that belongs to the house, a ceiling worth looking at, lighting on dimmers and somewhere for smoke to go if there is a fireplace. Timber framing suits it well. See the [covered timber porch](projects/covered-timber-porch/) and the [pool and pavilion](projects/pool-pavilion/).
+
+## Additions without the seam
+Everyone has seen the addition that looks like it was delivered by crane. Matching a roof pitch, siding exposure, window proportion and floor height takes care, and sometimes it means redoing a little of the old house so the new part makes sense. The other hard part is inside, where the hallway to the new room has to come from somewhere.
+
+## Living through it
+If you plan to stay in the house during the work, we talk honestly about dust, noise, one bathroom and a microwave in the dining room. Sometimes moving out for the worst six weeks costs less than stretching the job around you.
+
+## Questions homeowners ask
+? Do you work from my plans?
+Yes. We can price and build from plans you own, and flag anything that will be hard to build or hard to permit.
+? How do allowances work?
+An allowance is a placeholder for something you have not picked yet, such as tile. If you choose above it, the price goes up. We would rather help you choose real products early so there are fewer surprises.
+? What about the pool?
+A pool, its deck, the fence and any pavilion should be designed together. Grades, drainage and the required barrier all affect each other.
+
+=== hotel-construction | Hotels
+title: Hotel Construction & Renovation in Georgia | Zion Construction
+desc: Hotel construction and renovation for owners and franchisees in Georgia. Brand standards, life safety, phasing and what holds up opening day.
+intro: Ground-up hotels and renovations for owners and franchisees, with experience on Holiday Inn / IHG and Country Inn & Suites work.
+img: hotel
+projects: holiday-inn-express, commercial-wood-framing
+services: commercial-construction, tenant-buildout, historical-restoration
+areas: dahlonega-ga, gainesville-ga, blue-ridge-ga, buford-ga
+---
+A hotel is dozens of small apartments stacked on top of a restaurant, a laundry, a lobby and sometimes a pool or a parking deck. Every room has a bathroom, every wall between rooms has to be quiet, and every day the doors stay closed is a day of revenue gone.
+
+Our past customers include Holiday Inn / IHG and Country Inn & Suites. You can follow one project from the crane to the finished brick on our [Holiday Inn Express page](projects/holiday-inn-express/).
+
+## Three sets of rules at once
+Hotel owners answer to the building code, the fire marshal and the brand. They do not always agree with each other.
+
+- **The code** covers structure, exits, energy and accessibility, including how many guest rooms must be accessible and how they are spread among room types.
+- **The fire marshal** reviews life safety. In Georgia the state office oversees fire safety for hotels, and any building more than three stories tall falls under the state's special hazard rules as well.
+- **The brand** has a standards manual that reaches down to the outlet beside the bed. It also controls when you are allowed to open.
+
+We line the three up early, so a change for one does not break another.
+
+@img hotel-crew
+
+## What makes hotels hard to build
+### Repetition
+One mistake in a guest bathroom is a nuisance. The same mistake in ninety bathrooms is a disaster. A finished sample room, built early and walked by the owner and the brand, is one of the best investments on a hotel job.
+
+### Vertical stacks
+Plumbing, exhaust and electrical run straight up through the building. If a stack shifts on one floor, it shifts on all of them. The stacks have to be coordinated before framing starts.
+
+### Sound
+Guests forgive a small room. They do not forgive hearing the television next door. Double studs, sealed penetrations, resilient ceilings and careful outlet placement do more for reviews than an expensive lobby.
+
+### Water
+Showers, ice machines, laundry and window units all bring moisture. Flashing, drain pans and weather barriers get checked before they disappear behind a finish.
+
+## Structure choices
+Many mid-size hotels use wood or light steel framing for the guest floors, with concrete or steel at the ground level where the lobby, meeting rooms or parking need open space. Elevator and stair shafts are often poured concrete or block, because they have to stand on their own early and resist fire. That mix lets the guest floors go up quickly once the base is ready.
+
+## Renovating while you are open
+Property improvement plans usually arrive with a brand deadline. Most owners cannot afford to close, so the work happens a floor or a wing at a time. That takes a room schedule agreed with the front desk, material staged off site, quiet hours that are actually kept, and a clean separation between guests and workers. Losing a block of rooms for four weeks is easier to plan around than losing scattered rooms for four months.
+
+## Downtown hotels
+A hotel on a town square has to fit in. Brick, window proportions, cornices and the way the building meets the sidewalk may all go before a local design or preservation board. Parking, deliveries and crane access are tighter too. Several North Georgia downtowns work this way, including [Dahlonega](service-areas/dahlonega-ga/) and [Roswell](service-areas/roswell-ga/).
+
+## Questions hotel owners ask
+? When should the brand see drawings?
+Early, and again before construction. Late comments from a brand reviewer are a common cause of rework.
+? What usually delays opening?
+Elevators, fire alarm testing, furniture deliveries and final utility connections. All four should be tracked from the first month.
+? Can you take over a stalled project?
+Possibly. The first step is finding out what has been inspected, what has been paid for and what condition the work is in.
+
+=== tenant-buildout | Commercial tenant buildout
+title: Commercial Tenant Buildout Contractor | Zion Construction
+desc: Office, retail, medical and warehouse tenant buildouts in North Georgia. Lease points to check, landlord work letters, permits and realistic scheduling.
+intro: Turning an empty shell, or somebody else's old office, into a space that works for your business.
+img: office
+projects: glass-office-buildout, secure-warehouse-storage
+services: commercial-construction, industrial-construction, hotel-construction
+areas: cumming-ga, woodstock-ga, buford-ga, roswell-ga
+---
+A buildout runs against a clock. Your lease has a start date, the rent may begin whether you are open or not, and the staff you hired needs somewhere to sit. The construction itself is often the shortest part. Getting to the first day of work is what takes the time.
+
+## Before you sign the lease
+A contractor can save you more money before the lease is signed than after. A walk through the space should answer these:
+
+- How much power does the panel have, and is it enough for your equipment?
+- Does the heating and cooling serve your suite alone, and how old is it?
+- Where are the sewer lines? Moving a restroom across a slab means cutting concrete.
+- Is there a sprinkler system? Every new wall can mean moving heads.
+- Was the last tenant the same type of use? If not, the building department may treat your move as a change of occupancy.
+- Who pays for accessibility upgrades to the entrance and restrooms?
+
+## Reading the work letter
+The work letter is the part of the lease that says who builds what. Two phrases cause trouble. A **vanilla shell** normally means finished walls, a ceiling, basic lighting, a restroom and working air, though no two landlords define it the same way. A **cold dark shell** can mean a slab and four walls. If you have an improvement allowance, check when it is paid. Many landlords pay it back after you open, so you carry the cost until then.
+
+@img office
+
+## Types of space
+### Offices
+Privacy and daylight compete. Glass-front offices along a corridor let light reach the middle of the floor, and shades give people privacy when they need it. Pay attention to sound: full-height walls and insulation above the ceiling stop conversations from traveling. See the [glass office buildout](projects/glass-office-buildout/).
+
+### Retail
+Customers notice lighting first and flooring second. Behind the scenes, retail needs storage, a delivery path and a counter with enough outlets.
+
+### Restaurants
+The most complicated buildout there is. Hoods, grease traps, floor drains, gas, make-up air and health department review all have to line up. An old restaurant space with a usable hood and grease trap can be worth a higher rent.
+
+### Medical and dental
+Plan for more plumbing, more power, wider doors, X-ray shielding in some rooms and strict finishes.
+
+### Secure and controlled storage
+Some products need restricted access, steady temperatures or a paper trail. Floor-to-ceiling wire partitions, locking gates, cameras and backup power can be built inside an existing warehouse. Our [secure warehouse storage](projects/secure-warehouse-storage/) page shows one.
+
+## A realistic schedule
+A small office with no plumbing changes moves quickly once it is permitted. A restaurant does not. Either way, the calendar has the same parts: measure and design, price, submit for permit, order long lead items, build, inspect, move in. Doors, storefront glass, switchgear and rooftop units are the usual late arrivals, so we order them as soon as the plans are settled and sometimes before the permit is in hand.
+
+## Keeping the neighbors happy
+Most buildouts happen beside people who are trying to work. Core drilling at noon will start a feud with the dentist next door. Loud work before or after hours, floor protection in shared halls and a dust barrier at the door keep the landlord on your side.
+
+## Questions tenants ask
+? Do I need a permit for a simple refresh?
+Paint and carpet usually do not need one. Moving walls, wiring, plumbing or ductwork normally does. The local office decides, so we ask.
+? Can I reuse the existing ceiling and lights?
+Often. It saves money if the new walls line up with the grid.
+? Who owns the improvements when I leave?
+Usually the landlord, and some leases make you remove them. Read that clause before you spend on built-ins.
+
+=== church-construction | Churches
+title: Church Construction in North Georgia | Zion Construction
+desc: Sanctuaries, fellowship halls, classrooms and church additions in North Georgia. Planning seating, parking, sound, phasing and committee decisions.
+intro: Sanctuaries, fellowship halls, classrooms and additions, planned around how your congregation gathers and what it can afford.
+img: pav-after
+projects: timber-frame-pavilion, metal-building-elevated-entry, accessible-entry-railings
+services: private-school-construction, historical-restoration, commercial-construction
+areas: dawsonville-ga, jasper-ga, canton-ga, dahlonega-ga
+---
+Church buildings are paid for by people who already gave to something else that week. That deserves care. It means a budget nobody has to apologize for, and a building that serves on Tuesday as well as Sunday.
+
+It also means working with a committee. We expect that. Good church projects have a small group with authority to decide, a larger group that gets to be heard, and a clear line between the two.
+
+## Begin with the week, not the building
+Before anyone draws a steeple, write down what happens on the property from Sunday to Saturday. Worship, children, youth, meals, funerals, weddings, food pantry, a preschool, the scout troop. Most churches find that the sanctuary is used for a few hours and the fellowship hall is overrun. The building should follow the calendar.
+
+## Rooms and what they need
+### The sanctuary
+Sight lines, sound and light decide whether a room feels right. A room that is good for a pipe organ is hard on spoken words, and a room tuned for a band can feel dead for a choir. Tell us how you worship before the ceiling is designed, because the ceiling is where most of the acoustics live.
+
+### Fellowship hall and kitchen
+Decide early whether you want a warming kitchen or a commercial one. A commercial kitchen brings a hood, fire suppression, a grease trap and health department review. A warming kitchen is much simpler and is enough for many congregations.
+
+### Children's wing
+Parents look for one secure check-in point, doors with glass, restrooms close by and a way out that does not cross a parking lot.
+
+### Outdoor space
+A covered pavilion gives you room for meals, camps and overflow without heating or cooling a single square foot. Our [timber-frame pavilion](projects/timber-frame-pavilion/) is a good example of what a simple roof and slab can do.
+
+@img pav-after
+
+## Seating, exits and parking
+These three are tied together. The number of seats sets the number and width of exits, the restroom count and the parking. In Georgia, a church that will hold 500 or more people in one room, or more than 1,000 in the whole building, also falls under the state's special hazard rules for fire safety. If you expect to grow past those numbers, it is worth planning for it in the first phase.
+
+Parking surprises people. A growing church often runs out of parking spaces before it runs out of seats.
+
+## Building in phases
+Few churches can build everything at once. A good master plan lets phase one stand on its own and look finished, while the utilities, parking and wall locations are ready for phase two. Common ways to phase:
+
+- Build a multipurpose room first and use it for worship until the sanctuary comes later
+- Shell in a lower level or second floor and finish it when funds allow
+- Run larger water, sewer and electrical lines now, even if only half is needed
+
+## Metal, wood or masonry
+Steel buildings give a lot of open space for the money, and with a proper entry and some brick they do not have to look like a warehouse. Timber and wood framing bring warmth. Many churches combine them, with a steel frame for the main room and exposed timber at the entrance.
+
+## Volunteers
+Members often want to help, and there is good work for them: painting, landscaping, assembling furniture, moving in. Structural, electrical and plumbing work belongs to licensed trades, both for insurance and because an inspector will ask. We can mark out the volunteer work in the plan so it fits the schedule.
+
+## Older sanctuaries
+If your building has history, an addition should respect it. New work can be set back, joined by a lower connector or built in a quieter version of the same brick. Making the front entrance accessible without spoiling it is often the hardest puzzle. We solved a similar one with a [ramp and steel railings on a brick building](projects/accessible-entry-railings/).
+
+## Questions building committees ask
+? What should we have ready for a first meeting?
+Average attendance, your weekly calendar, a survey or plat if you have one, and an honest budget range.
+? Can you help us present it to the congregation?
+Yes. Clear drawings and a plain cost breakdown answer most of the questions before they are asked.
+? Should we buy land before we design?
+Have someone look at zoning, utilities, access and slope before closing. Cheap land can be costly to build on.
+
+=== private-school-construction | Private schools
+title: Private School Construction in Georgia | Zion Construction
+desc: Classrooms, gyms and campus buildings for private schools in North Georgia. Summer schedules, safety, classroom design and state fire review.
+intro: Classrooms, gyms and campus buildings, scheduled around the school year.
+img: interior
+projects: commercial-wood-framing, metal-building-elevated-entry, steel-building-frame
+services: church-construction, commercial-construction, tenant-buildout
+areas: gainesville-ga, cumming-ga, canton-ga, roswell-ga
+---
+A school project has one deadline that cannot move: the first day of class. Families have paid tuition, teachers have set up rooms, and nobody wants to hear that the certificate of occupancy is a week away.
+
+So we plan school work backward from August. That tells us when the steel must arrive, when drawings must be approved and when the board has to vote.
+
+## The summer window
+Private schools have roughly ten weeks between graduation and the return of teachers. That is enough for a renovation, a roof, new flooring or a set of restrooms, provided everything is designed, permitted and ordered by spring. It is not enough for a new building. New construction usually spans a school year and needs a fenced site, separate truck access and an agreement about noise during exams.
+
+### A simple planning calendar
+- **Fall:** decide the scope and set a budget
+- **Winter:** finish drawings and submit for review
+- **Early spring:** approve, sign and order materials
+- **Late spring:** stage deliveries and prepare the site
+- **Summer:** build
+- **Two weeks before school:** inspections finished, furniture in, air running
+
+## Classrooms
+Good classrooms share a few things. Daylight comes from the side, not behind the teacher. Air is fresh and quiet, since a loud unit forces every child to listen harder. Walls stop sound from the next room. There is storage, more than anyone thinks. And the furniture can move, because the way a class is taught will change several times over the life of the building.
+
+@img interior
+
+## Gyms and multipurpose rooms
+A gym is the building most small schools want and the hardest one to afford. A single tall room with a stage at one end can serve sports, chapel, plays, graduation and lunch. Steel framing makes the long span practical. The parts that get forgotten are storage for chairs, sound treatment so speech is clear, and a lobby big enough for a crowd between games. The steel frame on our [steel building page](projects/steel-building-frame/) shows the sort of clear span involved.
+
+## Safety by design
+Security does not have to feel like a prison. Much of it is layout:
+
+- One main entrance, with a vestibule and a window into the front office
+- Long sight lines along halls and around the outside of the building
+- Classroom doors that lock from inside
+- A fenced play area that can be seen from indoors
+- Car line and buses kept apart from children on foot
+
+## Reviews and approvals
+Georgia treats schools as special occupancies for fire safety. A building with more than 15 students in any mix of grades one through twelve falls under the state's rules, so plan review by the fire marshal is part of the schedule. Preschools and child care have separate licensing rules that affect room sizes, sinks and outdoor play space. If a program may change later, design for the stricter rule now.
+
+## Schools that share a church campus
+Many private schools use church buildings during the week. It works well when both sides agree on storage, wall space, janitorial work and who controls the thermostat. It also raises building questions, because a Sunday school room and a weekday classroom are not always treated the same way by the code. Our [church construction](services/church-construction/) page covers the other half of that conversation.
+
+## Growing in steps
+Enrollment rises one grade at a time, and buildings can too. A classroom wing with a corridor that ends at a window is ready to be extended. A corridor that ends at a mechanical room is not. We look for those choices early, since they cost almost nothing on paper.
+
+## Questions school leaders ask
+? Are portable classrooms worth it?
+They solve a short-term problem. If you expect to need them for more than a few years, compare the total cost against a small permanent wing.
+? How do we build during a capital campaign?
+Break the project into parts that can each be finished and used. Donors give more easily to something they can walk through.
+? Can parents see progress?
+Yes, with planned tours. A site is not safe for drop-ins, but a scheduled walk is good for everybody.
+
+=== historical-restoration | Historical restoration
+title: Historic Building Restoration in North Georgia | Zion
+desc: Restoring historic homes, storefronts and churches in North Georgia. Certificates of appropriateness, tax credits, masonry, windows and hidden structure.
+intro: Repair and renewal for older buildings, keeping what gives them character while making them safe and useful again.
+img: ramp
+projects: accessible-entry-railings, holiday-inn-express, timber-frame-pavilion
+services: luxury-residential, church-construction, commercial-construction
+areas: dahlonega-ga, roswell-ga, canton-ga, jasper-ga
+---
+Old buildings were often made with better wood and worse foundations than anything built today. Restoring one is a matter of finding out which parts are worth trusting.
+
+The goal is simple to say. Keep the pieces that make the place itself. Repair what can be repaired. Replace only what cannot, and make the new work honest and compatible. Doing that takes patience and a willingness to look before cutting.
+
+## Four words that mean different things
+- **Preservation** keeps a building as it is and slows its decline.
+- **Rehabilitation** updates it for a new or continued use while keeping its character. Most projects are this.
+- **Restoration** returns it to how it looked at one point in time.
+- **Reconstruction** rebuilds something that is gone, based on evidence.
+
+Choosing the right one early keeps the budget and the review board pointed the same way.
+
+## Looking before cutting
+We like to spend time in an old building before pricing it. Floors tell you about the framing. Stains tell you about the roof. A crack that is wide at the top means something different from a crack that is wide at the bottom. Small openings in walls and ceilings show whether the wiring, plumbing and structure match the story you were told when you bought it.
+
+### What we often look for in this region
+- Stone or brick piers that have settled or lost mortar
+- Sills and joists damaged by termites or damp crawl spaces
+- Hard modern mortar that is breaking soft old brick
+- Porches that were enclosed, then half opened again
+- Lead paint, old insulation and other materials that need testing
+
+@img steps
+
+## Brick, mortar and windows
+Repointing is the most common way an old wall gets ruined. Early bricks are soft, and they need a soft mortar that gives before the brick does. A bag of modern cement mix can cause the faces of the brick to pop off within a few winters.
+
+Windows are the second. Original sashes can usually be repaired, weatherstripped and paired with storm windows. That often performs well, and review boards nearly always prefer it to replacement.
+
+## Local review
+Several North Georgia cities review exterior changes in their historic districts. Before a permit is issued, you may need a **certificate of appropriateness** from the local preservation commission. It can cover windows, roofing, siding, additions, signs and sometimes paint. Allow time for it: commissions tend to meet monthly, and an incomplete application waits for the next meeting. We cover the local details on our [Dahlonega](service-areas/dahlonega-ga/), [Roswell](service-areas/roswell-ga/) and [Canton](service-areas/canton-ga/) pages.
+
+## Tax credits
+Money may be available, with conditions. Georgia has offered a state income tax credit of 25% of qualifying rehabilitation costs, capped at $100,000 for a principal residence, for eligible historic properties. The federal program offers a 20% credit for certified historic buildings that produce income. Both require the work to follow published standards, and approval should be sought before work begins. The rules and yearly caps change, so confirm them with the Georgia Historic Preservation Division and your tax advisor before you count on them.
+
+## Bringing in modern life
+Air conditioning, new wiring, insulation and accessible entrances all have to go somewhere. In a historic building the question is where they will do the least harm. Ducts can run through closets. A ramp can sit at a side entrance and still feel like the front door. We built an [accessible entry with steel railings](projects/accessible-entry-railings/) on a brick building that shows how light that kind of addition can look.
+
+## New buildings beside old ones
+Infill on a historic street follows the same thinking. Match the scale, the rhythm of the windows and the materials, without faking an old building. Brick with arched window heads, as on the [Holiday Inn Express](projects/holiday-inn-express/), lets a large new building sit comfortably downtown.
+
+## Questions owners ask
+? Is restoring more expensive than building new?
+Sometimes. It depends on the foundation, the roof and how much original material is sound. A careful look first gives you a real answer.
+? Does the building have to meet today's code?
+Existing buildings have their own path through the code, and historic ones get some flexibility. Safety items still apply.
+? Can you give a fixed price?
+For the parts we can see, yes. For what is hidden, we agree on unit prices or allowances ahead of time so nobody is guessing later.
+
+=== bridge-construction | Bridges
+title: Private & Small Bridge Construction in Georgia | Zion
+desc: Steel and timber bridges for driveways, trails, parks and private roads in North Georgia. Load ratings, abutments, stream buffers and decking.
+intro: Steel and timber bridges for driveways, trails, parks and private roads, from the abutments to the railings.
+img: bridge-steel
+projects: steel-timber-bridge
+services: land-development, luxury-residential, commercial-construction
+areas: blue-ridge-ga, dahlonega-ga, jasper-ga, dawsonville-ga
+---
+In the North Georgia mountains, the best part of a property is often on the other side of a creek. A bridge can turn land you look at into land you use.
+
+It is also one of the few structures where a mistake is dangerous on the first day. The load, the water and the ground at each end all have to be understood before anyone orders steel.
+
+## What will cross it?
+This question comes before every other one. A footbridge, a golf cart path and a driveway are three separate designs. And a driveway bridge has to carry more than your truck:
+
+- Concrete and lumber trucks while you build
+- Propane, septic and moving trucks afterward
+- A fire engine, on the day it matters most
+
+Fire codes commonly call for access roads and bridges to hold a fire apparatus weighing 75,000 pounds. Local fire officials set the requirement, and it is worth a phone call before the design starts. A posted weight limit at the entrance helps protect the bridge for the rest of its life.
+
+## The parts of a small bridge
+### Abutments
+These are the concrete walls at each bank that hold up the ends. They carry the load into the ground and hold back the soil behind them. Most bridge problems begin here, usually because moving water has washed out the footing.
+
+### Beams
+Steel I-beams are the usual choice for vehicle bridges. They span a long way without a support in the stream. Cross bracing between them keeps the beams upright and makes them share the load. You can see the pattern clearly on our [steel and timber bridge](projects/steel-timber-bridge/).
+
+@img bridge-steel
+
+### Deck
+Timber decking looks right in the woods, is easy to repair and gives good traction when it is kept clean. Concrete lasts longer and weighs a lot more. The choice affects the beams, so it cannot wait until the end.
+
+### Railings
+On a vehicle bridge, a curb or rail keeps tires on the deck. On a footbridge, a guard keeps children off the rocks. Heavy timber posts and rails do both jobs and suit the setting.
+
+## Water rules
+Georgia protects a strip of natural vegetation along streams. The buffer is generally 25 feet on each side, and 50 feet along designated trout streams, which are common in the mountains. Crossings can often qualify for an exemption or a variance, and some streams involve federal permits as well. The width and height of the opening have to pass flood flow without backing water onto a neighbor.
+
+Permitting for the stream can take longer than building the bridge. Start there.
+
+## Getting equipment in
+A crane or telehandler has to reach the bank with a beam that may be forty feet long. Narrow roads, tight curves, soft shoulders and tree limbs decide the size of beam we can use, and sometimes whether it comes in one piece or two. We walk the route before we settle the design.
+
+## Culvert or bridge?
+A culvert is cheaper for a small stream and a poor idea for a lively one. Pipes clog with limbs, back up in storms and can block fish. A clear-span bridge leaves the stream alone and usually lasts longer. If the crossing is small, dry most of the year and easy to reach, a culvert can still be the sensible answer.
+
+## Looking after it
+A bridge asks for very little, but it does ask:
+
+- Clear limbs and debris from the abutments after big storms
+- Keep leaves off the deck so the boards can dry
+- Touch up steel where the coating is scratched
+- Tighten deck and rail fasteners after the first year as the timber dries
+- Look at the footings every spring for signs of washing
+
+## Questions landowners ask
+? How long can the span be?
+Rolled steel beams cover most creek crossings. Beyond that, the beams get deep and heavy, and a truss or a middle support may make more sense.
+? Can you repair an old bridge?
+Sometimes the abutments are sound and only the deck and rails need replacing. If the beams are rusted through or the footing has moved, a new bridge is safer.
+? Do you build bridges for parks and trails?
+Yes. Public paths add accessibility requirements for slope, width and surface, which we plan in from the start.
+
+=== land-development | Land development
+title: Land Development Planning in North Georgia | Zion
+desc: Design and construction management for land development in North Georgia. Zoning, utilities, access, phasing and budgeting before you buy or build.
+intro: Planning, design and construction management for owners turning a piece of land into finished buildings.
+img: pool
+projects: pool-pavilion, steel-building-frame, steel-timber-bridge
+services: industrial-construction, bridge-construction, commercial-construction
+areas: dawsonville-ga, jasper-ga, blue-ridge-ga, gainesville-ga
+---
+Owning land and having a buildable site are two different things. Between them sit zoning, surveys, utilities, road access, storm water rules and a budget that has to include all of it.
+
+Our part is the plan and the buildings. Zion is a builder, not a grading company, so clearing and earthwork belong to a site contractor. What we bring is the design, the sequence and the coordination that gets the property from an idea to a set of finished buildings.
+
+## Questions to answer before you buy
+Most contracts for land include a due diligence period. Use every day of it.
+
+- **Zoning.** Is your use allowed today, or does it need a rezoning or a special permit?
+- **Access.** Is there legal frontage? A driveway onto a state route needs approval from the Georgia Department of Transportation.
+- **Water and sewer.** Is there capacity at the road? If not, will the soil accept a septic system?
+- **Power.** How far is three-phase service, if you need it?
+- **Water on the land.** Streams, wetlands, flood zones and their buffers can remove a large part of the property from use.
+- **Title.** Easements, shared drives and old covenants can stop a plan cold.
+
+An hour with someone who builds for a living can tell you which of these deserves a specialist and which does not.
+
+## From concept to finished buildings
+### Concept plan
+A rough layout showing buildings, parking, drives, service areas and open space. It is cheap to redraw, which is the point. Two or three versions usually show which one the land wants.
+
+### Budget
+Owners tend to price the building and forget the rest. A full budget has land, surveys, engineering, permits and impact fees, utilities, paving, landscaping, signs, financing and a contingency for what nobody could see.
+
+### Approvals
+Rezonings go through public hearings and have a calendar of their own. Neighbors will have opinions, and good drawings answer many of them. Talk to people early.
+
+### Construction
+We manage the buildings and coordinate with the engineers and site contractor, so the pad is ready when the concrete crew is, and the water line is in before the paving.
+
+@img pool
+
+## Phasing a property
+Few owners build everything at once. A sensible first phase should be useful by itself, should not block the second and should not leave a construction entrance running through the front door later. Put the expensive shared pieces, such as the main drive and utility lines, where every phase can use them.
+
+## Residential land
+For a homestead or a family compound, the same thinking applies on a smaller scale. Where does the main house go so the barn, pool and guest cottage still make sense in ten years? The [pool and pavilion project](projects/pool-pavilion/) shows how a pool, a covered outdoor room, a putting green and fencing can be arranged as one place.
+
+If a creek divides the property, a [bridge](services/bridge-construction/) may be the first thing to plan, because every later truck will use it.
+
+## Commercial and industrial land
+Truck turning, parking counts, fire lane widths and storm water ponds shape these sites. A pond can take up more land than anyone expects, and it should be placed before the building is. For buildings that need wide floors and loading docks, look at our [industrial construction](services/industrial-construction/) page.
+
+## Working with your team
+You may already have a surveyor, a civil engineer or a real estate agent. Good. We work alongside the people you trust and can point out the gaps, such as a soil test nobody has ordered or a utility that has not confirmed capacity in writing.
+
+## Questions landowners ask
+? Do you clear and grade the land?
+No. A site contractor does that work, and we coordinate the schedule with them.
+? Can you tell me what my land is good for?
+We can tell you what it would take to build a given thing there. That is often the more useful answer.
+? How long does it take?
+The buildings are the predictable part. Rezoning, engineering and utility approvals vary a great deal from one county to the next, which is why we look at the local process first.
