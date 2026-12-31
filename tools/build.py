@@ -59,9 +59,10 @@ NAV = [('services/','Services'),('projects/','Projects'),('service-areas/','Serv
 # How services are grouped in the menu and on the home page
 BUILD = ['industrial-construction','hotel-construction','luxury-residential','church-construction','private-school-construction','bridge-construction']
 HELP = ['commercial-construction','tenant-buildout','historical-restoration','land-development']
+JOBS = ['deck-construction','concrete-work','tile-work','accessory-buildings']
 def sub(h):
     a = lambda b, d: f'<a href="@/{b}/{d["slug"]}/">{d["name"]}</a>'
-    if h == 'services/': return '<div class="sub"><div><b>What we build</b>' + ''.join(a('services', S[x]) for x in BUILD) + '</div><div><b>How we help</b>' + ''.join(a('services', S[x]) for x in HELP) + '</div></div>'
+    if h == 'services/': return '<div class="sub"><div><b>What we build</b>' + ''.join(a('services', S[x]) for x in BUILD) + '</div><div><b>How we help</b>' + ''.join(a('services', S[x]) for x in HELP) + '</div><div><b>Smaller projects</b>' + ''.join(a('services', S[x]) for x in JOBS) + '</div></div>'
     if h == 'service-areas/': return '<div class="sub towns2"><div>' + ''.join(a('service-areas', x) for x in A.values()) + '</div></div>'
 def navitem(h, n, path):
     l = f'<a href="@/{h}"' + (' aria-current="page"' if path.startswith(h) else '') + f'>{n}</a>'
@@ -154,7 +155,7 @@ WHY = [('interior','One company draws it and builds it','You are not carrying me
 whypics = ''.join(img(n, '(max-width:900px) 100vw, 45vw', alt='', cls='on' if i == 0 else '') for i, (n, _, _) in enumerate(WHY))
 whypts = ''.join(f'<div class="pt{" on" if i == 0 else ""}">{img(n, "100vw")}<h3>{t}</h3><p>{p}</p></div>' for i, (n, t, p) in enumerate(WHY))
 btiles = ''.join(f'<a class="tile" href="@/services/{x}/">{img(PIC[x], "(max-width:600px) 100vw, (max-width:1000px) 50vw, 33vw", alt="")}<span><b>{S[x]["name"]}</b><i>{html.escape(S[x]["intro"])}</i></span></a>' for x in BUILD)
-hcards = ''.join(f'<a class="card" href="@/services/{x}/">{img(S[x]["img"], "(max-width:600px) 100vw, (max-width:1000px) 50vw, 25vw", alt="")}<h3>{S[x]["name"]}</h3><p>{html.escape(S[x]["intro"])}</p></a>' for x in HELP)
+hcards, jcards = (''.join(f'<a class="card" href="@/services/{x}/">{img(S[x]["img"], "(max-width:600px) 100vw, (max-width:1000px) 50vw, 25vw", alt="")}<h3>{S[x]["name"]}</h3><p>{html.escape(S[x]["intro"])}</p></a>' for x in g) for g in (HELP, JOBS))
 def shot(c, s, n): return f'<div class="{c}"><a href="@/projects/{s}/">{img(n, "(max-width:700px) 100vw, " + {"w12":"100vw","w7":"58vw","w5":"42vw"}[c])}<span class="cap">{P[s]["name"]}</span></a></div>'
 page('', 'Zion Construction LLC | Design/Build General Contractor, North Georgia', 'Design/build firm and NASCLA Unlimited General Contractor in Dawsonville, GA. Commercial, industrial and luxury residential construction. Call 770-616-2503.', f'''
 <section class="hero"><video muted loop playsinline poster="img/hero-poster.jpg" aria-label="Zion Construction projects, including a pool pavilion, hotel, bridge, homes and steel buildings"></video>
@@ -167,7 +168,7 @@ page('', 'Zion Construction LLC | Design/Build General Contractor, North Georgia
 <section class="rise" aria-label="How a Holiday Inn Express came together"><div class="pin"><h2>How a Holiday Inn Express came together</h2>{stages}<div class="bar" aria-hidden="true"><i></i></div></div></section>
 <section class="sec"><div class="head"><h2>Recent work</h2><a class="more" href="@/projects/">See all projects</a></div>
 <div class="shots">{shot('w12','pool-pavilion','pool')}{shot('w7','blue-gray-home','house')}{shot('w5','holiday-inn-express','hotel')}{shot('w5','steel-timber-bridge','bridge-steel')}{shot('w7','custom-kitchen','kitchen')}</div></section>
-<section class="sec rel"><div class="head"><h2>How we can help</h2></div><div class="cards four">{hcards}</div></section>
+<section class="sec rel"><div class="head"><h2>How we can help</h2></div><div class="cards four">{hcards}</div><div class="head" style="margin-top:clamp(44px,5vw,72px)"><h2>Smaller projects</h2></div><div class="cards four">{jcards}</div></section>
 <section class="sec"><div class="ba-row"><div><h2>Watch a pavilion get finished.</h2><p class="lead" style="margin-top:20px">Same timber-frame pavilion, photographed during framing and again after staining and roofing. Drag the handle to see the change.</p><a class="more" style="margin-top:14px" href="@/projects/timber-frame-pavilion/">Read about the pavilion</a></div>
 <div class="ba">{img('pav-after','(max-width:800px) 100vw, 55vw')}{img('pav-before','(max-width:800px) 100vw, 55vw',cls='old')}<span class="bar" aria-hidden="true"></span><input type="range" min="0" max="100" value="50" aria-label="Compare framing and finished photos"></div></div></section>
 <section class="sec rev"><div class="head"><h2>Google reviews</h2><a class="more" href="https://www.google.com/maps?cid=2834582649257987165">Read them on Google</a></div>
@@ -183,7 +184,7 @@ page('', 'Zion Construction LLC | Design/Build General Contractor, North Georgia
 
 # Services
 def tile(d, base, im): return f'<a class="card" href="@/{base}/{d["slug"]}/">{img(im, "(max-width:600px) 100vw, 33vw", alt="")}<h3>{d["name"]}</h3><p>{html.escape(d["intro"])}</p></a>'
-page('services/', 'Construction Services in North Georgia | Zion Construction', 'Commercial, industrial, hotel, church, school, bridge, restoration, land development and luxury residential construction from one design/build firm.', f'''
+page('services/', 'Construction Services in North Georgia | Zion Construction', 'Commercial, industrial, hotel, church, school, bridge and luxury home construction, plus decks, concrete, tile and garages, from one design/build firm.', f'''
 <section class="ph"><div>{crumb(('', 'Services'))}<h1>Services</h1></div><p class="lead">We are a design/build firm. You hire one company for the drawings and the construction, and one company is responsible for both.</p></section>
 <section class="sec"><div class="cards">{''.join(tile(s,'services',s['img']) for s in S.values())}</div></section>{band('Not sure where your project fits? Ask us.')}''', [('services/','Services')])
 for s in S.values():

@@ -521,7 +521,7 @@ Yes. Public paths add accessibility requirements for slope, width and surface, w
 title: Land Development Planning in North Georgia | Zion
 desc: Design and construction management for land development in North Georgia. Zoning, utilities, access, phasing and budgeting before you buy or build.
 intro: Planning, design and construction management for owners turning a piece of land into finished buildings.
-img: pool
+img: mountain
 projects: pool-pavilion, steel-building-frame, steel-timber-bridge
 services: industrial-construction, bridge-construction, commercial-construction
 areas: dawsonville-ga, jasper-ga, blue-ridge-ga, gainesville-ga
@@ -578,3 +578,241 @@ No. A site contractor does that work, and we coordinate the schedule with them.
 We can tell you what it would take to build a given thing there. That is often the more useful answer.
 ? How long does it take?
 The buildings are the predictable part. Rezoning, engineering and utility approvals vary a great deal from one county to the next, which is why we look at the local process first.
+
+=== deck-construction | Deck construction
+title: Deck Builder in North Georgia | Zion Construction LLC
+desc: New decks, deck replacements, stairs, railings and covered decks in North Georgia. What makes a deck safe, which boards to pick and how permits work.
+intro: New decks, replacements and covered decks, framed to carry people, furniture and weather for the long haul.
+img: porch
+projects: covered-timber-porch, blue-gray-home, pool-pavilion
+services: luxury-residential, accessory-buildings, concrete-work
+areas: dawsonville-ga, cumming-ga, ellijay-ga, blue-ridge-ga
+---
+A deck looks simple from the top. The part that matters is underneath: how it hangs on the house, what the posts stand on and whether water can get out. We start there, then talk about boards and railings.
+
+## Deck work we do
+- New decks at ground level, second-story height or stepped down a slope
+- Tear-off and replacement of tired or unsafe decks
+- New stairs, landings and railings
+- Covered decks and porch roofs
+- Decks built as part of a larger addition or outdoor living project
+
+## Signs an old deck needs attention
+Wood decks give warnings before they give way. Walk yours once a year and look for these:
+- Railings that move when you lean on them
+- Stairs that bounce or have pulled away at the top
+- Boards or posts soft enough to push a screwdriver into
+- Rust streaks around bolts, hangers and nails
+- A gap opening between the deck and the house
+
+One loose board is a repair. Trouble at the house connection or the posts deserves a closer look before the next party, so keep people off until someone has checked it.
+
+## The connection to the house
+The board bolted to the house is called the ledger, and it holds up half of many decks. It should be fastened into solid framing with structural bolts or screws, never just nailed through siding. It also needs flashing, a bent strip that steers rain away from the wall. Without it, water sits behind the ledger and rots the deck and the house at the same time.
+
+Some walls are poor places to hang anything. Brick veneer is the common one. In those cases the deck can stand on its own row of posts beside the house.
+
+@img house
+
+## Choosing the boards
+### Pressure-treated pine
+The lowest price up front, and strong. It shrinks and may crack as it dries, and it looks best when it is cleaned and sealed every few years.
+### Cedar and other natural woods
+Good color and a pleasant feel under bare feet. They still need care, and they fade to gray if you let them.
+### Composite
+More to buy, less to maintain. It will not splinter. Dark colors get hot in full sun, so bring a sample home and leave it outside for an afternoon.
+
+Whatever you walk on, the frame below is usually treated lumber. A long-lasting board on a poorly built frame is money in the wrong place.
+
+## Railings and the view
+In the mountains, the railing sits right between your chair and the reason you bought the lot. Thin metal balusters or horizontal cable keep the view more open than wood pickets. Cable has to be tight and closely spaced to pass inspection, and it pulls hard on the end posts, so those posts are planned for it from the start.
+
+## Will you want a roof someday?
+Say so now, even if it is years away. Roof loads need larger footings and posts in the right places, and those cost far less to include at the beginning. Our [covered timber porch](projects/covered-timber-porch/) shows how a roof can turn a deck into a room.
+
+## Sloped lots
+A steep yard often means tall posts. Tall posts need bracing and deeper thought about footings, since soil on a hillside can move. A lower landing partway down can shorten the stairs and give you a second place to sit.
+
+## Questions about decks
+? Do I need a permit?
+Often, yes, especially for a deck attached to the house or raised off the ground. Rules differ by county and city, and your homeowners association may have its own approval step. We check both before work starts.
+? Can you put new boards on my old frame?
+Sometimes. We inspect the posts, joists, hangers and ledger first. If the frame is sound and spaced correctly for the new boards, it can stay.
+? What time of year is best?
+Decks can be built all year here. Planning in winter gives you time to settle the design and permit before spring, when everyone else has the same idea.
+? Can a deck hold a hot tub?
+It can if it is designed for one. A full tub weighs thousands of pounds, so the framing and footings below it have to be sized for that spot.
+
+=== concrete-work | Concrete
+title: Concrete Contractor in North Georgia | Zion Construction LLC
+desc: Slabs, foundations, walls, patios, walkways and ramps in North Georgia. How a good pour is prepared, why concrete cracks and when you can use it.
+intro: Slabs, foundations, walls, patios and ramps, poured as a single job or as the first step of a larger building.
+img: pour
+projects: residential-foundation, accessible-entry-railings, timber-frame-pavilion
+services: accessory-buildings, industrial-construction, luxury-residential
+areas: dawsonville-ga, jasper-ga, gainesville-ga, ball-ground-ga
+---
+Concrete is the one trade where you cannot take it back tomorrow. The truck arrives, the clock starts, and whatever was missed in the preparation is now permanent. Most of our effort goes into the days before the pour.
+
+## What we pour
+- Building slabs for homes, garages, shops and commercial space
+- Footings, foundation walls and lower-level floors
+- Patios, walkways and pavilion floors
+- Ramps, steps and landings
+- Pads for equipment, generators and storage
+
+We do not do grading or excavation. When a site needs dirt moved, a separate site contractor prepares it, and we coordinate so the forms can go in as soon as the ground is ready.
+
+## Before the truck shows up
+### The base
+A slab is only as good as what it rests on. The ground has to be firm and even, with a layer of compacted stone where the design calls for it. Soft spots left under a slab turn into cracks above it.
+### Forms and slope
+Wood or steel forms set the edges and the height. Outdoor concrete needs a slight tilt so rain runs away from the building. On a patio you will barely notice it, unless it was left out.
+### Vapor barrier
+Under heated space, a plastic sheet keeps ground moisture from rising through the floor. That protects wood flooring, carpet and anything stored in boxes.
+### Steel
+Rebar or wire mesh holds the slab together and helps limit how far a crack can open. It only works when it sits up inside the concrete, so it rests on small supports called chairs.
+
+@img rebar
+
+You can see each of those layers on our [residential foundation page](projects/residential-foundation/).
+
+## Everything buried in the floor
+Drains, water lines, conduit and anchor bolts all have to be in the right place before the pour. Move a bathroom afterward and someone is cutting the floor open. We compare the plan with what is on the ground, then check it again.
+
+## About cracks
+Concrete shrinks as it dries, so some cracking is normal. The goal is to decide where it happens. Straight grooves, called control joints, make a weak line so the crack forms at the bottom of the groove where you will not see it. Hairlines are mostly cosmetic. A crack that is wide, growing, or higher on one side than the other is worth having looked at.
+
+## Finishes
+- **Broom:** a light texture with good grip, used for walks, ramps and most outdoor slabs
+- **Smooth trowel:** dense and easy to sweep, used for garages, shops and floors that get covered
+- **Exposed or stamped:** decorative choices for patios and entries, with sealing needed from time to time
+- **Coated:** a durable layer for warehouses and workrooms, applied after the slab has dried enough
+
+## Weather and curing
+Concrete hardens through a reaction with water, so it needs to stay damp for the first several days. Summer heat can dry the surface too quickly, and a freeze in the first night or two can ruin it. We watch the forecast and move the date when it is the right call.
+
+## Questions about concrete
+? How soon can I use it?
+Foot traffic is often fine after a day or two. Vehicles usually wait at least a week, sometimes longer in cold weather. Concrete is commonly tested for its design strength at 28 days.
+? How thick should my slab be?
+It depends on what sits on it. A patio, a two-car garage and a shop with a vehicle lift are three different slabs, so tell us about the heaviest thing you plan to put there.
+? Can you pour over my old concrete?
+Usually we would advise against it. The new layer tends to crack wherever the old one did. Taking out the old slab costs more at first and lasts longer.
+? Will you take a small job?
+Call and describe it. Smaller pours can often be fitted around other work nearby.
+
+=== tile-work | Tile work
+title: Tile Installation in North Georgia | Zion Construction LLC
+desc: Tile floors, showers, backsplashes and entryways for homes and businesses in North Georgia. What goes under good tile and how to choose the right one.
+intro: Floors, showers, backsplashes and entries, set over a surface that was properly prepared first.
+img: kitchen
+projects: custom-kitchen, glass-office-buildout, blue-gray-home
+services: luxury-residential, tenant-buildout, historical-restoration
+areas: cumming-ga, roswell-ga, woodstock-ga, dahlonega-ga
+---
+Tile itself almost never fails. The floor under it moves, or water gets behind it, and then the grout cracks and corners come loose. A tile job that lasts is mostly a preparation job with a beautiful last day.
+
+## Where we install tile
+- Kitchen backsplashes and floors
+- Showers, tub surrounds and bathroom floors
+- Entries, mudrooms and laundry rooms
+- Fireplace surrounds
+- Restrooms, lobbies and break rooms in commercial buildings
+
+## Under the surface
+### Flat, stiff floors
+Tile cannot bend. A bouncy wood floor needs to be stiffened, and dips need to be filled, before the first piece is set. Long planks and oversized squares are the least forgiving, since every hump shows at the edges.
+### Room to move
+Buildings swell and shrink with the seasons. We leave a small gap at walls and flexible joints where the tile changes direction, then hide them with trim or matching caulk.
+### Waterproofing a shower
+Grout and tile are not waterproof. A continuous membrane behind them is what keeps the wall dry, along with a floor that slopes to the drain and sealed corners, niches and benches. You will never see this layer again, which is exactly why it has to be right.
+
+@img kitchen-wide
+
+## Picking a tile
+- **Porcelain:** hard, dense and easy to live with. A safe choice for floors, wet rooms and busy entries.
+- **Ceramic:** lighter and simple to cut. Good for walls and backsplashes.
+- **Natural stone:** no two pieces match, which is the appeal. It needs sealing and dislikes acidic cleaners.
+- **Glass:** bright in small areas. It shows whatever is behind it, so the wall and adhesive must be clean and even.
+
+For floors that get wet, ask about slip resistance. Polished tile is lovely on a wall and risky in a shower. Smaller pieces with more grout lines give bare feet something to hold.
+
+## Layout comes before glue
+We lay the pattern out dry first. The aim is to avoid thin slivers at the door, center the design on what your eye goes to and line up the cuts at both ends of a wall. On a backsplash, that might be the range. In our [custom kitchen](projects/custom-kitchen/), the tile runs the length of a long working wall beneath the cabinets, so the rows had to stay straight from one end to the other.
+
+## Grout
+Color changes the look more than people expect. A close match makes the surface read as one piece. A contrast draws every tile. Lighter grout on a kitchen floor is a commitment, so think about who will be cleaning it.
+
+## Tile in a business
+Commercial floors see grit, carts and constant mopping. We talk about traffic, cleaning products and whether the work has to happen in sections so you can stay open. Tile is often part of a [tenant buildout](services/tenant-buildout/), where restrooms and break rooms need surfaces that hold up.
+
+## Questions about tile
+? Can you tile over what is already there?
+In some cases, if the old layer is solid and flat. The added height can cause trouble at doors, dishwashers and transitions, so we measure first. Showers should be taken back to the framing.
+? How long before we can walk on it?
+Typically a day or so after setting, then another wait after grouting. Showers need longer before they get wet. The products used set the exact timing.
+? How much extra should we buy?
+Plan on roughly ten percent more than the measured area, and more for diagonal or herringbone patterns. Keep a box when the job is done, because colors vary between batches.
+? Can you match my existing tile?
+If it is still made, maybe. If it has been discontinued, a border or a deliberate change at a doorway usually looks better than a near miss.
+
+=== accessory-buildings | Accessory buildings
+title: Garages, Workshops & Accessory Buildings | Zion Construction
+desc: Detached garages, workshops, pool houses, pavilions and storage buildings in North Georgia, from zoning and setbacks to the slab, frame and power.
+intro: Detached garages, workshops, pool houses, pavilions and storage buildings that belong on the property.
+img: pool
+projects: pool-pavilion, steel-building-woods, timber-frame-pavilion
+services: concrete-work, luxury-residential, industrial-construction
+areas: dawsonville-ga, cleveland-ga, ellijay-ga, blairsville-ga
+---
+An accessory building is any second structure that serves the main one. It might hold a boat, a wood shop, a family reunion or all the things that used to be in the dining room. It is a smaller building, and it still deserves a real plan.
+
+## What we build
+- Detached garages, with or without space above
+- Workshops and hobby buildings
+- Pool houses and poolside pavilions
+- Equipment and storage buildings
+- Picnic shelters and gathering spaces for parks, churches and neighborhoods
+
+## Find out what the lot allows
+This is the step that surprises people. Before you fall for a plan, these questions need answers:
+- How far does it have to sit from each property line?
+- Is there a limit on size or height, or on how much of the lot can be covered?
+- Does it have to go behind the front of the house?
+- Where are the septic tank, drain field and buried utilities?
+- Does the neighborhood association need to approve the look?
+
+Some counties let very small sheds go up without a building permit. That exception is narrow, and setback rules can still apply to them.
+
+## Wood frame, timber frame or steel
+### Wood frame
+Best when the building should match your house. Siding, trim, windows and roof pitch can all repeat what is already there.
+### Timber frame
+Heavy posts and visible joints, used where the structure is the decoration. Our [timber-frame pavilion](projects/timber-frame-pavilion/) shows one before and after its finish.
+### Steel
+Wide open floors with no posts in the middle, at a good price per square foot. It suits shops, boats and tall vehicles. The [steel building in the woods](projects/steel-building-woods/) uses dark siding so it blends into the trees.
+
+@img woods-wall
+
+## Size it for the thing, plus you
+Measure what is going inside, then add room to walk around it with the doors open. A standard garage bay feels small with a full-size truck in it. Ceiling height matters as well: a car lift, an RV or a lumber rack can each decide how tall the walls must be. Door height should be settled before the frame is ordered.
+
+## Power, water and comfort
+A few outlets and a welder are very different electrical jobs. Tell us about compressors, chargers, heat, air conditioning and a sink while the plan is still on paper. Conduit under the slab is cheap insurance, even for a line you may not run for years.
+
+## Pavilions and pool houses
+A pavilion changes how a yard is used because it gives people a reason to stay when the sun is high or rain moves through. Think about where smoke goes, where the evening sun lands and how far someone has to carry a tray from the kitchen. The [pool pavilion](projects/pool-pavilion/) puts a fireplace and covered seating at one end of the water.
+
+## Getting to the site
+Backyards are harder to reach than front yards. Concrete trucks, steel and roof trusses all need a path, and that path may cross a septic line or a favorite lawn. We walk the route with you ahead of time. Any clearing or grading is handled by a site contractor.
+
+## Questions about accessory buildings
+? Can someone live in it?
+That makes it a dwelling, and different rules apply for septic, exits, parking and zoning. Some places allow guest houses and some do not. Ask before the design begins, because converting later is much harder.
+? Can you work from a kit?
+Often. We review the engineering for local wind and snow loads, then plan the slab and anchor bolts to fit the kit exactly.
+? Will it match my house?
+It can. The roof pitch, overhangs and trim width do most of the work, more than the siding itself.
+? Is it cheaper to attach a garage?
+Not always. An attached one shares a wall, but tying into the roof, siding and fire separation adds cost. We can compare both on your lot.

@@ -4,7 +4,7 @@ desc: A stone and timber pool pavilion with a metal roof, outdoor fireplace, pav
 intro: A covered outdoor room beside the water, with a stone fireplace, timber posts and a standing view of the whole yard.
 type: Luxury residential
 pics: pool:w12
-services: luxury-residential, land-development
+services: luxury-residential, land-development, accessory-buildings
 areas: dawsonville-ga, blue-ridge-ga
 ---
 From the air you can see how the pieces were arranged. The pavilion sits a few steps above the pool on a raised stone wall, so people under the roof look over the water and not at the back of a lounge chair. A chimney anchors one end. Pavers run all the way around the pool, and a dark board fence draws a clean line around the whole space.
@@ -45,7 +45,7 @@ desc: A custom kitchen with custom cabinets, sage green island and hood, stone-l
 intro: A long working wall, a sage green island with turned legs and a vaulted ceiling with dark beams.
 type: Luxury residential
 pics: kitchen:w12, kitchen-wide:w12
-services: luxury-residential
+services: luxury-residential, tile-work
 areas: cumming-ga, woodstock-ga
 ---
 This kitchen opens to the dining room under one vaulted ceiling. That could have felt like a gymnasium. Dark beams over the table and three lantern pendants over the island bring the height down to where people sit.
@@ -68,7 +68,7 @@ desc: A covered porch with a vaulted wood ceiling, exposed rafters and an open t
 intro: A vaulted wood ceiling, exposed rafters and an open truss that frames the trees.
 type: Luxury residential
 pics: porch:w12
-services: luxury-residential
+services: luxury-residential, deck-construction
 areas: blue-ridge-ga, dahlonega-ga
 ---
 Fog was sitting in the trees the day this photo was taken, and the porch looked better for it. The gable end is open, with a simple truss in place of a wall, so the roof frames the view and does not block it.
@@ -158,7 +158,7 @@ desc: Before and after photos of a timber-frame pavilion with king post trusses,
 intro: The same pavilion twice: raw timber with braces still on, then stained, trimmed and ready to use.
 type: Community and outdoor
 pics: pav-before:w6, pav-after:w6
-services: church-construction, commercial-construction
+services: church-construction, commercial-construction, accessory-buildings, concrete-work
 areas: jasper-ga, dahlonega-ga
 ---
 The two photos were taken from nearly the same spot. In the first, the timbers are yellow and fresh, ladders lean on the beams and long braces hold the posts plumb. In the second, the stain is on, the site is quiet and the sun is coming through the far end.
@@ -245,7 +245,7 @@ desc: A red iron steel building with insulated walls and dark metal siding on a 
 intro: Red iron, white insulation and dark siding that lets the building fade into the trees.
 type: Industrial
 pics: woods-wall:w7, woods-frame:w5
-services: industrial-construction, commercial-construction
+services: industrial-construction, commercial-construction, accessory-buildings
 areas: canton-ga, dawsonville-ga
 ---
 Dark panels were a good choice for this site. In the shade of tall trees, the building seems to step back, where a white one would have stood out like a parked trailer.
@@ -314,7 +314,7 @@ desc: A concrete ramp, steps and custom horizontal steel railings on a brick bui
 intro: A ramp, a landing and a set of steps that share one design, on a brick building that needed a better front door.
 type: Commercial
 pics: ramp:w8, ramp-tall:w4, steps:w12
-services: commercial-construction, historical-restoration, church-construction
+services: commercial-construction, historical-restoration, church-construction, concrete-work
 areas: jasper-ga, canton-ga
 ---
 The ramp wraps back on itself, so a long gentle slope fits beside a small building. Steps lead up to the same landing from the other side. Nobody is sent around the back, and that is the point of a good accessible entrance.
@@ -334,7 +334,7 @@ desc: Poured concrete walls, vapor barrier, rebar and slab placement for a walko
 intro: Poured walls, steel, a vapor barrier and a slab for a lower level that opens to the yard.
 type: Luxury residential
 pics: rebar:w7, pour:w5
-services: luxury-residential, commercial-construction
+services: luxury-residential, commercial-construction, concrete-work
 areas: dawsonville-ga, cumming-ga
 ---
 Everything in these photos will be covered up within a few weeks. It is still the part of the house that matters most.

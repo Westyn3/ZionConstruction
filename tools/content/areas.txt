@@ -4,7 +4,7 @@ desc: Design/build general contractor based in Dawsonville, GA. Commercial, chur
 intro: Our home base. Zion is based in Dawsonville and builds commercial, church and residential projects across Dawson County.
 county: Dawson County
 img: dusk
-services: commercial-construction, church-construction, luxury-residential, land-development
+services: commercial-construction, church-construction, luxury-residential, land-development, deck-construction, concrete-work, accessory-buildings
 projects: metal-building-elevated-entry, pool-pavilion, steel-building-frame
 near: dahlonega-ga, cumming-ga, gainesville-ga
 ---
@@ -42,7 +42,7 @@ desc: Commercial, industrial and hotel construction in Gainesville and Hall Coun
 intro: Commercial, industrial, medical and school projects in Gainesville and Hall County. The City of Gainesville is one of our past customers.
 county: Hall County
 img: deck
-services: industrial-construction, commercial-construction, private-school-construction, hotel-construction
+services: industrial-construction, commercial-construction, private-school-construction, hotel-construction, concrete-work
 projects: commercial-wood-framing, secure-warehouse-storage, steel-building-frame
 near: buford-ga, dawsonville-ga, dahlonega-ga
 ---
@@ -78,7 +78,7 @@ desc: Construction in Dahlonega and Lumpkin County, GA. How the Historic Preserv
 intro: Hotels, historic buildings, mountain homes and bridges in Dahlonega and Lumpkin County. The City of Dahlonega is a past customer.
 county: Lumpkin County
 img: hotel
-services: historical-restoration, hotel-construction, luxury-residential, bridge-construction
+services: historical-restoration, hotel-construction, luxury-residential, bridge-construction, tile-work
 projects: holiday-inn-express, covered-timber-porch, steel-timber-bridge
 near: dawsonville-ga, cleveland-ga, gainesville-ga
 ---
@@ -116,7 +116,7 @@ desc: Commercial, church and restoration work in Jasper, Talking Rock and Picken
 intro: Public, commercial and residential work across Pickens County. Jasper and Talking Rock are both past customers.
 county: Pickens County
 img: ramp
-services: commercial-construction, church-construction, historical-restoration, industrial-construction
+services: commercial-construction, church-construction, historical-restoration, industrial-construction, concrete-work
 projects: accessible-entry-railings, timber-frame-pavilion, metal-building-elevated-entry
 near: ellijay-ga, ball-ground-ga, dawsonville-ga
 ---
@@ -156,7 +156,7 @@ desc: Tenant buildouts, offices, schools and commercial construction in Cumming 
 intro: Offices, retail, medical space and tenant buildouts in Cumming and across Forsyth County.
 county: Forsyth County
 img: office
-services: tenant-buildout, commercial-construction, private-school-construction, luxury-residential
+services: tenant-buildout, commercial-construction, private-school-construction, luxury-residential, deck-construction, tile-work
 projects: glass-office-buildout, commercial-wood-framing, custom-kitchen
 near: dawsonville-ga, buford-ga, roswell-ga
 ---
@@ -234,7 +234,7 @@ desc: Mountain homes, lodging, porches and private bridges in Blue Ridge and Fan
 intro: Mountain homes, lodges, porches and private bridges in Blue Ridge, McCaysville and Fannin County.
 county: Fannin County
 img: porch
-services: luxury-residential, bridge-construction, hotel-construction, land-development
+services: luxury-residential, bridge-construction, hotel-construction, land-development, deck-construction
 projects: covered-timber-porch, mountain-icf-home, steel-timber-bridge
 near: ellijay-ga, blairsville-ga, jasper-ga
 ---
@@ -315,7 +315,7 @@ desc: Restaurant, retail and office construction in Woodstock, GA. Downtown Dist
 intro: Restaurants, shops, offices and mixed-use projects in Woodstock and southern Cherokee County.
 county: Cherokee County
 img: posts
-services: tenant-buildout, commercial-construction, luxury-residential, historical-restoration
+services: tenant-buildout, commercial-construction, luxury-residential, historical-restoration, tile-work
 projects: glass-office-buildout, commercial-wood-framing, custom-kitchen
 near: canton-ga, roswell-ga, cumming-ga
 ---
@@ -359,7 +359,7 @@ desc: Commercial buildouts, historic district work and custom homes in Roswell, 
 intro: Commercial buildouts, historic district projects and custom homes in Roswell and North Fulton.
 county: Fulton County
 img: house
-services: historical-restoration, tenant-buildout, luxury-residential, private-school-construction
+services: historical-restoration, tenant-buildout, luxury-residential, private-school-construction, tile-work
 projects: blue-gray-home, glass-office-buildout, accessible-entry-railings
 near: woodstock-ga, cumming-ga, canton-ga
 ---
@@ -397,7 +397,7 @@ desc: Commercial buildings, cabins, venues and restoration in Ellijay, East Elli
 intro: Shops, venues, cabins and restoration work in Ellijay, East Ellijay and Gilmer County.
 county: Gilmer County
 img: woods-frame
-services: commercial-construction, luxury-residential, historical-restoration, bridge-construction
+services: commercial-construction, luxury-residential, historical-restoration, bridge-construction, deck-construction, accessory-buildings
 projects: steel-building-woods, timber-frame-pavilion, steel-timber-bridge
 near: jasper-ga, blue-ridge-ga, dahlonega-ga
 ---
@@ -433,7 +433,7 @@ desc: Homes, shops, churches and commercial buildings in Blairsville and Union C
 intro: Homes, churches, shops and commercial buildings in Blairsville and Union County.
 county: Union County
 img: rebar
-services: luxury-residential, church-construction, commercial-construction, industrial-construction
+services: luxury-residential, church-construction, commercial-construction, industrial-construction, accessory-buildings
 projects: residential-foundation, mountain-icf-home, metal-building-elevated-entry
 near: hiawassee-ga, blue-ridge-ga, dahlonega-ga
 ---
@@ -548,7 +548,7 @@ desc: Commercial, church, school and farm-venue construction in Cleveland and Wh
 intro: Commercial buildings, churches, venues and homes in Cleveland and White County.
 county: White County
 img: ramp-tall
-services: commercial-construction, church-construction, land-development, private-school-construction
+services: commercial-construction, church-construction, land-development, private-school-construction, accessory-buildings
 projects: metal-building-elevated-entry, accessible-entry-railings, pool-pavilion
 near: helen-ga, dahlonega-ga, gainesville-ga
 ---
@@ -586,7 +586,7 @@ desc: Shops, workshops, homes and downtown infill in Ball Ground, GA. City downt
 intro: Downtown shops, workshops, homes and small commercial buildings in Ball Ground and northern Cherokee County.
 county: Cherokee County
 img: steps
-services: commercial-construction, industrial-construction, tenant-buildout, luxury-residential
+services: commercial-construction, industrial-construction, tenant-buildout, luxury-residential, concrete-work
 projects: steel-building-woods, blue-gray-home, accessible-entry-railings
 near: canton-ga, jasper-ga, woodstock-ga
 ---
