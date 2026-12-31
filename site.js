@@ -6,7 +6,14 @@
   const top = $('.top'), burger = $('.burger');
   const menu = on => { top.classList.toggle('open', on); burger.setAttribute('aria-expanded', on); };
   burger.addEventListener('click', () => menu(!top.classList.contains('open')));
-  addEventListener('keydown', e => { if (e.key === 'Escape') menu(false); });
+  const dds = $$('.dd'), drop = (d, on) => { d.classList.toggle('on', on); $('button', d).setAttribute('aria-expanded', on); };
+  dds.forEach(d => $('button', d).addEventListener('click', () => { const on = !d.classList.contains('on'); dds.forEach(x => drop(x, x === d && on)); }));
+  addEventListener('click', e => dds.forEach(d => { if (!d.contains(e.target)) drop(d, false); }));
+  addEventListener('keydown', e => {
+    if (e.key !== 'Escape') return;
+    const d = dds.find(x => x.classList.contains('on'));
+    if (d) { drop(d, false); $('button', d).focus(); } else menu(false);
+  });
 
   // Hero video: tall cut on phones, wide cut on everything else
   const hero = $('.hero video'), btn = $('.vid');
@@ -59,14 +66,17 @@
   // Before and after slider
   $$('.ba input').forEach(r => r.addEventListener('input', () => r.parentElement.style.setProperty('--x', r.value + '%')));
 
-  // Service list shows a matching photo beside it
-  const view = $('.view img');
-  if (view) $$('.svc li a').forEach(a => ['mouseenter', 'focus'].forEach(t => a.addEventListener(t, () => {
-    const p = a.dataset.pic;
-    if (!p) { view.hidden = true; return; }
-    if (view.getAttribute('src') === p && !view.hidden) return;
-    view.hidden = true; view.src = p; view.decode().catch(() => {}).then(() => { if (view.getAttribute('src') === p) view.hidden = false; });
-  })));
+  // Reasons: the photo follows whichever point is mid-screen
+  const pts = $$('.pt'), shots = $$('.frame img');
+  if (pts.length) {
+    const mid = new IntersectionObserver(es => es.forEach(e => {
+      if (!e.isIntersecting) return;
+      const n = pts.indexOf(e.target);
+      pts.forEach((p, i) => p.classList.toggle('on', i === n));
+      shots.forEach((s, i) => s.classList.toggle('on', i <= n));
+    }), { rootMargin: '-50% 0px -50% 0px' });
+    pts.forEach(p => mid.observe(p));
+  }
 
   // Photo viewer
   const box = $('dialog'), pics = $$('button[data-full]');

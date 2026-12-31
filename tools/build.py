@@ -55,7 +55,18 @@ def md(body):
         else: out.append(f'<p>{inline(l)}</p>')
     close(); return '\n'.join(out)
 
-NAV = [('services/','Services'),('projects/','Projects'),('service-areas/','Service areas'),('about/','About'),('contact/','Contact')]
+NAV = [('services/','Services'),('projects/','Projects'),('service-areas/','Service areas'),('about/','About')]
+# How services are grouped in the menu and on the home page
+BUILD = ['industrial-construction','hotel-construction','luxury-residential','church-construction','private-school-construction','bridge-construction']
+HELP = ['commercial-construction','tenant-buildout','historical-restoration','land-development']
+def sub(h):
+    a = lambda b, d: f'<a href="@/{b}/{d["slug"]}/">{d["name"]}</a>'
+    if h == 'services/': return '<div class="sub"><div><b>What we build</b>' + ''.join(a('services', S[x]) for x in BUILD) + '</div><div><b>How we help</b>' + ''.join(a('services', S[x]) for x in HELP) + '</div></div>'
+    if h == 'service-areas/': return '<div class="sub towns2"><div>' + ''.join(a('service-areas', x) for x in A.values()) + '</div></div>'
+def navitem(h, n, path):
+    l = f'<a href="@/{h}"' + (' aria-current="page"' if path.startswith(h) else '') + f'>{n}</a>'
+    m = sub(h)
+    return f'<div class="dd">{l}<button aria-expanded="false" aria-label="Show {n.lower()}"><svg width="12" height="8" viewBox="0 0 12 8" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 1l5 5 5-5"/></svg></button>{m}</div>' if m else l
 ORG = {"@context":"https://schema.org","@type":"GeneralContractor","@id":D+"#business","name":"Zion Construction LLC","url":D,"telephone":"+1-770-616-2503","image":D+"img/share.jpg","logo":D+"img/logo-black.png","foundingDate":"2019-04-15","description":"Design/build firm and NASCLA Unlimited General Contractor serving North Georgia.","address":{"@type":"PostalAddress","addressLocality":"Dawsonville","addressRegion":"GA","postalCode":"30534","addressCountry":"US"},"areaServed":[{"@type":"City","name":a['name']+", GA"} for a in A.values()],"openingHoursSpecification":{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"08:30","closes":"17:00"},"sameAs":["https://www.facebook.com/ziontotalhome","https://www.google.com/maps?cid=2834582649257987165"],"founder":{"@type":"Person","name":"Lloyd Freeman"}}
 MAP = []
 
@@ -64,7 +75,7 @@ def page(path, title, desc, body, crumbs=(), ld=None, index=True, share='share.j
     url = D + path; blocks = [ORG]
     if ld: blocks.append(ld)
     if crumbs: blocks.append({"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":i+1,"name":n,"item":D+u} for i,(u,n) in enumerate([('','Home'),*crumbs])]})
-    nav = ''.join(f'<a href="@/{h}"' + (' aria-current="page"' if path.startswith(h) else '') + f'>{n}</a>' for h, n in NAV)
+    nav = ''.join(navitem(h, n, path) for h, n in NAV)
     e = html.escape
     li = lambda d, base: ''.join(f'<li><a href="@/{base}/{x["slug"]}/">{x["name"]}</a></li>' for x in d.values())
     t = f'''<!DOCTYPE html>
@@ -83,9 +94,10 @@ def page(path, title, desc, body, crumbs=(), ld=None, index=True, share='share.j
 </head>
 <body{'' if path == '' else ' class="inner"'}>
 <a class="skip" href="#main">Skip to content</a>
-<header class="top"><a class="logo" href="@/"><img src="@/img/logo-white.png" width="800" height="229" alt="Zion Construction LLC, home"></a>
+<header class="top"><p class="strip"><span>Design/build general contractor in Dawsonville, GA</span><span>NASCLA Unlimited, licensed and insured</span><span>Monday to Friday, 8:30 to 5:00</span></p>
+<a class="logo" href="@/"><img src="@/img/logo-white.png" width="800" height="229" alt="Zion Construction LLC, home"></a>
 <button class="burger" aria-label="Menu" aria-expanded="false"><i></i><i></i></button>
-<nav aria-label="Main">{nav}<a class="btn light" href="tel:+17706162503">770-616-2503</a></nav></header>
+<nav aria-label="Main">{nav}<a class="btn light" href="@/contact/">Start a project</a></nav><a class="ring" href="tel:+17706162503" aria-label="Call 770-616-2503">770-616-2503</a></header>
 <main id="main">
 {body}
 </main>
@@ -96,6 +108,7 @@ def page(path, title, desc, body, crumbs=(), ld=None, index=True, share='share.j
 <div><h2>Service areas</h2><ul class="two">{li(A,'service-areas')}</ul></div>
 <div><h2>Company</h2><ul><li><a href="@/projects/">Projects</a></li><li><a href="@/about/">About</a></li><li><a href="@/trusted-vendors/">Trusted vendors</a></li><li><a href="@/contact/">Contact</a></li><li><a href="https://www.facebook.com/ziontotalhome">Facebook</a></li><li><a href="https://www.google.com/maps?cid=2834582649257987165">Google</a></li></ul></div>
 </div><p class="fine"><span>© 2026 Zion Construction LLC</span><span>Website by <a href="https://knoxlinesystems.com">Knoxline Systems</a></span></p></footer>
+<div class="dock"><a href="tel:+17706162503">Call 770-616-2503</a><a href="@/contact/">Start a project</a></div>
 <script src="@/site.js"></script>
 </body>
 </html>
@@ -123,32 +136,50 @@ for d in ('services', 'projects', 'service-areas', 'about', 'contact', 'trusted-
 for f in ('services', 'projects', 'about', 'contact'):
     if os.path.exists(f'{ROOT}/{f}.html'): os.remove(f'{ROOT}/{f}.html')
 
+# Set data-endpoint here once to receive entries by email (home and contact pages share this form)
+opt = ''.join(f'<option>{s["name"]}</option>' for s in S.values())
+FORM = f'''<form data-endpoint=""><div><label for="f-name">Name</label><input id="f-name" name="name" autocomplete="name" required></div><div><label for="f-phone">Phone</label><input id="f-phone" name="phone" type="tel" autocomplete="tel" required></div>
+<div><label for="f-type">Type of project</label><select id="f-type" name="type">{opt}<option>Vendor or trade partner</option><option>Something else</option></select></div><div><label for="f-place">Project location</label><input id="f-place" name="location" autocomplete="off"></div>
+<div class="full"><label for="f-msg">What are you planning?</label><textarea id="f-msg" name="message" required></textarea></div>
+<div class="full"><button class="btn">Send project details</button></div><p class="full" id="say" role="status"></p><p class="full" id="out" hidden></p></form>'''
+
 # Home
 ST = [('hotel-crane','Structure','A crane sets steel and engineered beams around the poured concrete elevator tower.'),('hotel-crew','Framing','Floor trusses and decking go down as the guest room floors rise behind them.'),('hotel-windows','Windows','The walls are wrapped, and windows go in from the scaffold.'),('hotel','Finished','Brick, cast window arches and planters face a downtown street.')]
 stages = ''.join(f'<figure>{img(n)}<figcaption><h3>{t}</h3><p>{p}</p></figcaption></figure>' for n, t, p in ST)
 PIC = {'industrial-construction':'steel','luxury-residential':'house','hotel-construction':'hotel-walk','tenant-buildout':'office','bridge-construction':'bridge-steel','church-construction':'pav-after','private-school-construction':'interior','historical-restoration':'ramp-tall','land-development':'pool'}
+WHY = [('interior','One company draws it and builds it','You are not carrying messages between an architect and a builder who have never met. The design and the construction come from the same firm, so a question about either one goes to the same phone number.'),
+ ('steel','You hear the cost while the plans can still change','Moving a wall on paper costs very little. Moving it after framing costs a lot. Pricing happens alongside the drawings, so you can weigh a choice before it is built.'),
+ ('pour','Permits, materials and crews share one schedule','Steel, windows and electrical gear can take longer to arrive than they take to install. When one firm runs the design and the job site, those orders get planned early.'),
+ ('kitchen-wide','We stay on it until you can use it','The last stretch is inspections, small fixes and paperwork. We work through that list with you so the building is ready when you are.')]
+whypics = ''.join(img(n, '(max-width:900px) 100vw, 45vw', alt='', cls='on' if i == 0 else '') for i, (n, _, _) in enumerate(WHY))
+whypts = ''.join(f'<div class="pt{" on" if i == 0 else ""}">{img(n, "100vw")}<h3>{t}</h3><p>{p}</p></div>' for i, (n, t, p) in enumerate(WHY))
+btiles = ''.join(f'<a class="tile" href="@/services/{x}/">{img(PIC[x], "(max-width:600px) 100vw, (max-width:1000px) 50vw, 33vw", alt="")}<span><b>{S[x]["name"]}</b><i>{html.escape(S[x]["intro"])}</i></span></a>' for x in BUILD)
+hcards = ''.join(f'<a class="card" href="@/services/{x}/">{img(S[x]["img"], "(max-width:600px) 100vw, (max-width:1000px) 50vw, 25vw", alt="")}<h3>{S[x]["name"]}</h3><p>{html.escape(S[x]["intro"])}</p></a>' for x in HELP)
 def shot(c, s, n): return f'<div class="{c}"><a href="@/projects/{s}/">{img(n, "(max-width:700px) 100vw, " + {"w12":"100vw","w7":"58vw","w5":"42vw"}[c])}<span class="cap">{P[s]["name"]}</span></a></div>'
 page('', 'Zion Construction LLC | Design/Build General Contractor, North Georgia', 'Design/build firm and NASCLA Unlimited General Contractor in Dawsonville, GA. Commercial, industrial and luxury residential construction. Call 770-616-2503.', f'''
 <section class="hero"><video muted loop playsinline poster="img/hero-poster.jpg" aria-label="Zion Construction projects, including a pool pavilion, hotel, bridge, homes and steel buildings"></video>
 <button class="vid" aria-label="Pause video"></button>
-<div><h1>From first drawing to opening day.</h1><section><p>Zion Construction is a design/build firm and general contractor in Dawsonville, building commercial, industrial and luxury residential projects across North Georgia.</p><a class="btn light" href="@/contact/">Start a project</a></section></div></section>
+<div><h1>From first drawing to opening day.</h1><section><p>Zion Construction is a design/build firm and general contractor in Dawsonville, building commercial, industrial and luxury residential projects across North Georgia.</p><span class="acts"><a class="btn light" href="#start">Start a project</a><a class="btn line" href="tel:+17706162503">Call 770-616-2503</a></span></section></div></section>
 <section class="sec state"><h2>One firm designs your project, builds it, and answers for all of it.</h2><div>{CR}</div></section>
-<section class="sec" style="padding-top:0"><div class="head"><h2>Recent work</h2><a class="more" href="@/projects/">See all projects</a></div>
-<div class="shots">{shot('w12','pool-pavilion','pool')}{shot('w7','blue-gray-home','house')}{shot('w5','holiday-inn-express','hotel')}{shot('w5','steel-timber-bridge','bridge-steel')}{shot('w7','custom-kitchen','kitchen')}</div></section>
+<section class="cust" style="padding-top:0"><h2>Past customers</h2>{CUST}</section>
+<section class="sec why dark"><div class="frame" aria-hidden="true">{whypics}</div><div class="pts"><h2>Why design/build works better</h2>{whypts}</div></section>
+<section class="sec"><div class="head"><h2>What we build</h2><a class="more" href="@/services/">All services</a></div><div class="tiles">{btiles}</div></section>
 <section class="rise" aria-label="How a Holiday Inn Express came together"><div class="pin"><h2>How a Holiday Inn Express came together</h2>{stages}<div class="bar" aria-hidden="true"><i></i></div></div></section>
-<section class="cust"><h2>Past customers</h2>{CUST}</section>
-<section class="sec dark"><div class="svc"><div class="view"><video data-clip muted loop playsinline preload="none" src="video/dusk.mp4" poster="img/dusk-poster.jpg" aria-label="Finished metal building lit up at dusk"></video><img alt="" hidden></div><div><h2>What we build</h2><ul>{''.join(f'<li><a href="@/services/{s["slug"]}/"' + (f' data-pic="img/{PIC[s["slug"]]}-m.webp"' if s["slug"] in PIC else '') + f'>{s["name"]}</a></li>' for s in S.values())}</ul></div></div></section>
+<section class="sec"><div class="head"><h2>Recent work</h2><a class="more" href="@/projects/">See all projects</a></div>
+<div class="shots">{shot('w12','pool-pavilion','pool')}{shot('w7','blue-gray-home','house')}{shot('w5','holiday-inn-express','hotel')}{shot('w5','steel-timber-bridge','bridge-steel')}{shot('w7','custom-kitchen','kitchen')}</div></section>
+<section class="sec rel"><div class="head"><h2>How we can help</h2></div><div class="cards four">{hcards}</div></section>
 <section class="sec"><div class="ba-row"><div><h2>Watch a pavilion get finished.</h2><p class="lead" style="margin-top:20px">Same timber-frame pavilion, photographed during framing and again after staining and roofing. Drag the handle to see the change.</p><a class="more" style="margin-top:14px" href="@/projects/timber-frame-pavilion/">Read about the pavilion</a></div>
 <div class="ba">{img('pav-after','(max-width:800px) 100vw, 55vw')}{img('pav-before','(max-width:800px) 100vw, 55vw',cls='old')}<span class="bar" aria-hidden="true"></span><input type="range" min="0" max="100" value="50" aria-label="Compare framing and finished photos"></div></div></section>
-<section class="sec dark"><div class="head"><h2>Where we work</h2><a class="more" href="@/service-areas/">All service areas</a></div><ul class="towns">{''.join(f'<li><a href="@/service-areas/{a["slug"]}/">{a["name"]}</a></li>' for a in A.values())}</ul></section>
 <section class="sec rev"><div class="head"><h2>Google reviews</h2><a class="more" href="https://www.google.com/maps?cid=2834582649257987165">Read them on Google</a></div>
 <div class="elf">
 <!-- Elfsight Google Reviews | Zion Construction LLC -->
 <script src="https://elfsightcdn.com/platform.js" async></script>
 <div class="elfsight-app-3da4dfed-fc2f-4196-b333-c1c10fa0e18f" data-elfsight-app-lazy></div>
 </div></section>
+<section class="sec dark"><div class="head"><h2>Where we work</h2><a class="more" href="@/service-areas/">All service areas</a></div><ul class="towns">{''.join(f'<li><a href="@/service-areas/{a["slug"]}/">{a["name"]}</a></li>' for a in A.values())}</ul></section>
 <section class="fam"><div>{img('family','(max-width:800px) 100vw, 45vw')}</div><div><h2>Meet the family behind Zion.</h2><p class="lead">Zion Construction is owned by Lloyd Freeman. He and his wife have four kids and run the company from Dawsonville.</p><a class="btn light" href="@/about/">About Zion</a></div></section>
-{band()}''')
+<section class="start" id="start"><video data-clip muted loop playsinline preload="none" src="video/dusk.mp4" poster="img/dusk-poster.jpg" aria-label="Finished metal building lit up at dusk"></video><div><h2>Tell us what you want to build.</h2><p class="lead">Rough ideas are fine. Send the basics here, or call Monday to Friday, 8:30 to 5:00.</p><a class="tel" href="tel:+17706162503">770-616-2503</a>{FORM}</div></section>
+''')
 
 # Services
 def tile(d, base, im): return f'<a class="card" href="@/{base}/{d["slug"]}/">{img(im, "(max-width:600px) 100vw, 33vw", alt="")}<h3>{d["name"]}</h3><p>{html.escape(d["intro"])}</p></a>'
@@ -231,14 +262,10 @@ page('trusted-vendors/', 'Trusted Vendors & Trade Partners | Zion Construction L
 <aside>{CALL}{links('Our services',['commercial-construction','luxury-residential','industrial-construction'],'services',S)}</aside></div>''', [('trusted-vendors/','Trusted vendors')], index=bool(VENDORS))
 
 # Contact
-opt = ''.join(f'<option>{s["name"]}</option>' for s in S.values())
 page('contact/', 'Contact Zion Construction LLC | 770-616-2503', 'Call Zion Construction at 770-616-2503 or send your project details. Design/build general contractor in Dawsonville, GA, open Monday to Friday, 8:30 to 5:00.', f'''
 <section class="ph"><div>{crumb(('', 'Contact'))}<h1>Start a project</h1></div><p class="lead">Call us, or tell us what you are planning and where. Rough ideas are fine.</p></section>
 <section class="sec story"><div><h2><a href="tel:+17706162503" style="text-decoration:none;white-space:nowrap">770-616-2503</a></h2><p>Monday to Friday, 8:30 to 5:00<br>Dawsonville, GA 30534</p><h3>Helpful to have ready</h3><ul class="tick"><li>The address or parcel number</li><li>What you want to build and roughly how big</li><li>When you hope to use it</li><li>A budget range, even a wide one</li><li>Any drawings, surveys or photos</li></ul></div>
-<form data-endpoint=""><div><label for="f-name">Name</label><input id="f-name" name="name" autocomplete="name" required></div><div><label for="f-phone">Phone</label><input id="f-phone" name="phone" type="tel" autocomplete="tel" required></div>
-<div><label for="f-type">Type of project</label><select id="f-type" name="type">{opt}<option>Vendor or trade partner</option><option>Something else</option></select></div><div><label for="f-place">Project location</label><input id="f-place" name="location" autocomplete="off"></div>
-<div class="full"><label for="f-msg">What are you planning?</label><textarea id="f-msg" name="message" required></textarea></div>
-<div class="full"><button class="btn">Send project details</button></div><p class="full" id="say" role="status"></p><p class="full" id="out" hidden></p></form></section>''', [('contact/','Contact')])
+{FORM}</section>''', [('contact/','Contact')])
 
 open(ROOT + '/404.html', 'w').write('''<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Page not found | Zion Construction LLC</title>
