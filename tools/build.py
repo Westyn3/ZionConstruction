@@ -21,6 +21,13 @@ def load(f):
 S, A, P = load('services'), load('areas'), load('projects')
 for p in P.values(): p['pics'] = [x.strip().split(':') for x in p['pics'].split(',')]
 
+COUNTIES = [a for a in A.values() if a['slug'].endswith('-county-ga')]; TOWNS = [a for a in A.values() if a not in COUNTIES]
+for a in TOWNS:  # each town page also links up to its county page
+    for c in COUNTIES:
+        if c['name'] in a['county'].replace(' counties',' County').replace(' and ', ' County and ') or c['name'] == a['county']:
+            if c['slug'] not in a['near']: a['near'].append(c['slug'])
+def place(a): return {"@type":"AdministrativeArea" if a in COUNTIES else "City","name":a['name']+", GA"}
+REVIEW = 'https://g.page/r/CV0MgrfmdVYnEBM/review'
 ALT = {'gray-kitchen':'Remodeled kitchen with gray shaker cabinets, white counters and gray mosaic backsplash','gray-kitchen-before':'The same kitchen before remodeling, with stained oak cabinets and dark green counters','wet-bar':'Wet bar with gray cabinets, stone counter, two beverage coolers and a strip mosaic tile wall','shower':'Shower with glossy light tile, patterned niche, glass door and stainless spa panel','covered-deck':'Second-story covered deck being framed with treated lumber and a metal roof','wood-deck':'Low natural wood deck cut to a curved concrete patio near a stone fireplace','pool':'Aerial view of a pool with a stone and timber pavilion and board fence','house':'Large blue-gray home with a wall of windows and stone base','kitchen':'Kitchen with a sage green island, stone backsplash and lantern pendants','kitchen-wide':'Open kitchen and dining room with a vaulted ceiling and dark beams','porch':'Covered timber porch looking into a foggy forest','mountain':'Insulated concrete form home going up on a mountain ridge','hotel':'Finished brick Holiday Inn Express hotel on a downtown street','hotel-walk':'Brick planter wall and new sidewalk along a hotel','hotel-crane':'Crane setting beams beside a concrete elevator tower','hotel-crew':'Crew walking across new floor decking with hotel wings framed behind them','hotel-windows':'Crew in harnesses setting a window from the scaffold','hotel-wrap':'Hotel wall wrapped and fitted with new windows','bridge-steel':'Red steel bridge beams with cross bracing spanning a creek','bridge':'Finished bridge with timber deck and railings','pav-before':'Timber pavilion during framing, with raw posts and braces','pav-after':'Finished timber pavilion with dark stain on a new slab','deck':'Crew laying floor decking over trusses','interior':'Framed interior with floor trusses, steel columns and overhead piping','posts':'Row of steel columns rising above a new floor deck','dusk':'Finished metal building with covered entry and black fencing at dusk','steel':'Curved steel building frames going up with boom lifts on site','woods-wall':'Dark metal siding going up on a steel building','woods-frame':'Red iron frame with insulated walls','cage':'Wire mesh partitions and coated floor inside a warehouse','office':'Corridor of glass-front offices with roller shades','ramp':'Entry ramp with brick building and horizontal steel railings','ramp-tall':'Entry ramp and railings seen from the parking area','steps':'Brick-faced steps and landing with steel railings','rebar':'Rebar and vapor barrier ready for concrete inside poured walls','pour':'Crew placing and leveling a concrete slab','family':'Lloyd Freeman, owner of Zion Construction, with his wife'}
 
 def img(n, sizes='100vw', eager=False, cls='', alt=None):
@@ -63,17 +70,31 @@ JOBS = ['deck-construction','concrete-work','tile-work','accessory-buildings']
 def sub(h):
     a = lambda b, d: f'<a href="@/{b}/{d["slug"]}/">{d["name"]}</a>'
     if h == 'services/': return '<div class="sub"><div><b>What we build</b>' + ''.join(a('services', S[x]) for x in BUILD) + '</div><div><b>How we help</b>' + ''.join(a('services', S[x]) for x in HELP) + '</div><div><b>Smaller projects</b>' + ''.join(a('services', S[x]) for x in JOBS) + '</div></div>'
-    if h == 'service-areas/': return '<div class="sub towns2"><div>' + ''.join(a('service-areas', x) for x in A.values()) + '</div></div>'
+    if h == 'service-areas/': return '<div class="sub towns2"><div><b>Cities and towns</b>' + ''.join(a('service-areas', x) for x in TOWNS) + '</div><div><b>Counties</b>' + ''.join(a('service-areas', x) for x in COUNTIES) + '</div></div>'
 def navitem(h, n, path):
     l = f'<a href="@/{h}"' + (' aria-current="page"' if path.startswith(h) else '') + f'>{n}</a>'
     m = sub(h)
     return f'<div class="dd">{l}<button aria-expanded="false" aria-label="Show {n.lower()}"><svg width="12" height="8" viewBox="0 0 12 8" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 1l5 5 5-5"/></svg></button>{m}</div>' if m else l
-ORG = {"@context":"https://schema.org","@type":"GeneralContractor","@id":D+"#business","name":"Zion Construction LLC","url":D,"telephone":"+1-770-616-2503","image":D+"img/share.jpg","logo":D+"img/logo-black.png","foundingDate":"2019-04-15","description":"Design/build firm and NASCLA Unlimited General Contractor serving North Georgia.","address":{"@type":"PostalAddress","addressLocality":"Dawsonville","addressRegion":"GA","postalCode":"30534","addressCountry":"US"},"areaServed":[{"@type":"City","name":a['name']+", GA"} for a in A.values()],"openingHoursSpecification":{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"08:30","closes":"17:00"},"sameAs":["https://www.facebook.com/ziontotalhome","https://www.google.com/maps?cid=2834582649257987165"],"founder":{"@type":"Person","name":"Lloyd Freeman"}}
+ORG = {"@context":"https://schema.org","@type":"GeneralContractor","@id":D+"#business","name":"Zion Construction LLC","url":D,"telephone":"+1-770-616-2503","image":D+"img/share.jpg","logo":D+"img/logo-black.png","foundingDate":"2019-04-15","description":"Design/build firm and NASCLA Unlimited General Contractor serving North Georgia.","address":{"@type":"PostalAddress","addressLocality":"Dawsonville","addressRegion":"GA","postalCode":"30534","addressCountry":"US"},"areaServed":[place(a) for a in A.values()],"openingHoursSpecification":{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"08:30","closes":"17:00"},"sameAs":["https://www.facebook.com/ziontotalhome","https://www.google.com/maps?cid=2834582649257987165"],"founder":{"@type":"Person","name":"Lloyd Freeman"}}
 MAP = []
 
-def page(path, title, desc, body, crumbs=(), ld=None, index=True, share='share.jpg'):
+def faq(body):
+    qa = re.findall(r'<details><summary>(.*?)</summary>\s*<p>(.*?)</p>', body, re.S); c = lambda t: html.unescape(re.sub('<[^>]+>', '', t))
+    return {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":c(q),"acceptedAnswer":{"@type":"Answer","text":c(a)}} for q, a in qa]} if qa else None
+def og(n):
+    """1200x630 share picture for a photo, made once"""
+    p = f'{ROOT}/img/og/{n}.jpg'
+    if not os.path.exists(p):
+        from PIL import Image, ImageOps
+        os.makedirs(ROOT + '/img/og', exist_ok=True); ImageOps.fit(Image.open(f'{ROOT}/img/{n}.webp').convert('RGB'), (1200, 630), Image.LANCZOS).save(p, quality=80, optimize=True, progressive=True)
+    return f'og/{n}.jpg'
+
+def page(path, title, desc, body, crumbs=(), ld=None, index=True, pic=None, kind='WebPage'):
     """path is '' for home or 'services/hotel-construction/'. '@/' in the body becomes a relative link to the root."""
-    url = D + path; blocks = [ORG]
+    url = D + path; share = og(pic) if pic else 'share.jpg'; alt = ALT.get(pic, 'Zion Construction pool pavilion project'); blocks = [ORG]
+    blocks.append({"@context":"https://schema.org","@type":kind,"@id":url+"#page","url":url,"name":title,"description":desc,"inLanguage":"en-US","primaryImageOfPage":{"@type":"ImageObject","url":D+"img/"+share,"caption":alt},"about":{"@id":D+"#business"},"isPartOf":{"@id":D+"#website"}})
+    if not path: blocks.append({"@context":"https://schema.org","@type":"WebSite","@id":D+"#website","url":D,"name":"Zion Construction LLC","publisher":{"@id":D+"#business"}})
+    if faq(body): blocks.append(faq(body))
     if ld: blocks.append(ld)
     if crumbs: blocks.append({"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":i+1,"name":n,"item":D+u} for i,(u,n) in enumerate([('','Home'),*crumbs])]})
     nav = ''.join(navitem(h, n, path) for h, n in NAV)
@@ -86,8 +107,11 @@ def page(path, title, desc, body, crumbs=(), ld=None, index=True, share='share.j
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{e(title)}</title>
 <meta name="description" content="{e(desc)}">
-{'' if index else '<meta name="robots" content="noindex">' + chr(10)}<link rel="canonical" href="{url}">
-<meta property="og:type" content="website"><meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}"><meta property="og:url" content="{url}"><meta property="og:image" content="{D}img/{share}"><meta name="twitter:card" content="summary_large_image">
+<meta name="robots" content="{'index, follow, max-image-preview:large' if index else 'noindex'}">
+<meta name="theme-color" content="#000000">
+<link rel="canonical" href="{url}">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Zion Construction LLC"><meta property="og:locale" content="en_US"><meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}"><meta property="og:url" content="{url}"><meta property="og:image" content="{D}img/{share}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="{e(alt)}">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{e(title)}"><meta name="twitter:description" content="{e(desc)}"><meta name="twitter:image" content="{D}img/{share}">
 <link rel="icon" href="@/img/icon.png"><link rel="apple-touch-icon" href="@/img/icon.png">
 <link rel="preload" as="font" type="font/woff2" href="@/fonts/archivo.woff2" crossorigin>
 <link rel="stylesheet" href="@/style.css">
@@ -106,8 +130,8 @@ def page(path, title, desc, body, crumbs=(), ld=None, index=True, share='share.j
 <div><a class="logo" href="@/"><img src="@/img/logo-white.png" width="800" height="229" alt="Zion Construction LLC" loading="lazy"></a><p>Commercial and residential contractors. NASCLA Unlimited General Contractor, licensed and insured.</p>
 <p><a href="tel:+17706162503">770-616-2503</a><br>Dawsonville, GA 30534<br>Monday to Friday, 8:30 to 5:00</p></div>
 <div><h2>Services</h2><ul>{li(S,'services')}</ul></div>
-<div><h2>Service areas</h2><ul class="two">{li(A,'service-areas')}</ul></div>
-<div><h2>Company</h2><ul><li><a href="@/projects/">Projects</a></li><li><a href="@/about/">About</a></li><li><a href="@/trusted-vendors/">Trusted vendors</a></li><li><a href="@/contact/">Contact</a></li><li><a href="https://www.facebook.com/ziontotalhome">Facebook</a></li><li><a href="https://www.google.com/maps?cid=2834582649257987165">Google</a></li></ul></div>
+<div><h2>Service areas</h2><ul class="two">{''.join(f'<li><a href="@/service-areas/{x["slug"]}/">{x["name"]}</a></li>' for x in TOWNS)}<li><a href="@/service-areas/#counties">Counties</a></li></ul></div>
+<div><h2>Company</h2><ul><li><a href="@/projects/">Projects</a></li><li><a href="@/about/">About</a></li><li><a href="@/trusted-vendors/">Trusted vendors</a></li><li><a href="@/contact/">Contact</a></li><li><a href="https://www.facebook.com/ziontotalhome">Facebook</a></li><li><a href="https://www.google.com/maps?cid=2834582649257987165">Google</a></li><li><a href="{REVIEW}">Leave a review</a></li></ul></div>
 </div><p class="fine"><span>© 2026 Zion Construction LLC</span><span>Website by <a href="https://knoxlinesystems.com">Knoxline Systems</a></span></p></footer>
 <div class="dock"><a href="tel:+17706162503">Call 770-616-2503</a><a href="@/contact/">Start a project</a></div>
 <script src="@/site.js"></script>
@@ -117,7 +141,7 @@ def page(path, title, desc, body, crumbs=(), ld=None, index=True, share='share.j
     up = '../' * path.count('/')
     t = t.replace('href="@/"', f'href="{up or "./"}"').replace('@/', up)
     os.makedirs(f'{ROOT}/{path}', exist_ok=True); open(f'{ROOT}/{path}index.html', 'w').write(t)
-    if index: MAP.append(url)
+    if index: MAP.append((url, list(dict.fromkeys(re.findall(r'<img src="(?:\.\./)*img/([\w-]+\.webp)"', t)))))
 
 def band(h='Tell us what you want to build.'):
     return f'<section class="band"><h2>{h}</h2><a class="tel" href="tel:+17706162503">770-616-2503</a><a class="btn light" href="@/contact/">Send project details</a></section>'
@@ -157,7 +181,7 @@ whypts = ''.join(f'<div class="pt{" on" if i == 0 else ""}">{img(n, "100vw")}<h3
 btiles = ''.join(f'<a class="tile" href="@/services/{x}/">{img(PIC[x], "(max-width:600px) 100vw, (max-width:1000px) 50vw, 33vw", alt="")}<span><b>{S[x]["name"]}</b><i>{html.escape(S[x]["intro"])}</i></span></a>' for x in BUILD)
 hcards, jcards = (''.join(f'<a class="card" href="@/services/{x}/">{img(S[x]["img"], "(max-width:600px) 100vw, (max-width:1000px) 50vw, 25vw", alt="")}<h3>{S[x]["name"]}</h3><p>{html.escape(S[x]["intro"])}</p></a>' for x in g) for g in (HELP, JOBS))
 def shot(c, s, n): return f'<div class="{c}"><a href="@/projects/{s}/">{img(n, "(max-width:700px) 100vw, " + {"w12":"100vw","w7":"58vw","w5":"42vw"}[c])}<span class="cap">{P[s]["name"]}</span></a></div>'
-page('', 'Zion Construction LLC | Design/Build General Contractor, North Georgia', 'Design/build firm and NASCLA Unlimited General Contractor in Dawsonville, GA. Commercial, industrial and luxury residential construction. Call 770-616-2503.', f'''
+page('', 'Zion Construction | Design/Build Contractor in North Georgia', 'Design/build firm and NASCLA Unlimited General Contractor in Dawsonville, GA. Commercial, industrial and luxury residential construction. Call 770-616-2503.', f'''
 <section class="hero"><video muted loop playsinline poster="img/hero-poster.jpg" aria-label="Zion Construction projects, including a pool pavilion, hotel, bridge, homes and steel buildings"></video>
 <button class="vid" aria-label="Pause video"></button>
 <div><h1>From first drawing to opening day.</h1><section><p>Zion Construction is a design/build firm and general contractor in Dawsonville, building commercial, industrial and luxury residential projects across North Georgia.</p><span class="acts"><a class="btn light" href="#start">Start a project</a><a class="btn line" href="tel:+17706162503">Call 770-616-2503</a></span></section></div></section>
@@ -171,13 +195,13 @@ page('', 'Zion Construction LLC | Design/Build General Contractor, North Georgia
 <section class="sec rel"><div class="head"><h2>How we can help</h2></div><div class="cards four">{hcards}</div><div class="head" style="margin-top:clamp(44px,5vw,72px)"><h2>Smaller projects</h2></div><div class="cards four">{jcards}</div></section>
 <section class="sec"><div class="ba-row"><div><h2>Watch a pavilion get finished.</h2><p class="lead" style="margin-top:20px">Same timber-frame pavilion, photographed during framing and again after staining and roofing. Drag the handle to see the change.</p><a class="more" style="margin-top:14px" href="@/projects/timber-frame-pavilion/">Read about the pavilion</a></div>
 <div class="ba">{img('pav-after','(max-width:800px) 100vw, 55vw')}{img('pav-before','(max-width:800px) 100vw, 55vw',cls='old')}<span class="bar" aria-hidden="true"></span><input type="range" min="0" max="100" value="50" aria-label="Compare framing and finished photos"></div></div></section>
-<section class="sec rev"><div class="head"><h2>Google reviews</h2><a class="more" href="https://www.google.com/maps?cid=2834582649257987165">Read them on Google</a></div>
+<section class="sec rev"><div class="head"><h2>Google reviews</h2><a class="btn" href="{REVIEW}">Leave a review</a></div>
 <div class="elf">
 <!-- Elfsight Google Reviews | Zion Construction LLC -->
 <script src="https://elfsightcdn.com/platform.js" async></script>
 <div class="elfsight-app-3da4dfed-fc2f-4196-b333-c1c10fa0e18f" data-elfsight-app-lazy></div>
 </div></section>
-<section class="sec dark"><div class="head"><h2>Where we work</h2><a class="more" href="@/service-areas/">All service areas</a></div><ul class="towns">{''.join(f'<li><a href="@/service-areas/{a["slug"]}/">{a["name"]}</a></li>' for a in A.values())}</ul></section>
+<section class="sec dark"><div class="head"><h2>Where we work</h2><a class="more" href="@/service-areas/">All service areas</a></div><ul class="towns">{''.join(f'<li><a href="@/service-areas/{a["slug"]}/">{a["name"]}</a></li>' for a in TOWNS)}</ul><h3 style="margin:34px 0 12px">Counties</h3><ul class="towns">{''.join(f'<li><a href="@/service-areas/{a["slug"]}/">{a["name"].replace(" County","")}</a></li>' for a in COUNTIES)}</ul></section>
 <section class="fam"><div>{img('family','(max-width:800px) 100vw, 45vw')}</div><div><h2>Meet the family behind Zion.</h2><p class="lead">Zion Construction is owned by Lloyd Freeman. He and his wife have four kids and run the company from Dawsonville.</p><a class="btn light" href="@/about/">About Zion</a></div></section>
 <section class="start" id="start"><video data-clip muted loop playsinline preload="none" src="video/dusk.mp4" poster="img/dusk-poster.jpg" aria-label="Finished metal building lit up at dusk"></video><div><h2>Tell us what you want to build.</h2><p class="lead">Rough ideas are fine. Send the basics here, or call Monday to Friday, 8:30 to 5:00.</p><a class="tel" href="tel:+17706162503">770-616-2503</a>{FORM}</div></section>
 ''')
@@ -186,7 +210,7 @@ page('', 'Zion Construction LLC | Design/Build General Contractor, North Georgia
 def tile(d, base, im): return f'<a class="card" href="@/{base}/{d["slug"]}/">{img(im, "(max-width:600px) 100vw, 33vw", alt="")}<h3>{d["name"]}</h3><p>{html.escape(d["intro"])}</p></a>'
 page('services/', 'Construction Services in North Georgia | Zion Construction', 'Commercial, industrial, hotel, church, school, bridge and luxury home construction, plus decks, concrete, tile and garages, from one design/build firm.', f'''
 <section class="ph"><div>{crumb(('', 'Services'))}<h1>Services</h1></div><p class="lead">We are a design/build firm. You hire one company for the drawings and the construction, and one company is responsible for both.</p></section>
-<section class="sec"><div class="cards">{''.join(tile(s,'services',s['img']) for s in S.values())}</div></section>{band('Not sure where your project fits? Ask us.')}''', [('services/','Services')])
+<section class="sec"><h2 class="vh">All services</h2><div class="cards">{''.join(tile(s,'services',s['img']) for s in S.values())}</div></section>{band('Not sure where your project fits? Ask us.')}''', [('services/','Services')], kind='CollectionPage')
 for s in S.values():
     u = f'services/{s["slug"]}/'
     page(u, s['title'], s['desc'], f'''
@@ -194,7 +218,7 @@ for s in S.values():
 <div class="wideimg">{img(s['img'], eager=True)}</div>
 <div class="sec art"><article>{md(s['body'])}</article><aside>{CALL}{links('Related services',s['services'],'services',S)}{links('Where we do this work',s['areas'],'service-areas',A)}</aside></div>
 <section class="sec rel"><div class="head"><h2>Related projects</h2><a class="more" href="@/projects/">See all projects</a></div>{cards(s['projects'])}</section>{band()}''',
-    [('services/','Services'),(u,s['name'])], {"@context":"https://schema.org","@type":"Service","name":s['name'],"serviceType":s['name'],"description":s['desc'],"url":D+u,"provider":{"@id":D+"#business"},"areaServed":[{"@type":"City","name":a['name']+", GA"} for a in A.values()]})
+    [('services/','Services'),(u,s['name'])], {"@context":"https://schema.org","@type":"Service","name":s['name'],"serviceType":s['name'],"description":s['desc'],"url":D+u,"provider":{"@id":D+"#business"},"areaServed":[place(a) for a in A.values()]}, pic=s['img'])
 
 # Projects
 groups = []
@@ -202,7 +226,7 @@ for p in P.values():
     if p['type'] not in groups: groups.append(p['type'])
 page('projects/', 'Construction Projects in North Georgia | Zion Construction', 'Zion Construction projects: luxury homes, a Holiday Inn Express, a creek bridge, timber pavilions, steel buildings and commercial buildouts.', f'''
 <section class="ph"><div>{crumb(('', 'Projects'))}<h1>Projects</h1></div><p class="lead">Photos from our own job sites, with notes on how each one was put together. Choose a project to read more.</p></section>
-<section class="sec">{cards([k for g in groups for k,p in P.items() if p["type"]==g])}</section>{band('Want yours on this page?')}''', [('projects/','Projects')])
+<section class="sec"><h2 class="vh">All projects</h2>{cards([k for g in groups for k,p in P.items() if p["type"]==g])}</section>{band('Want yours on this page?')}''', [('projects/','Projects')], kind='CollectionPage')
 order = list(P)
 for i, p in enumerate(P.values()):
     u = f'projects/{p["slug"]}/'; nx = P[order[(i+1) % len(order)]]; pv = P[order[i-1]]
@@ -217,20 +241,20 @@ for i, p in enumerate(P.values()):
 <nav class="pn" aria-label="More projects"><a href="@/projects/{pv['slug']}/"><span>Previous project</span>{pv['name']}</a><a href="@/projects/{nx['slug']}/"><span>Next project</span>{nx['name']}</a></nav>
 {band()}
 <dialog aria-label="Photo viewer"><div><button data-prev>Previous</button><button data-next>Next</button><button data-close>Close</button></div><img src="@/img/icon.png" alt=""></dialog>''',
-    [('projects/','Projects'),(u,p['name'])])
+    [('projects/','Projects'),(u,p['name'])], pic=p['pics'][0][0])
 
 # Service areas
-page('service-areas/', 'Service Areas in North Georgia | Zion Construction LLC', 'Zion Construction builds across North Georgia, from Woodstock and Buford up to Blue Ridge, Blairsville and Hiawassee. See local building notes for 16 towns.', f'''
-<section class="ph"><div>{crumb(('', 'Service areas'))}<h1>Service areas</h1></div><p class="lead">We work from Dawsonville across North Georgia, from the Lake Lanier suburbs to the Tennessee and North Carolina lines. Every town reviews plans a little differently, so each page covers what to expect there.</p></section>
-<section class="sec"><ul class="arealist">{''.join(f'<li><a href="@/service-areas/{a["slug"]}/"><h2>{a["name"]}</h2><span>{a["county"]}</span><p>{html.escape(a["intro"])}</p></a></li>' for a in A.values())}</ul><p class="lead" style="margin-top:36px">Building somewhere else in Georgia? <a href="@/contact/">Ask us about it.</a></p></section>{band()}''', [('service-areas/','Service areas')])
+page('service-areas/', 'Service Areas in North Georgia | Zion Construction LLC', 'Zion Construction builds across North Georgia, from Atlanta and Alpharetta up to Blue Ridge and Hiawassee. See local building notes by town and county.', f'''
+<section class="ph"><div>{crumb(('', 'Service areas'))}<h1>Service areas</h1></div><p class="lead">We work from Dawsonville across North Georgia, from Atlanta's northern suburbs to the Tennessee and North Carolina lines. Every town and county reviews plans a little differently, so each page covers what to expect there.</p></section>
+<section class="sec">{''.join(f'<h2 id="{k}" style="margin:{m} 0 24px">{t}</h2><ul class="arealist">' + ''.join(f'<li><a href="@/service-areas/{a["slug"]}/"><h3>{a["name"]}</h3><span>{a["county"]}</span><p>{html.escape(a["intro"])}</p></a></li>' for a in g) + '</ul>' for k, t, g, m in (('towns','Cities and towns',TOWNS,'0'),('counties','Counties',COUNTIES,'64px')))}<p class="lead" style="margin-top:36px">Building somewhere else in Georgia? <a href="@/contact/">Ask us about it.</a></p></section>{band()}''', [('service-areas/','Service areas')], kind='CollectionPage')
 for a in A.values():
     u = f'service-areas/{a["slug"]}/'
     page(u, a['title'], a['desc'], f'''
 <section class="ph"><div>{crumb(('service-areas/','Service areas'),('',a['name']))}<h1>General contractor in {a['name']}, GA</h1></div><p class="lead">{html.escape(a['intro'])}</p></section>
 <div class="wideimg">{img(a['img'], eager=True)}</div>
-<div class="sec art"><article>{md(a['body'])}<p class="note">Permit rules, fees and meeting dates change. Confirm the current requirements with the local office before you rely on them.</p></article><aside>{CALL}{links('Services in demand here',a['services'],'services',S)}{links('Nearby areas',a['near'],'service-areas',A)}</aside></div>
+<div class="sec art"><article>{md(a['body'])}<p class="note">Permit rules, fees and meeting dates change. Confirm the current requirements with the local office before you rely on them.</p></article><aside>{CALL}{links('Services in demand here',a['services'],'services',S)}{links('Towns and nearby areas' if a in COUNTIES else 'Nearby areas',a['near'],'service-areas',A)}</aside></div>
 <section class="sec rel"><div class="head"><h2>Examples of our work</h2><a class="more" href="@/projects/">See all projects</a></div>{cards(a['projects'])}</section>{band(f'Building in {a["name"]}?')}''',
-    [('service-areas/','Service areas'),(u,a['name'])], {"@context":"https://schema.org","@type":"Service","name":f"General contracting in {a['name']}, GA","serviceType":"General contractor","url":D+u,"provider":{"@id":D+"#business"},"areaServed":{"@type":"City","name":a['name']+", GA"}})
+    [('service-areas/','Service areas'),(u,a['name'])], {"@context":"https://schema.org","@type":"Service","name":f"General contracting in {a['name']}, GA","serviceType":"General contractor","url":D+u,"provider":{"@id":D+"#business"},"areaServed":place(a)}, pic=a['img'])
 
 # About
 page('about/', 'About Lloyd Freeman & Zion Construction LLC | Dawsonville, GA', 'Zion Construction LLC is a family-owned design/build firm in Dawsonville, GA, led by Lloyd Freeman. NASCLA Unlimited General Contractor, licensed and insured.', f'''
@@ -243,7 +267,7 @@ page('about/', 'About Lloyd Freeman & Zion Construction LLC | Dawsonville, GA', 
 <h3>Range of work</h3><p>That covers <a href="@/services/hotel-construction/">hotels</a>, <a href="@/services/industrial-construction/">steel buildings</a>, <a href="@/services/bridge-construction/">bridges</a>, <a href="@/services/church-construction/">churches</a> and <a href="@/services/luxury-residential/">custom homes</a>. The materials change. The habits that make a job go well do not.</p>
 <div style="margin-top:32px">{CR}</div></div></section>
 <section class="cust" style="padding-top:0"><h2>Past customers</h2>{CUST}</section>
-{band()}''', [('about/','About')])
+{band()}''', [('about/','About')], pic='family', kind='AboutPage')
 
 # Trusted vendors
 if VENDORS:
@@ -266,7 +290,7 @@ page('trusted-vendors/', 'Trusted Vendors & Trade Partners | Zion Construction L
 page('contact/', 'Contact Zion Construction LLC | 770-616-2503', 'Call Zion Construction at 770-616-2503 or send your project details. Design/build general contractor in Dawsonville, GA, open Monday to Friday, 8:30 to 5:00.', f'''
 <section class="ph"><div>{crumb(('', 'Contact'))}<h1>Start a project</h1></div><p class="lead">Call us, or tell us what you are planning and where. Rough ideas are fine.</p></section>
 <section class="sec story"><div><h2><a href="tel:+17706162503" style="text-decoration:none;white-space:nowrap">770-616-2503</a></h2><p>Monday to Friday, 8:30 to 5:00<br>Dawsonville, GA 30534</p><h3>Helpful to have ready</h3><ul class="tick"><li>The address or parcel number</li><li>What you want to build and roughly how big</li><li>When you hope to use it</li><li>A budget range, even a wide one</li><li>Any drawings, surveys or photos</li></ul></div>
-{FORM}</section>''', [('contact/','Contact')])
+{FORM}</section>''', [('contact/','Contact')], kind='ContactPage')
 
 open(ROOT + '/404.html', 'w').write('''<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Page not found | Zion Construction LLC</title>
@@ -274,5 +298,7 @@ open(ROOT + '/404.html', 'w').write('''<!DOCTYPE html>
 <body><h1>That page is not here.</h1><p><a id="home" href="/">Go to the home page</a> or call 770-616-2503.</p><script>if(location.pathname.startsWith('/ZionConstruction'))document.getElementById('home').href='/ZionConstruction/'</script></body></html>
 ''')
 open(ROOT + '/robots.txt', 'w').write(f'User-agent: *\nAllow: /\nSitemap: {D}sitemap.xml\n')
-open(ROOT + '/sitemap.xml', 'w').write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + ''.join(f'<url><loc>{u}</loc></url>\n' for u in MAP) + '</urlset>\n')
+import datetime
+today = datetime.date.today().isoformat()
+open(ROOT + '/sitemap.xml', 'w').write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n' + ''.join(f'<url><loc>{u}</loc><lastmod>{today}</lastmod>' + ''.join(f'<image:image><image:loc>{D}img/{i}</image:loc></image:image>' for i in im) + '</url>\n' for u, im in MAP) + '</urlset>\n')
 print(len(MAP), 'indexed pages')

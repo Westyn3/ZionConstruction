@@ -614,3 +614,570 @@ Northern Cherokee County has many contractors, fabricators and hobbyists who hav
 
 ## Homes on larger lots
 Beyond the city center, lots open up and the Etowah River valley begins. Homes here often include a barn, a pool or a guest suite. We like to draw the full plan at the start, even if the barn waits five years, so that nothing has to be moved later.
+
+=== alpharetta-ga | Alpharetta
+title: Alpharetta, GA Commercial Contractor | Zion Construction
+desc: Office buildouts, retail, exterior updates and custom home work in Alpharetta, GA, with notes on what the city's Design Review Board looks at.
+intro: Office buildouts, storefronts, exterior updates and high-end homes along the north end of Georgia 400.
+county: Fulton County
+img: office
+services: tenant-buildout, commercial-construction, luxury-residential, private-school-construction
+projects: glass-office-buildout, gray-kitchen-remodel, commercial-wood-framing
+near: roswell-ga, cumming-ga, atlanta-ga
+---
+Alpharetta turned itself from a farm town into a technology address, then built the restaurants and walkable streets to match. Companies here compete for employees with their offices, and shops compete with Avalon and a rebuilt downtown. Finish quality gets noticed.
+
+## The outside of your building has an audience
+Alpharetta has a Design Review Board, and its reach is wide. The board looks at the exterior of new construction, along with signs and landscaping on many projects. Existing buildings are not off the hook. Recent agendas have included a shopping center's new paint and canopies, a building on North Main Street changing its trim color, and a preschool updating its roof, brick and storefront.
+
+So if your plan touches anything a driver can see, assume a conversation with city staff comes first. Bring real samples. Approvals often come with conditions about lighting, planting or a color that needs to shift a shade.
+
+@img wet-bar
+
+## Office space people want to come back to
+A lot of Alpharetta's office stock was built for rows of cubicles. Tenants now ask for fewer desks and better rooms: quiet spots for calls, a big table, a kitchen worth gathering in, daylight that reaches the middle of the floor.
+
+- Glass walls borrow light but need attention to sound
+- A coffee bar with a sink depends on where the building's plumbing stack is
+- Server closets and conference rooms need their own cooling
+- Building management will have rules for loading docks, elevators and weekend work
+
+Send us the lease exhibit that describes who pays for what. It shapes the scope more than the floor plan does.
+
+## Homes with high expectations
+Neighborhoods here range from golf communities to new townhomes near downtown. Kitchens, finished lower levels, bars and outdoor rooms are the usual wish list. Many associations review exterior work and set limits on where trucks can park, so we plan for both.
+
+## When timing matters
+Restaurants and retailers want to be open before the holidays. Working backward from November, with design review, permit review and long-lead equipment in between, that puts the first phone call in late winter or spring.
+
+=== atlanta-ga | Atlanta
+title: Atlanta, GA General Contractor | Zion Construction LLC
+desc: Commercial buildouts, renovations and hotel work in Atlanta, GA. What to know about tree rules, special zoning districts and the order of approvals.
+intro: Commercial interiors, renovations and hotel projects in the city, for owners who want a North Georgia builder.
+county: Fulton and DeKalb counties
+img: interior
+services: tenant-buildout, hotel-construction, historical-restoration, commercial-construction
+projects: secure-warehouse-storage, holiday-inn-express, accessible-entry-railings
+near: alpharetta-ga, roswell-ga, woodstock-ga
+---
+Atlanta sits at the southern edge of where we work, roughly an hour or more from Dawsonville depending on traffic. We take on projects here when the size and schedule make sense for a crew that travels. Tell us about yours and we will give you a straight answer about fit.
+
+## Approvals come in a certain order
+The Office of Buildings issues the permit, but in much of the city it is not the first stop. Three questions decide what comes before it.
+
+### Is the property in a special district?
+Special public interest districts, the Beltline overlay and several commercial and mixed-use districts call for a Special Administrative Permit. That approval has to be in hand and included with your building permit application. In some of these districts, even a demolition permit waits on it.
+
+### Is it historic?
+Work in a landmark or historic district may need a certificate of appropriateness, reviewed by staff or by the Urban Design Commission depending on the change.
+
+### Are there trees?
+Since June 25, 2025, the city has required a meeting with its arborist staff before you submit an application for work that could affect trees. That includes roots under a planned driveway or a staging area, not only trees you want to remove.
+
+@img cage
+
+## Smaller interior jobs can move faster
+The city has a quicker path for limited commercial interior work, such as removing or adding partitions that carry no load and have no fire rating. Moving a rated wall, changing how the space is used or altering the structure takes a job out of that lane. It is worth shaping the design around the line when you can.
+
+## Building where there is no room
+City sites test planning more than carpentry.
+
+- Material may have to arrive the day it is installed, since there is no yard to store it
+- Sidewalk and lane closures need permission and a traffic plan
+- Neighbors share walls, alleys and sometimes a roof drain
+- Older buildings hide past renovations, so we open a few test spots before pricing
+
+## Good reasons to call us
+Owners who already have property in North Georgia sometimes want one contractor for both places. Others are updating a hotel, a warehouse interior or an older brick building, which is work we know.
+
+=== hall-county-ga | Hall County
+title: General Contractor in Hall County, GA | Zion Construction
+desc: Building in Hall County, GA, from Gainesville and Oakwood to Flowery Branch, Lula and Clermont. Which office issues permits and what to plan for.
+intro: Commercial buildings, shops, lake homes and additions across Hall County, inside and outside the city limits.
+county: Gainesville, Flowery Branch, Oakwood, Lula, Clermont
+img: steel
+services: industrial-construction, accessory-buildings, concrete-work, commercial-construction
+projects: steel-building-frame, pool-pavilion, natural-wood-deck
+near: gainesville-ga, buford-ga, dawson-county-ga
+---
+Hall County wraps around the biggest share of Lake Lanier and holds a string of towns, each with its own city hall. Two lots a mile apart can fall under different rules, so the first job is finding out whose territory you are in.
+
+## Who issues your permit
+The county's Building Inspections Division covers land outside the cities and takes applications through an online portal. Inside a city, that city generally runs its own permits.
+
+- **Gainesville** may ask for civil and architectural review before a commercial application can go in. Our [Gainesville page](service-areas/gainesville-ga/) has more.
+- **Flowery Branch** handles everything from fences to land disturbance through its community development department.
+- **Oakwood** publishes its own forms and, for some projects, sends you to Hall County Fire for a separate plan review.
+- **Lula and Clermont** are small towns with their own fee sheets and applications.
+- **Buford** reaches into the south end of the county and keeps its own office.
+
+## South Hall is where the growth is
+Interstate 985 made the southern half of the county a natural home for distribution, light manufacturing and the services that follow new rooftops. Buildings there need room for trucks to turn, floors planned for racks or machines, and offices that can grow into the warehouse later. Ask for a soil report early, since fill from older grading is common near the highway.
+
+@img wood-deck
+
+## North Hall is still country
+Around Clermont, Lula and Murrayville, properties are larger and requests are different: a shop with a tall door, a barn that hosts a family wedding, a second house for parents. Septic capacity often sets the limit. A new bathroom in a detached building counts toward it.
+
+## Lake property
+Many lake homes went up as weekend cabins and have been added to several times since. We look for old additions without proper footings, decks past their safe life and basements that take on water. Fixing those first protects whatever you add next.
+
+=== dawson-county-ga | Dawson County
+title: General Contractor in Dawson County, GA | Zion
+desc: Homes, shops and commercial buildings across Dawson County, GA. Recorded plats, residential review times, driveways, septic and short-term rentals.
+intro: Homes, shops and commercial buildings across our home county, from the Lake Lanier shore to Amicalola Falls.
+county: Dawsonville and unincorporated Dawson County
+img: pav-after
+services: accessory-buildings, luxury-residential, land-development, concrete-work
+projects: timber-frame-pavilion, residential-foundation, second-story-covered-deck
+near: dawsonville-ga, lumpkin-county-ga, forsyth-county-ga
+---
+This is the county we live in. If you are building inside the city or on a commercial corridor, start with our [Dawsonville page](service-areas/dawsonville-ga/). This one is for everybody else: homeowners, landowners and anyone with acreage and an idea.
+
+## Before you apply for a residential permit
+Dawson County Planning and Development will not process a partial application, so gather the pieces first.
+
+- **A recorded plat.** The county requires one for every building permit. If your land has never been surveyed or was split within the family, begin here.
+- **Septic approval.** It comes from the county's environmental health office, not from planning.
+- **Driveway questions.** Those go to Public Works.
+- **An address.** The county's mapping office assigns it.
+- **An erosion control plan.** For homes, the approved plan is part of the building permit application.
+
+Once the package is complete, the county lists a minimum review period of four days for residential applications. Compared with the months spent collecting paperwork, that is quick.
+
+@img rebar
+
+## One county, three kinds of land
+### The lake side
+East of Georgia 400, lots run down to Lake Lanier. They tend to be narrow and steep, with a house already on them. Remodeling and adding on usually beats starting over.
+
+### The middle
+Neighborhoods, small farms and churches fill the center. Detached garages, pools and pavilions are popular, and there is normally space to do them right.
+
+### The mountain side
+Toward Amicalola Falls the ground climbs quickly. Long drives, wells and cold nights change the budget. Get prices for the road and the well before you fall in love with a floor plan.
+
+## Planning to rent it out?
+Short-term rentals have a separate permit through the county marshal's office. Ask about it before you design a cabin around rental income, since parking, occupancy and safety features can affect the layout.
+
+## Why local matters here
+We know which roads a loaded concrete truck should avoid. We can stop by on the way to somewhere else, and you will probably see us at the hardware store.
+
+=== forsyth-county-ga | Forsyth County
+title: General Contractor in Forsyth County, GA | Zion
+desc: Additions, remodels, garages and commercial buildings in Forsyth County, GA. How septic rules affect bedrooms, plus corridors, trees and as-builts.
+intro: Additions, remodels, outdoor spaces and commercial buildings throughout Forsyth County.
+county: Cumming, Coal Mountain, Big Creek and unincorporated Forsyth
+img: house
+services: luxury-residential, deck-construction, tile-work, tenant-buildout
+projects: blue-gray-home, gray-kitchen-remodel, glass-tile-shower
+near: cumming-ga, dawson-county-ga, alpharetta-ga
+---
+Most of Forsyth County lies outside the city of Cumming, and a large part of the work here is making good houses better. The homes built in the nineties and two thousands have solid bones, dated kitchens and basements that never got finished.
+
+If you are planning a commercial project, our [Cumming page](service-areas/cumming-ga/) goes through city and county plan review.
+
+## The bedroom question
+Plenty of Forsyth neighborhoods are on septic. When a house with a septic tank is remodeled or enlarged, the county's environmental health office wants complete floor plans showing the total number of bedrooms. A system sized for four bedrooms does not become a five-bedroom system because someone called it an office.
+
+Knowing that early opens up choices. You might upgrade the drain field, change the layout or put the money into larger rooms instead of more of them.
+
+@img shower
+
+## Popular projects, and what drives them
+- **Kitchens.** Taking out a wall is often possible. Finding out if it carries weight is the first step.
+- **Finished lower levels.** Ceiling height, moisture and a safe way out of any bedroom decide what can go down there.
+- **Primary baths.** The big corner tub goes, and a proper tiled shower takes its place.
+- **Decks and covered porches.** Original builder decks are reaching the end of their safe life all over the county.
+- **Garages and workshops.** Setbacks, association rules and drainage easements at the back of the lot need checking.
+
+## Associations and neighbors
+A homeowners association can take a month to approve an exterior change, and it may ask for paint chips and shingle samples. We put its form in at the same time as the drawings are finished, so the two waits overlap.
+
+## North Forsyth
+Above Cumming, around Coal Mountain and Silver City, there is still acreage. Barns, second homes and small business buildings fit well, though new subdivisions are filling in around them. Look at the county's future land use map to see what may arrive next door.
+
+=== cherokee-county-ga | Cherokee County
+title: General Contractor in Cherokee County, GA | Zion
+desc: Building in Cherokee County, GA, from Woodstock and Holly Springs to Waleska. Tenant changes, stream buffers, barns and how county plan review works.
+intro: Commercial buildings, tenant spaces, barns and homes across Cherokee County, from Woodstock to Waleska.
+county: Canton, Woodstock, Holly Springs, Ball Ground, Waleska
+img: woods-frame
+services: commercial-construction, tenant-buildout, accessory-buildings, church-construction
+projects: steel-building-woods, glass-office-buildout, mosaic-wet-bar
+near: canton-ga, woodstock-ga, ball-ground-ga
+---
+Cherokee County changes character every ten miles. The south end is suburban and busy. The middle is a county seat with an old downtown. The north end is woods, horses and the Etowah River.
+
+## Which office handles your permit
+The county's Development Service Center covers unincorporated land and also the city of Waleska. Other cities run their own review, and we have separate pages for [Canton](service-areas/canton-ga/), [Woodstock](service-areas/woodstock-ga/) and [Ball Ground](service-areas/ball-ground-ga/). Holly Springs has its own city staff too.
+
+## Commercial work through the county
+Applications go in through an online portal, and comments come back from several reviewers: building, fire and architectural. A few points from the county's own instructions are worth knowing before you budget.
+
+- A tenant change with improvements needs a commercial permit, and so does finishing a shell.
+- New ground-up projects have a separate submittal for the site plan.
+- Septic systems and food service need environmental health approval first.
+- Permits are released only to a licensed contractor.
+- All of the site work has to be finished before a commercial building gets its certificate of occupancy. Paving and landscaping cannot trail behind.
+
+@img woods-wall
+
+## Creeks take up more room than you expect
+On the county's development checklist, a stream comes with layers: a 25-foot state buffer, a 50-foot county buffer and a 75-foot setback for pavement and roofs. Along the Etowah and Little River, the buffer grows to 150 feet. A lot that looks roomy can lose a third of its usable space, so we ask for the stream lines on the survey before drawing anything.
+
+## Barns, shops and storage buildings
+The county requires a building permit for barns, farm outbuildings and detached storage. Accessory storage under 200 square feet may be exempt, though setbacks and erosion control still count. The application asks about height, exterior materials and whether animals will live there, and it expects the building to look at home beside the house.
+
+## A growing county needs simple buildings
+Not everything has to be a showpiece. Contractors, churches and small manufacturers here need durable space at a fair price. A steel frame with a well-designed front end gives them both.
+
+=== pickens-county-ga | Pickens County
+title: General Contractor in Pickens County, GA | Zion
+desc: Homes, shops, public buildings and repairs in Pickens County, GA, including Jasper, Nelson, Tate and Talking Rock. Where and how to apply for permits.
+intro: Homes, shops, public buildings and renovations in Jasper, Talking Rock, Nelson, Tate and the mountains around them.
+county: Jasper, Talking Rock, Nelson, Tate, Marble Hill
+img: ramp-tall
+services: historical-restoration, concrete-work, commercial-construction, luxury-residential
+projects: accessible-entry-railings, residential-foundation, timber-frame-pavilion
+near: jasper-ga, gilmer-county-ga, cherokee-county-ga
+---
+Pickens County runs from the marble valley at Tate up to the ridges of Big Canoe and Bent Tree. The cities of Jasper and Talking Rock are both past customers of ours, so this is ground we know.
+
+## Expect to need a permit
+County application forms say a permit is required for all new construction, repairs, alterations and miscellaneous projects. That is broader than many people assume. A repair that would pass without paperwork elsewhere may still need a visit to the counter.
+
+It truly is a counter, too. The planning office on East Church Street takes building applications in person and stops accepting them at 4:30 in the afternoon. Applications are worked in the order they arrive, so do not count on walking out with a permit the same day.
+
+## City or county
+- **Tate and Marble Hill** are not incorporated. They use the county office.
+- **Jasper** has its own building department. See our [Jasper page](service-areas/jasper-ga/) for what it asks for on commercial jobs.
+- **Talking Rock** reviews its own projects through an online account, and septic permits still come from the county.
+- **Nelson** sits on the Cherokee County line, so confirm which county your parcel is in.
+
+@img ramp
+
+## Gated mountain communities
+Architectural committees in the private communities can be stricter than any government office. They may control roof color, tree cutting, driveway materials, work hours and the size of trucks allowed on the road. Those rules cost real money if they surface late. Ask for the full guidelines, then have your builder read them before the drawings begin.
+
+## Small public projects
+Towns and civic groups here often have a modest budget and a building they care about. Our advice is to split the work into phases that each stand on their own: accessibility this year, roof next year, restrooms after that. Grants usually like that approach, and nothing sits half finished.
+
+## Everyday work
+Porches, lower-level finishes, foundations on slopes, shops with a loft, and repairs to houses that have been in the family for decades. If it needs drawings and a builder, it is a fit.
+
+=== gilmer-county-ga | Gilmer County
+title: General Contractor in Gilmer County, GA | Zion
+desc: Cabins, barns, decks and bridges in Gilmer County, GA. The two-step permit process, taxes, floodplains and mountain protection for land near Ellijay.
+intro: Cabins, barns, decks, private bridges and small commercial buildings around Ellijay, East Ellijay and Cherry Log.
+county: Ellijay, East Ellijay, Cherry Log
+img: covered-deck
+services: deck-construction, bridge-construction, luxury-residential, accessory-buildings
+projects: second-story-covered-deck, steel-timber-bridge, steel-building-woods
+near: ellijay-ga, fannin-county-ga, pickens-county-ga
+---
+Gilmer County has more river, orchard and forest than pavement. For downtown and the two cities, see our [Ellijay page](service-areas/ellijay-ga/). Out in the county, the work is mostly about land: getting to it, building on it and keeping water away from it.
+
+## A permit in two steps
+The county starts with a site location permit. For that step you need a recorded plat, a recorded deed, a driveway permit if one applies and a floodplain check if the land is near water. The building permit is the second step and asks about the structure, the utilities and each trade contractor's license number.
+
+One small item stops more projects than you would guess. County code says no building, land-disturbing or mobile home permit can be issued on property with unpaid taxes. If you just bought land, make sure the old bill was settled at closing.
+
+@img bridge
+
+## Clearing and grading
+County code calls for a permit before any land-disturbing activity starts, and that includes roughing in a driveway so you can "see what the lot looks like." It is a tempting shortcut. It can also leave you repairing a creek bank before you have built a thing. A site contractor handles that work, and we coordinate the timing.
+
+## Cabins for renting, cabins for keeping
+Decide which one you are building.
+
+- **For renting:** a simple shape, tough floors, two equal bedrooms, outdoor seating under a roof, a locked closet for supplies and easy parking for guests who arrive after dark
+- **For keeping:** a mudroom, storage, a workshop, a main-floor bedroom and a layout that suits the way you live
+
+Trying to do both usually gives you a house that is slightly wrong for each.
+
+## Old decks on tall posts
+Many cabins from the eighties and nineties have decks standing fifteen or twenty feet above the slope. Look at the posts where they meet the ground, the bolts at the house and any wood that stays shaded and damp. If guests use that deck, have it inspected before the season starts.
+
+## Getting across the creek
+Older crossings were often built from whatever was handy. If a delivery driver refuses to cross yours, listen. A replacement can be sized for fire trucks and propane deliveries, and it makes the rest of the property easier to improve or sell.
+
+=== fannin-county-ga | Fannin County
+title: General Contractor in Fannin County, GA | Zion
+desc: Mountain homes, porches and lodging in Fannin County, GA, with the county's setback distances, land disturbance rule and permit checklist explained.
+intro: Mountain and lake homes, porches, lodging and repairs in Blue Ridge, Morganton, Mineral Bluff, McCaysville and Epworth.
+county: Blue Ridge, McCaysville, Morganton, Mineral Bluff
+img: mountain
+services: luxury-residential, deck-construction, bridge-construction, tile-work
+projects: mountain-icf-home, covered-timber-porch, glass-tile-shower
+near: blue-ridge-ga, gilmer-county-ga, union-county-ga
+---
+Fannin County covers a lot more than the shops by the depot. There is Lake Blue Ridge, the Toccoa River, the farms near Mineral Bluff and thousands of cabins tucked along gravel roads. Our [Blue Ridge page](service-areas/blue-ridge-ga/) covers the city and steep-slope building. This page is about the county's own numbers.
+
+## Four setbacks to draw first
+The building department's residential checklist lists these minimum distances:
+
+- 15 feet from the property line
+- 50 feet from the center of the road
+- 50 feet from state waters
+- 20 feet from power lines
+
+Mark them on a copy of the survey. On a small lake or river lot, what remains may be a narrow strip, and that strip should decide the shape of the house.
+
+## What the checklist asks for
+Bring the deed or lease, a survey if you have one, the proposed plans, and property lines marked on the ground. New driveways onto a county road need a permit of their own. The county even asks for exact directions and a gate code, which makes sense once you have tried to find a cabin by its mailing address.
+
+Disturbing more than an acre brings in the land development office and a soil and land disturbance plan.
+
+@img porch
+
+## Lake Blue Ridge
+The Tennessee Valley Authority manages the reservoir. Docks, retaining walls and shoreline work follow its process, and the lake is drawn down for part of the year. If the view is what you are paying for, visit the lot in winter and in summer before you place the windows.
+
+## Remodeling an older cabin
+Log and board-sided cabins need a careful look before money goes into finishes.
+
+- Check the bottom logs and window sills for soft wood
+- Find out what is holding up the loft
+- Look for wiring added by several different owners
+- Ask how old the septic system is, and how many people it was meant to serve
+
+After that comes the fun part. Bathrooms and kitchens date the fastest, and a new tiled shower does more for a rental listing than almost anything else.
+
+## Shoulder season is building season
+Fall traffic is heavy and winter roads can ice over. For exterior work, late winter through spring and the weeks after the leaves drop are easier on schedules and on your neighbors.
+
+=== union-county-ga | Union County
+title: General Contractor in Union County, GA | Zion
+desc: Homes, shops and lake projects in Union County, GA, including Blairsville and Suches. Permit length, one-acre land rules and documents you may need.
+intro: Homes, shops, garages and lake projects from Blairsville to Suches.
+county: Blairsville, Suches, Lake Nottely
+img: rebar
+services: concrete-work, accessory-buildings, luxury-residential, church-construction
+projects: residential-foundation, metal-building-elevated-entry, natural-wood-deck
+near: blairsville-ga, towns-county-ga, fannin-county-ga
+---
+Union County people tend to do things for themselves, and they expect a contractor to be just as practical. Good. Our [Blairsville page](service-areas/blairsville-ga/) covers town projects, zoning and TVA shoreline. Here is what applies when you are out past the city limits.
+
+## The one-acre line
+Union County's Building and Development office issues a land disturbance permit for any project that disturbs an acre or more. That adds up quicker than it sounds. A house site, a drive, a septic field and a place to park equipment can reach an acre on a wooded lot.
+
+Staying under the line is sometimes a matter of good planning. Reusing an old logging road or stacking the house taller instead of wider can make the difference, and it saves trees as well.
+
+## Papers you may be asked for
+It depends on the land, but any of these can come up:
+
+- Septic permit
+- Culvert permit, or a state driveway permit on a highway
+- Elevation certificate for land near a flood area
+- Engineered plans for unusual structures
+- Erosion and sediment plan for larger sites
+
+Permits are good for one year and have to be renewed after that. Owners who build slowly, a weekend at a time, should put the date on the calendar.
+
+@img pour
+
+## Suches and the high country
+The road to Suches is one of the prettiest drives in Georgia and one of the hardest on delivery schedules. Curves limit truck length. Weather arrives early. We break material into smaller loads, finish the foundation before the cold months and keep enough on hand to work through a snow day.
+
+## Garages and shops that earn their place
+A detached building is the most common request in the county. Some store a camper. Some hold a sawmill. Before settling on a size, think about these:
+
+- Will a trailer back straight in, or does it have to turn?
+- Which direction does the winter wind come from?
+- Where will snow and ice slide when they leave the roof?
+- Would you use it more if one corner were heated?
+
+## Building for later years
+Many newcomers are retiring from Atlanta or Florida. We suggest a step-free entry, a full bath on the main floor and a covered spot between the car and the kitchen. None of it looks like a medical building when it is designed in from the start.
+
+=== towns-county-ga | Towns County
+title: General Contractor in Towns County, GA | Zion
+desc: Lake and mountain building in Towns County, GA. How Hiawassee, Young Harris and the county divide up permits, and what changes on high ground.
+intro: Lake homes, porches, renovations and small commercial work across Towns County.
+county: Hiawassee, Young Harris, Lake Chatuge
+img: porch
+services: luxury-residential, deck-construction, hotel-construction, concrete-work
+projects: covered-timber-porch, pool-pavilion, gray-kitchen-remodel
+near: hiawassee-ga, union-county-ga, habersham-county-ga
+---
+Towns County is small enough that you can drive across it in half an hour, yet it has three separate permit offices. For the lakefront town itself, visit our [Hiawassee page](service-areas/hiawassee-ga/).
+
+## Three offices, one county
+- **Hiawassee** has its own application and a checklist of minimum requirements.
+- **Young Harris** issues its own permits as well, and city code does not allow land-disturbing work without one.
+- **Towns County** covers everything outside those two towns from its building department near Young Harris, with related forms for addresses, culverts, subcontractors and energy code.
+
+If your parcel is near a city line, call before you fill anything out. Lots have been annexed over the years, and an old map may be wrong.
+
+## High ground has its own rule
+The county separately requires a permit to disturb land at higher elevations, on top of the usual building permit. Properties below Brasstown Bald, along ridges and on upper hillsides should be checked for elevation at the start. The view is why people buy them, and the rules are part of the price.
+
+@img kitchen-wide
+
+## Two valleys
+The mountains split the county. Around Hiawassee, life faces Lake Chatuge, with docks, porches and second homes. Around Young Harris, the college, the golf course and open pasture set the tone. A steep metal roof and a wide porch look right in either one.
+
+## Renovating a lake cottage
+Many of the older places were built small, close to the water and without much insulation. Tearing one down can mean losing a spot that current setbacks would never allow again. Before deciding, find out:
+
+- What the present rules would let you rebuild, and where
+- Whether the foundation can carry another floor
+- How the septic system was permitted
+- If the shoreline structures were approved by TVA
+
+Quite often the best answer is to keep the footprint, repair the structure and rework everything inside.
+
+## Weather and distance
+Georgia's coldest readings often come from this corner of the state. Pipes stay out of exterior walls. Porch slabs slope away from doors. Concrete gets covered at night well into spring. Suppliers are a mountain pass away, so one forgotten box can cost half a day, and we check every order twice.
+
+=== white-county-ga | White County
+title: General Contractor in White County, GA | Zion
+desc: Building in White County, GA, around Cleveland, Helen and Sautee Nacoochee. Erosion plans near streams, tree-cutting permits and rental cabin sites.
+intro: Homes, venues, rental cabins and commercial buildings around Cleveland, Helen and Sautee Nacoochee.
+county: Cleveland, Helen, Sautee Nacoochee
+img: pav-before
+services: land-development, luxury-residential, commercial-construction, bridge-construction
+projects: timber-frame-pavilion, steel-timber-bridge, natural-wood-deck
+near: cleveland-ga, helen-ga, habersham-county-ga
+---
+White County holds the headwaters of the Chattahoochee, so water shapes nearly every rule and every good design here. We have separate pages for [Cleveland](service-areas/cleveland-ga/) and [Helen](service-areas/helen-ga/), which review their own projects. This page is for land in between.
+
+## If there is a creek on the property
+Most of it has one. In White County, an erosion control plan drawn by a licensed engineer is required when a project disturbs more than an acre or falls within 200 feet of state waters. Two hundred feet is a long way. Measure it from the stream before choosing a house site.
+
+Smaller projects away from the water may qualify for an exemption, though you still have to sign the form for it. Skipping that step is how simple jobs get stopped.
+
+## Trees can need a permit too
+In the mapped mountain and hillside protection areas, cutting trees eight inches or more across takes a permit, even when no building is involved. Clearing a view is the usual reason people run into it. The application asks for a plat and a mountain protection plan, and there is a fee.
+
+Selective trimming often gives a better result anyway. A view framed by a few big trunks beats a bare slope that washes out in the first storm.
+
+@img bridge-steel
+
+## Sautee Nacoochee
+The valley east of Helen is one of the loveliest and oldest settled places in North Georgia, with farmhouses, churches and open fields people care deeply about. New buildings do best when they stay low, keep simple gable roofs and sit at the edge of a field instead of the middle.
+
+## Rentals and retreats
+Visitors to Helen fill cabins for miles around. If you are thinking about more than one, plan the property as a whole:
+
+- One entrance and a loop road wide enough for a fire truck
+- Units placed so that porches do not face each other
+- A shared pavilion with a fireplace, which costs less than a clubhouse and gets used more
+- Septic and water sized for the last cabin, not the first
+
+## Family land
+We also meet families dividing a farm among children. Get the survey, the access easements and the well agreement written down before the first house goes up. It is the least exciting money you will spend, and it keeps Thanksgiving pleasant.
+
+=== lumpkin-county-ga | Lumpkin County
+title: General Contractor in Lumpkin County, GA | Zion
+desc: Commercial, venue and home construction in Lumpkin County, GA. How character areas and the Georgia 400 Gateway Corridor guidelines affect your plans.
+intro: Homes, wineries, venues and commercial buildings across Lumpkin County and the Georgia 400 gateway.
+county: Dahlonega, Auraria and the Georgia 400 corridor
+img: hotel-walk
+services: commercial-construction, land-development, hotel-construction, church-construction
+projects: holiday-inn-express, metal-building-elevated-entry, pool-pavilion
+near: dahlonega-ga, dawson-county-ga, white-county-ga
+---
+Lumpkin County is where Georgia 400 ends and the mountains take over. The square and its historic district have their own rules, covered on our [Dahlonega page](service-areas/dahlonega-ga/). Outside the city, one word explains most of what you need to know: character.
+
+## Find your character area
+The county is divided into nine character areas, and the land use rules are written around them. What you can build, and how it should look, depends on which one you are in. When a proposal meets the standards for its category and area, county planning staff can approve it. When it does not, the owner has a process for asking for relief.
+
+For a buyer, that makes the character area map as important as the survey. Look at it before you sign.
+
+## The gateway along 400
+From Highway 60 down to the Dawson County line, the 400 corridor falls in the Gateway Corridor Overlay District. The county published a design guide for it with the goal of keeping the approach to the mountains from looking like every other highway exit.
+
+If you are planning a store, hotel or office there, expect attention to building form, materials, landscaping and signs. Uses that are not on the preferred list go to the planning commission. A project with a strong design idea can also apply as a planned development, which allows more flexibility in exchange for a more complete plan.
+
+@img hotel
+
+## Vineyards and gathering places
+Dahlonega calls itself the heart of Georgia wine country, and most of the vineyards are out in the county. A tasting room needs a kitchen plan, restrooms, wastewater capacity and a road that works in the dark. Outdoor rooms with a real roof extend the season and cost less than enclosed space.
+
+## Homes in gold country
+Old mining and logging changed the ground in parts of the county. Filled pits, buried stumps and odd terraces do turn up. A few test holes under the house site are cheap compared with finding a soft corner after the footings are open.
+
+- Around **Auraria** and the Chestatee and Etowah rivers, look at flood maps first
+- Near the **national forest**, ask about access roads and hunting seasons
+- Close to **Camp Merrill**, you may hear training at night
+
+## Churches and small campuses
+Country churches here are growing. Parking, septic and a second exit usually have to be solved before the new building can be drawn, and we would rather say so at the first meeting.
+
+=== habersham-county-ga | Habersham County
+title: General Contractor in Habersham County, GA | Zion
+desc: Commercial, church, school and home construction in Habersham County, GA, including Clarkesville, Cornelia and Demorest, with notes on plats and permits.
+intro: Commercial buildings, churches, schools and homes in Clarkesville, Cornelia, Demorest and the surrounding county.
+county: Clarkesville, Cornelia, Demorest, Baldwin, Mount Airy
+img: deck
+services: commercial-construction, private-school-construction, industrial-construction, church-construction
+projects: commercial-wood-framing, steel-building-frame, accessible-entry-railings
+near: white-county-ga, hall-county-ga, towns-county-ga
+---
+Habersham County has no single center. Clarkesville has the courthouse and a handsome square. Cornelia has the railroad depot and a giant red apple. Demorest has Piedmont University. Tallulah Gorge marks the northern edge. Each town has a main street worth looking after, and four-lane highways tie them together.
+
+## Draw it on the plat
+The county building department asks residential and commercial applicants for a recorded plat with the proposed structure drawn on it. It sounds minor, yet it forces the right question early: will this building really fit once the setbacks, septic area and drive are shown to scale?
+
+We do this at the first design meeting. A few buildings have shrunk on the spot, and others have moved to a better part of the lot.
+
+The same department oversees erosion control and land disturbance permits for clearing, grading and new driveways. The rules treat a single house lot and a commercial site differently, so ask which applies to you.
+
+## Town by town
+- **Clarkesville:** renovations and small additions around the square, where keeping the original storefront is half the job
+- **Cornelia and Baldwin:** highway commercial, warehouses and food-related industry along the 365 corridor
+- **Demorest and Mount Airy:** student housing, offices and older homes with porches
+- **Tallulah Falls:** lodging and visitor businesses near the gorge
+
+Check with city hall if you are inside town limits. Zoning may be local even when inspections are shared.
+
+@img posts
+
+## Buildings for work
+Manufacturing and agriculture both have deep roots here. Owners want a building that can be hosed out, heated in part and expanded without shutting down. Leaving one end wall free of bracing, and placing utilities on the opposite side, keeps the door open for an addition in five years.
+
+## Schools and churches
+Private schools and congregations in the county often run several programs in one building. Folding walls promise flexibility but rarely block sound. Two medium rooms with a good hallway usually serve better than one large room split in half.
+
+## Rivers and older houses
+Homes along the Soque River and in the older towns come with charm and surprises: stone piers, no insulation, additions of uncertain age. We begin with the roof, the foundation and the wiring. Paint colors can wait their turn.
+
+=== gwinnett-county-ga | Gwinnett County
+title: Gwinnett County, GA Commercial Contractor | Zion
+desc: Tenant buildouts, warehouses and hotels in Gwinnett County, GA. Fire certificates of occupancy, tenant changes and which cities review their own plans.
+intro: Tenant spaces, warehouses, hotels and churches in Buford, Suwanee, Lawrenceville, Duluth and across Gwinnett.
+county: Buford, Suwanee, Lawrenceville, Duluth, Sugar Hill
+img: cage
+services: tenant-buildout, industrial-construction, hotel-construction, church-construction
+projects: secure-warehouse-storage, glass-office-buildout, mosaic-wet-bar
+near: buford-ga, hall-county-ga, forsyth-county-ga
+---
+Gwinnett is one of the largest and most varied counties in Georgia. A single shopping center may hold a Korean bakery, a dental office, a church and a robotics club. Buildings change hands and purposes constantly, which makes interior work the heart of the market.
+
+## The certificate nobody can skip
+Businesses are often surprised by this one. According to the county, commercial businesses throughout Gwinnett need a certificate of occupancy from its fire department, and that includes businesses inside city limits. Loganville is listed as an exception.
+
+So a shop in Suwanee or Duluth may deal with its city for the building permit and with the county for fire. Both have to be satisfied before you open. We put both on the schedule from day one, because the second one is easy to forget until a week before the ribbon cutting.
+
+## Changing tenants
+County building plan review handles commercial buildings and interiors in unincorporated areas, and it publishes separate guides for the situations that come up most:
+
+- Tenant changes, even when little construction is planned
+- Restaurants
+- Racks, shelving and conveyors in warehouses
+- Retaining walls
+
+Read the one that matches your project before signing a lease. A space that used to be an office may need more exits, restrooms or sprinkler heads to become a classroom or a gym.
+
+@img office
+
+## Warehouse interiors
+Tall racks count as construction here. Height, spacing, anchors and the type of goods stored affect the sprinkler design and the review. If you are leasing for storage, get the rack drawings started alongside the office plans and not after move-in.
+
+## Hotels along the interstates
+Gwinnett has a deep supply of hotels near I-85, the arena district and the Mall of Georgia. Owners juggle brand deadlines and occupancy. We suggest finishing one stack of rooms at a time, so plumbing is shut off only once per stack and guests are never above or below a work zone.
+
+## Do not let the permit go stale
+Residential building permits in the county can expire if 180 days pass without an approved inspection. Projects that pause for money or a family event should schedule something inspectable to keep the clock running. For the city of Buford, which has its own office, see our [Buford page](service-areas/buford-ga/).
