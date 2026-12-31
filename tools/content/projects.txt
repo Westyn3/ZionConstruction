@@ -353,3 +353,132 @@ Poured walls step down with the grade. The tall side holds back the hill, and th
 - Were the pipes tested before the concrete was placed?
 - Where are the joints that control cracking?
 - Is there insulation at the edge of the slab?
+
+=== gray-kitchen-remodel | Gray kitchen remodel
+title: Kitchen Remodel Before & After | Zion Construction LLC
+desc: Before and after photos of a North Georgia kitchen remodel with gray shaker cabinets, white counters and a mosaic backsplash.
+intro: Stained oak and dark green counters out. Gray cabinets, a mosaic backsplash and better light in.
+type: Remodeling
+pics: gray-kitchen:wp:After, gray-kitchen-before:wp:Before
+services: luxury-residential, tile-work
+areas: dawsonville-ga, cumming-ga
+---
+The old kitchen had plenty of storage and very little light. Orange-toned oak, dark counters, four-inch white tile and a floor of cream squares all competed with one another. The new one uses far fewer colors and feels twice as big.
+
+## What changed
+- Gray shaker cabinets with tall uppers and crown molding
+- White counters that bounce daylight back into the room
+- A gray mosaic backsplash laid in a leaf pattern
+- The sink set beneath a window, with a glass pendant above it
+- Recessed ceiling lights, plus lights under the wall cabinets
+- A long counter that opens toward the next room
+
+## Why the backsplash works
+Everything else in the kitchen is plain on purpose. That leaves one surface free to have a pattern, and small veined pieces give it movement without adding another color. The tile runs all the way around, behind the range and past the window, so it reads as one band.
+
+## Small choices with a big effect
+Drawers stack beside the range where pots get used. Dark pulls and a black faucet add a little contrast. The double oven range keeps two ovens in the footprint of one, which frees the wall for cabinets.
+
+## Thinking about your own?
+Take photos of the kitchen as it is today, including the ugly corners. Write down what annoys you when you cook. Those two things help us more than a folder of magazine pages, though we like seeing those too.
+
+=== mosaic-wet-bar | Wet bar with mosaic tile wall
+title: Wet Bar with Mosaic Tile Wall | Zion Construction LLC
+desc: A built-in wet bar with gray cabinets, stone counter, two beverage coolers and a full-height mosaic tile wall by Zion Construction in Georgia.
+intro: One long wall with a sink, two coolers, tall storage at both ends and tile that climbs to the ceiling.
+type: Remodeling
+pics: wet-bar:w12
+services: tile-work, luxury-residential
+areas: roswell-ga, buford-ga
+---
+A bar like this takes the pressure off the kitchen. Guests can find a drink, rinse a glass and stay out of the cook's way, and it all fits against a single wall.
+
+## Built like furniture
+Tall cabinets stand at each end, which makes the wall look finished instead of leftover. Between them, base cabinets and two glass-door coolers sit under one unbroken stone counter. Cabinet doors, pulls and trim match from end to end.
+
+## The tile
+Thin strips of gray, white and near-black tile run from the counter to the ceiling in the middle section. Strip mosaics show every wobble. The rows have to start level and stay level across the whole wall, and each sheet has to disappear into the one beside it. Outlets and the floating shelf were worked into the pattern.
+
+## Lighting
+Lights beneath the upper cabinets graze the tile and brighten the counter. They can stay on by themselves in the evening, when the ceiling fixtures would be too much.
+
+## Planning one of these
+- A sink needs a drain and a vent, so an existing water line nearby saves money
+- Coolers need airflow and their own outlets
+- Leave open counter on both sides of the sink
+- Think about where the trash goes, because every bar needs it and most plans forget it
+
+=== glass-tile-shower | Tiled shower with spa panel
+title: Tiled Shower with Spa Panel & Niche | Zion Construction
+desc: A tiled shower with large glossy tile, a patterned niche, glass door and stainless spa panel, by Zion Construction in North Georgia.
+intro: Glossy, light tile, a patterned niche and a stainless panel with body sprays and a rain head.
+type: Remodeling
+pics: shower:w12
+services: tile-work, luxury-residential
+areas: woodstock-ga, dahlonega-ga
+---
+Light, glossy tile makes a small shower feel open. Here it covers the walls in a staggered pattern from floor to ceiling, with thin grout lines close to the color of the tile.
+
+## The niche
+A recessed shelf keeps bottles off the floor. This one has a metal edge and a flower-shaped mosaic at the back, a good place to use a tile that would be too busy or too costly on every wall. A niche is also one of the easiest places for a shower to leak, so its corners and sloped bottom get extra attention before any tile goes on.
+
+## The shower panel
+The stainless column combines a rain head, a hand sprayer and a row of body jets, each with its own control. A fixture like that hangs on the finished wall, so the plumbing and the backing behind it have to be in the right spot early on.
+
+## Before you choose a multi-spray shower
+- Several sprays at once use a lot of water, so check the size of the supply lines
+- Look at the capacity of the water heater as well
+- Put the main control where you can reach it without getting wet
+- Ask how the door will swing and where the drips will land
+
+## Glass
+Clear glass lets the tile be seen from the room and keeps the light moving through. It does show water spots. A squeegee on a hook costs a few dollars and solves most of it.
+
+=== second-story-covered-deck | Second-story covered deck
+title: Second-Story Covered Deck Under Construction | Zion
+desc: A raised, covered deck under construction in Georgia, with tall treated posts, wood railings and a metal roof tied into the house.
+intro: A raised outdoor room with its own roof, caught while the crew was still tying it into the house.
+type: Decks and porches
+pics: covered-deck:w12
+services: deck-construction, luxury-residential
+areas: dawsonville-ga, ellijay-ga
+---
+This deck stands a full story off the ground and carries a roof on top. The photo was taken before the job was done, which makes it a good look at how the pieces work together.
+
+## Follow the load down
+Rain and wind push on the metal roof. Rafters pass that weight to a long beam, the beam rests on posts, and the posts carry it to the ground. The floor of the deck has its own beam and joists that share the lower posts. Nothing in that path can be skipped.
+
+## Tying into the house
+At the top of the photo, two of the crew are working where the new roof meets the old one. That joint gets the most care, because it is the spot where a porch roof is most likely to leak. The slope of the new roof was set so water moves away from the house.
+
+## The temporary brace
+The board running at an angle across the railing is not part of the design. It holds the frame square until everything is fastened, then it comes off.
+
+## What a deck this high makes possible
+- Shade and shelter right outside the main living level
+- Dry space below for storage or a patio
+- A railing low enough to see over and strong enough to lean on
+- A structure that could be screened in later
+
+=== natural-wood-deck | Natural wood deck beside a stone fireplace
+title: Natural Wood Deck with Curved Edge | Zion Construction
+desc: A low deck in natural wood, cut to follow the curved edge of a concrete patio beside a stone fireplace, by Zion Construction in Georgia.
+intro: A low platform in warm natural wood, cut to follow the curve of an existing patio.
+type: Decks and porches
+pics: wood-deck:w12
+services: deck-construction, concrete-work
+areas: gainesville-ga, cumming-ga
+---
+The patio and outdoor fireplace were already here. What the space needed was more room to sit, and a softer edge between the concrete and the woods.
+
+## The curve
+The patio ends in an arc. Rather than stop the deck short and leave a gap, each board was cut to follow that line. It is slow work. Every piece meets the concrete at a slightly different angle, and the space between them has to look even all the way around.
+
+## The border
+A frame of boards runs around the outside edges and covers the cut ends. It gives the deck a finished outline and hides the end grain, which is the part of a board that drinks up the most water.
+
+## Living with natural wood
+The boards vary from honey to deep brown, and that range is the reason people choose it. Sun will slowly turn them silver. Oil brings the color back, usually once a year or so. Either way is fine, as long as leaves are swept off and water can drain between the boards.
+
+## Why keep it low?
+A deck near the ground feels connected to the yard and often does not need a railing. It does need air underneath and framing that can handle damp soil, since there is little room to get in and fix things later.

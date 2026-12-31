@@ -120,7 +120,7 @@ title: Luxury Home Builder & Additions in North Georgia | Zion
 desc: Custom homes, major additions, kitchens, timber porches and pool pavilions in North Georgia, designed and built by one firm based in Dawsonville.
 intro: Custom homes, major additions, kitchens and outdoor living spaces, designed and built by one team.
 img: house
-projects: blue-gray-home, custom-kitchen, pool-pavilion, mountain-icf-home
+projects: blue-gray-home, gray-kitchen-remodel, pool-pavilion
 services: historical-restoration, land-development, bridge-construction
 areas: blairsville-ga, blue-ridge-ga, dahlonega-ga, dawsonville-ga, roswell-ga
 ---
@@ -144,7 +144,7 @@ North Georgia lots are rarely flat. A slope is a gift if you use it: a walkout l
 Exposed ridges get wind, ice and long winters by Georgia standards. One answer is insulated concrete forms, or ICF: hollow foam blocks that stack like masonry and get filled with reinforced concrete. The result is a solid concrete wall with insulation on both faces. It is quiet, tight and very strong. It also takes planning, because every outlet, pipe and window opening is easier to place before the pour. You can see one going up on our [mountain ICF home page](projects/mountain-icf-home/).
 
 ## Kitchens that work
-A pretty kitchen that fights you every evening is a failure. We look at the walking path between sink, range and refrigerator, how many people cook at once, and where groceries land when they come in the door. Then come the parts you see: cabinet style, stone, tile, lighting. Our [custom kitchen project](projects/custom-kitchen/) has a long working wall, a large island with seating and open shelving where it is useful.
+A pretty kitchen that fights you every evening is a failure. We look at the walking path between sink, range and refrigerator, how many people cook at once, and where groceries land when they come in the door. Then come the parts you see: cabinet style, stone, tile, lighting. Our [custom kitchen project](projects/custom-kitchen/) has a long working wall, a large island with seating and open shelving where it is useful. The [gray kitchen remodel](projects/gray-kitchen-remodel/) shows a before and after.
 
 ### Where to spend
 Put money into things that are hard to change later: windows, structure, insulation, plumbing locations and flooring. Paint, hardware and light fixtures can be upgraded any Saturday.
@@ -583,8 +583,8 @@ The buildings are the predictable part. Rezoning, engineering and utility approv
 title: Deck Builder in North Georgia | Zion Construction LLC
 desc: New decks, deck replacements, stairs, railings and covered decks in North Georgia. What makes a deck safe, which boards to pick and how permits work.
 intro: New decks, replacements and covered decks, framed to carry people, furniture and weather for the long haul.
-img: porch
-projects: covered-timber-porch, blue-gray-home, pool-pavilion
+img: wood-deck
+projects: natural-wood-deck, second-story-covered-deck, covered-timber-porch
 services: luxury-residential, accessory-buildings, concrete-work
 areas: dawsonville-ga, cumming-ga, ellijay-ga, blue-ridge-ga
 ---
@@ -612,13 +612,13 @@ The board bolted to the house is called the ledger, and it holds up half of many
 
 Some walls are poor places to hang anything. Brick veneer is the common one. In those cases the deck can stand on its own row of posts beside the house.
 
-@img house
+@img covered-deck
 
 ## Choosing the boards
 ### Pressure-treated pine
 The lowest price up front, and strong. It shrinks and may crack as it dries, and it looks best when it is cleaned and sealed every few years.
 ### Cedar and other natural woods
-Good color and a pleasant feel under bare feet. They still need care, and they fade to gray if you let them.
+Good color and a pleasant feel under bare feet. They still need care, and they fade to gray if you let them. See a [natural wood deck](projects/natural-wood-deck/) cut to fit a curved patio.
 ### Composite
 More to buy, less to maintain. It will not splinter. Dark colors get hot in full sun, so bring a sample home and leave it outside for an afternoon.
 
@@ -628,7 +628,7 @@ Whatever you walk on, the frame below is usually treated lumber. A long-lasting 
 In the mountains, the railing sits right between your chair and the reason you bought the lot. Thin metal balusters or horizontal cable keep the view more open than wood pickets. Cable has to be tight and closely spaced to pass inspection, and it pulls hard on the end posts, so those posts are planned for it from the start.
 
 ## Will you want a roof someday?
-Say so now, even if it is years away. Roof loads need larger footings and posts in the right places, and those cost far less to include at the beginning. Our [covered timber porch](projects/covered-timber-porch/) shows how a roof can turn a deck into a room.
+Say so now, even if it is years away. Roof loads need larger footings and posts in the right places, and those cost far less to include at the beginning. Our [second-story covered deck](projects/second-story-covered-deck/) shows the framing it takes, and the [covered timber porch](projects/covered-timber-porch/) shows how a roof can turn a deck into a room.
 
 ## Sloped lots
 A steep yard often means tall posts. Tall posts need bracing and deeper thought about footings, since soil on a hillside can move. A lower landing partway down can shorten the stairs and give you a second place to sit.
@@ -706,8 +706,8 @@ Call and describe it. Smaller pours can often be fitted around other work nearby
 title: Tile Installation in North Georgia | Zion Construction LLC
 desc: Tile floors, showers, backsplashes and entryways for homes and businesses in North Georgia. What goes under good tile and how to choose the right one.
 intro: Floors, showers, backsplashes and entries, set over a surface that was properly prepared first.
-img: kitchen
-projects: custom-kitchen, glass-office-buildout, blue-gray-home
+img: gray-kitchen
+projects: glass-tile-shower, mosaic-wet-bar, gray-kitchen-remodel
 services: luxury-residential, tenant-buildout, historical-restoration
 areas: cumming-ga, roswell-ga, woodstock-ga, dahlonega-ga
 ---
@@ -728,7 +728,9 @@ Buildings swell and shrink with the seasons. We leave a small gap at walls and f
 ### Waterproofing a shower
 Grout and tile are not waterproof. A continuous membrane behind them is what keeps the wall dry, along with a floor that slopes to the drain and sealed corners, niches and benches. You will never see this layer again, which is exactly why it has to be right.
 
-@img kitchen-wide
+@img shower
+
+The niche and tall walls above are from our [tiled shower project](projects/glass-tile-shower/).
 
 ## Picking a tile
 - **Porcelain:** hard, dense and easy to live with. A safe choice for floors, wet rooms and busy entries.
@@ -740,6 +742,8 @@ For floors that get wet, ask about slip resistance. Polished tile is lovely on a
 
 ## Layout comes before glue
 We lay the pattern out dry first. The aim is to avoid thin slivers at the door, center the design on what your eye goes to and line up the cuts at both ends of a wall. On a backsplash, that might be the range. In our [custom kitchen](projects/custom-kitchen/), the tile runs the length of a long working wall beneath the cabinets, so the rows had to stay straight from one end to the other.
+
+@img wet-bar
 
 ## Grout
 Color changes the look more than people expect. A close match makes the surface read as one piece. A contrast draws every tile. Lighter grout on a kitchen floor is a commitment, so think about who will be cleaning it.
